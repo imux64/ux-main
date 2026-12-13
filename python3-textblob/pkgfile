@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-textblob'
+version='metadata-only'
+description='Python distribution textblob: Simple, Pythonic text processing. Sentiment analysis, part-of-speech tagging, noun phrase parsing, and more.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/textblob/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

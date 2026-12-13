@@ -1,0 +1,8 @@
+# pkgfile for ncdu
+name=ncdu
+version=1.19
+description="Disk usage analyzer with an ncurses interface"
+url="https://dev.yorhel.nl/ncdu"
+source=(https://dev.yorhel.nl/download/ncdu-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)

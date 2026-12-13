@@ -1,0 +1,8 @@
+# pkgfile for psmisc
+name=psmisc
+version=23.6
+description="Process utilities: killall, fuser, pstree"
+url="https://gitlab.com/psmisc/psmisc"
+source=(https://downloads.sourceforge.net/psmisc/psmisc-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)

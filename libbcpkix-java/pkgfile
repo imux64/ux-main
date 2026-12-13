@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libbcpkix-java'
+version='metadata-only'
+description='Debian package: Bouncy Castle Java API for PKIX, CMS, EAC, TSP, PKCS, OCSP, CMP, and CRMF. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libbcpkix-java&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

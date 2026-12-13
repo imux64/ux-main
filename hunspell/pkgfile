@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/hunspell/hunspell
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=hunspell
+version=1.7.6
+description="Spell checker library and command-line tool"
+url="https://github.com/hunspell/hunspell"
+source=(https://github.com/hunspell/hunspell/archive/refs/tags/v$version.tar.gz)
+depends=()
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

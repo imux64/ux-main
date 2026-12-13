@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-shebang-command'
+version='metadata-only'
+description='npm package shebang-command: Get the command from a shebang. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/shebang-command'
+source=()
+sha256=()
+depends=()
+catalog_only=1

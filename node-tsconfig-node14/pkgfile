@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-tsconfig-node14'
+version='metadata-only'
+description='npm package @tsconfig/node14: A base TSConfig for working with Node 14.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@tsconfig/node14'
+source=()
+sha256=()
+depends=()
+catalog_only=1

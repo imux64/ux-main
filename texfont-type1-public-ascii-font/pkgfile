@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live font tree
+# Catalog type: font-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texfont-type1-public-ascii-font'
+version='metadata-only'
+description='TeX Live font-tree component: type1/public/ascii-font. Font asset metadata only; not an independently installable Pakger package.'
+url='https://ctan.org/search?phrase=ascii%20font'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

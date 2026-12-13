@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-coverage'
+version='metadata-only'
+description='Python distribution coverage: Code coverage measurement for Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/coverage/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

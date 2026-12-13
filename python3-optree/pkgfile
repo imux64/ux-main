@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-optree'
+version='metadata-only'
+description='Python distribution optree: Optimized PyTree Utilities.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/optree/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

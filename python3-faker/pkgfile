@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-faker'
+version='metadata-only'
+description='Python distribution Faker: Faker is a Python package that generates fake data for you.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/Faker/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='hdf5-helpers'
+version='metadata-only'
+description='Debian package: HDF5 - Helper tools. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=hdf5-helpers&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pygraphviz'
+version='metadata-only'
+description='Python distribution pygraphviz: Python interface to Graphviz. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pygraphviz/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

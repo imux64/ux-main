@@ -1,0 +1,13 @@
+# Toybox multi-call binary. Installs the dispatcher without taking over applet names.
+name=toybox
+version=0.8.15
+description="Toybox collection of portable Linux command-line utilities"
+url="https://landley.net/toybox/"
+source=(https://landley.net/toybox/downloads/toybox-$version.tar.gz)
+sha256=(44e2bab43dfe2c171743297631ce558c6d9ed38b87a66fd751cef617574b375e)
+depends=()
+build_depends=(make)
+build() {
+    make defconfig toybox
+    install -Dm755 toybox "$PKG/usr/bin/toybox"
+}

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ini'
+version='metadata-only'
+description='npm package ini: An ini encoder/decoder for node. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ini'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-rimraf'
+version='metadata-only'
+description='npm package rimraf: A deep deletion module for node (like `rm -rf`). External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/rimraf'
+source=()
+sha256=()
+depends=()
+catalog_only=1

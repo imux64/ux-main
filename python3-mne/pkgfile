@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-mne'
+version='metadata-only'
+description='Python distribution mne: MNE-Python project for MEG and EEG data analysis.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/mne/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

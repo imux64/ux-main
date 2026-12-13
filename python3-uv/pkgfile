@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-uv'
+version='metadata-only'
+description='Python distribution uv: An extremely fast Python package and project manager, written in Rust.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/uv/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

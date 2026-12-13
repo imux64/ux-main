@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libopenexr-3-1-30'
+version='metadata-only'
+description='Debian package: runtime files for the OpenEXR image library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libopenexr-3-1-30&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

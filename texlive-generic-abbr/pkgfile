@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-generic-abbr'
+version='metadata-only'
+description='TeX Live macro/document component generic/abbr; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=abbr'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

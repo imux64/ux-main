@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-bin-links'
+version='metadata-only'
+description='npm package bin-links: JavaScript package binary linker. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/bin-links'
+source=()
+sha256=()
+depends=()
+catalog_only=1

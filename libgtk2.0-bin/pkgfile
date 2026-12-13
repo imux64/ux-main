@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libgtk2.0-bin'
+version='metadata-only'
+description='Debian package: programs for the GTK graphical user interface library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libgtk2.0-bin&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

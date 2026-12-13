@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-antlr4-python3-runtime'
+version='metadata-only'
+description='Python distribution antlr4-python3-runtime: ANTLR 4.9.3 runtime for Python 3.7. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/antlr4-python3-runtime/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

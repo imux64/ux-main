@@ -1,0 +1,9 @@
+# Catalog source: CRUX contrib PortDB
+name='php-igbinary'
+version='metadata-only'
+description='CRUX contrib port catalog entry (php-igbinary). Catalog metadata only; native Pakger recipe not imported.'
+url='https://crux.nu/ports/crux-3.8/contrib/php-igbinary/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

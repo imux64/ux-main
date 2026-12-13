@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-sigstore-sign'
+version='metadata-only'
+description='npm package @sigstore/sign: Sigstore signing library. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@sigstore/sign'
+source=()
+sha256=()
+depends=()
+catalog_only=1

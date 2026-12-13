@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-murmurhash'
+version='metadata-only'
+description='Python distribution murmurhash: Cython bindings for MurmurHash. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/murmurhash/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-biopython'
+version='metadata-only'
+description='Python distribution biopython: Freely available tools for computational molecular biology.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/biopython/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-browserslist'
+version='metadata-only'
+description='npm package browserslist: Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-env-preset. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/browserslist'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-cachetools'
+version='metadata-only'
+description='Python distribution cachetools: Extensible memoizing collections and decorators. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/cachetools/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

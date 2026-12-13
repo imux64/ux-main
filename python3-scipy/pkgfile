@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-scipy'
+version='metadata-only'
+description='Python distribution scipy: Fundamental algorithms for scientific computing in Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/scipy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

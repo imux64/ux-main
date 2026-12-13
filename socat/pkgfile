@@ -1,0 +1,9 @@
+# pkgfile for socat
+name=socat
+version=1.8.0.0
+description="Multipurpose relay (netcat on steroids)"
+url="http://www.dest-unreach.org/socat/"
+source=(http://www.dest-unreach.org/socat/download/socat-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-openssl --disable-readline)

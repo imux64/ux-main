@@ -1,0 +1,15 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/rhboot/efibootmgr
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=efibootmgr
+version=18
+description="Linux tool to manage UEFI boot entries"
+url="https://github.com/rhboot/efibootmgr"
+source=(https://github.com/rhboot/efibootmgr/archive/refs/tags/$version.tar.gz)
+depends=(efivar)
+build_depends=(make)
+build_cwd=auto
+build() {
+    make
+    make DESTDIR="$PKG" prefix=/usr libdir=/usr/lib install
+}

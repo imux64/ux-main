@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-url-join'
+version='metadata-only'
+description='npm package url-join: Join urls and normalize as in path.join.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/url-join'
+source=()
+sha256=()
+depends=()
+catalog_only=1

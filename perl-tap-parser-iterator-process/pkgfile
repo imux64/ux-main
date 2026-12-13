@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-tap-parser-iterator-process'
+version='metadata-only'
+description='Perl module TAP::Parser::Iterator::Process detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/TAP::Parser::Iterator::Process'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

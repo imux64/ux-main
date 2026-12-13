@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-exchange-calendars'
+version='metadata-only'
+description='Python distribution exchange_calendars: Calendars for securities exchanges. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/exchange_calendars/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

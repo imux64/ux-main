@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npmcli-node-gyp'
+version='metadata-only'
+description='npm package @npmcli/node-gyp: Tools for dealing with node-gyp packages. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@npmcli/node-gyp'
+source=()
+sha256=()
+depends=()
+catalog_only=1

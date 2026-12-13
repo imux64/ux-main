@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-jsbn'
+version='metadata-only'
+description='npm package jsbn: The jsbn library is a fast, portable implementation of large-number math in pure JavaScript, enabling public-key crypto and other applications on desktop and mobile browsers.. External ecosystem catalog'
+url='https://www.npmjs.com/package/jsbn'
+source=()
+sha256=()
+depends=()
+catalog_only=1

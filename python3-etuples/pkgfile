@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-etuples'
+version='metadata-only'
+description='Python distribution etuples: Python S-expression emulation using tuple-like objects.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/etuples/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

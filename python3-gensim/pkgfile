@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-gensim'
+version='metadata-only'
+description='Python distribution gensim: Python framework for fast Vector Space Modelling. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/gensim/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

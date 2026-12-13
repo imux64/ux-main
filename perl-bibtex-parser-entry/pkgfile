@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-bibtex-parser-entry'
+version='metadata-only'
+description='Perl module BibTeX::Parser::Entry detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/BibTeX::Parser::Entry'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

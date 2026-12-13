@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-sharp'
+version='metadata-only'
+description='npm package sharp: High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, GIF, AVIF and TIFF images. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/sharp'
+source=()
+sha256=()
+depends=()
+catalog_only=1

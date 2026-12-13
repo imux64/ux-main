@@ -1,0 +1,9 @@
+# pkgfile for freetype
+name=freetype
+version=2.13.2
+description="Font rendering library"
+url="https://freetype.org/"
+source=(https://download.savannah.gnu.org/releases/freetype/freetype-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(zlib libpng bzip2)
+configure_args=(--enable-freetype-config --disable-static)

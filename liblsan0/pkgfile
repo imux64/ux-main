@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='liblsan0'
+version='metadata-only'
+description='Debian package: LeakSanitizer -- a memory leak detector (runtime). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=liblsan0&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,15 @@
+# pkgfile for pkgconf
+name=pkgconf
+version=2.1.0
+description="Compiler and linker flag helper (pkg-config replacement)"
+url="https://github.com/pkgconf/pkgconf"
+source=(https://distfiles.ariadne.space/pkgconf/pkgconf-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  ./configure --prefix=/usr --disable-static
+  make
+  make DESTDIR="$PKG" install
+  ln -sf pkgconf "$PKG/usr/bin/pkg-config"
+}

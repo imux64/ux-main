@@ -1,0 +1,14 @@
+# pkgfile for libcap
+name=libcap
+version=2.69
+description="POSIX capabilities library"
+url="https://sites.google.com/site/fullycapable/"
+source=(https://www.kernel.org/pub/linux/libs/security/linux-privs/libcap2/libcap-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  sed -i "/install -m.*STA/d" libcap/Makefile
+  make prefix=/usr lib=lib
+  make prefix=/usr lib=lib DESTDIR="$PKG" install
+}

@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.bluez.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=bluez
+version=5.88
+description="Bluetooth protocol stack, libraries and command-line tools"
+url="https://www.bluez.org/"
+source=(https://mirrors.edge.kernel.org/pub/linux/bluetooth/bluez-$version.tar.xz)
+depends=(dbus glib)
+build_depends=(autoconf automake libtool make pkgconf)
+# Notes: Core Bluetooth stack; optional OBEX, mesh, MIDI and CUPS integrations are disabled.
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libexecdir=/usr/lib --disable-systemd --disable-cups \
+        --disable-obex --disable-mesh --disable-midi
+    make
+    make DESTDIR="$PKG" install
+}

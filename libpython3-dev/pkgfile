@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libpython3-dev'
+version='metadata-only'
+description='Debian package: header files and a static library for Python (default). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libpython3-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

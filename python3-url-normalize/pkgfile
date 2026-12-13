@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-url-normalize'
+version='metadata-only'
+description='Python distribution url-normalize: URL normalization for Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/url-normalize/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

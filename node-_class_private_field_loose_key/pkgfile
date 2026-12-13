@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_class_private_field_loose_key'
+version='metadata-only'
+description='npm package _class_private_field_loose_key: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_class_private_field_loose_key'
+source=()
+sha256=()
+depends=()
+catalog_only=1

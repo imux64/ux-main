@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-whatwg-encoding'
+version='metadata-only'
+description='npm package whatwg-encoding: Decode strings according to the WHATWG Encoding Standard. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/whatwg-encoding'
+source=()
+sha256=()
+depends=()
+catalog_only=1

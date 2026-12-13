@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='liblapack3'
+version='metadata-only'
+description='Debian package: Library of linear algebra routines 3 - shared version. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=liblapack3&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-scikit-learn'
+version='metadata-only'
+description='Python distribution scikit-learn: A set of python modules for machine learning and data mining. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/scikit-learn/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

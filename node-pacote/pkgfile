@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-pacote'
+version='metadata-only'
+description='npm package pacote: JavaScript package downloader. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/pacote'
+source=()
+sha256=()
+depends=()
+catalog_only=1

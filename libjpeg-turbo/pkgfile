@@ -1,0 +1,15 @@
+# pkgfile for libjpeg-turbo
+name=libjpeg-turbo
+version=3.0.2
+description="Fast JPEG codec library"
+url="https://libjpeg-turbo.org/"
+source=(https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/$version/libjpeg-turbo-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(cmake nasm)
+
+build() {
+  cmake -B build -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release \
+    -DENABLE_STATIC=FALSE -DCMAKE_INSTALL_DEFAULT_LIBDIR=lib
+  cmake --build build
+  DESTDIR="$PKG" cmake --install build
+}

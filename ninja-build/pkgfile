@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='ninja-build'
+version='metadata-only'
+description='Debian package: small build system closest in spirit to Make. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=ninja-build&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

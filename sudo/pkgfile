@@ -1,0 +1,9 @@
+# pkgfile for sudo
+name=sudo
+version=1.9.15p5
+description="Run commands as another user"
+url="https://www.sudo.ws/"
+source=(https://www.sudo.ws/dist/sudo-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--libexecdir=/usr/lib --with-secure-path --with-env-editor)

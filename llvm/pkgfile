@@ -1,0 +1,19 @@
+# pkgfile for llvm
+name=llvm
+version=17.0.6
+description="LLVM, Clang and LLD compiler toolchain"
+url="https://llvm.org/"
+source=(https://github.com/llvm/llvm-project/releases/download/llvmorg-$version/llvm-project-$version.src.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(cmake python zlib)
+
+# very long build
+build() {
+  cmake -S llvm -B build -G "Unix Makefiles" \
+    -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release \
+    -DLLVM_ENABLE_PROJECTS="clang;lld" -DLLVM_TARGETS_TO_BUILD="host" \
+    -DLLVM_BUILD_LLVM_DYLIB=ON -DLLVM_LINK_LLVM_DYLIB=ON \
+    -DLLVM_INCLUDE_TESTS=OFF -DLLVM_INCLUDE_BENCHMARKS=OFF
+  cmake --build build
+  DESTDIR="$PKG" cmake --install build
+}

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npmcli-config'
+version='metadata-only'
+description='npm package @npmcli/config: Configuration management for the npm cli. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@npmcli/config'
+source=()
+sha256=()
+depends=()
+catalog_only=1

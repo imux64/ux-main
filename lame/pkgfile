@@ -1,0 +1,21 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://lame.sourceforge.io/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=lame
+version=3.100
+description="MP3 audio encoder"
+url="https://lame.sourceforge.io/"
+source=(https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz)
+depends=(ncurses)
+build_depends=(autoconf automake libtool make pkgconf)
+# Notes: Upstream stable source is 3.100; package version is aligned to that published release.
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

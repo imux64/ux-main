@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/KittyKatt/screenFetch
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=screenfetch
+version=3.9.1
+description="System information display script"
+url="https://github.com/KittyKatt/screenFetch"
+source=(https://github.com/KittyKatt/screenFetch/archive/refs/tags/v$version.tar.gz)
+depends=()
+build_depends=(make)
+# Notes: Shell script package; no compilation required.
+build_cwd=auto
+build() {
+    install -Dm755 screenfetch-dev "$PKG/usr/bin/screenfetch"
+    install -Dm644 README.md "$PKG/usr/share/doc/screenfetch/README.md"
+}

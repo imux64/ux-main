@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libwebrtc-audio-processing-1-3'
+version='metadata-only'
+description='Debian package: WebRTC Audio Processing library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libwebrtc-audio-processing-1-3&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-python-pptx'
+version='metadata-only'
+description='Python distribution python-pptx: Create, read, and update PowerPoint 2007+ (.pptx) files.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/python-pptx/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

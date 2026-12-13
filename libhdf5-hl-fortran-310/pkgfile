@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libhdf5-hl-fortran-310'
+version='metadata-only'
+description='Debian package: HDF5 High Level Fortran runtime files - serial version. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libhdf5-hl-fortran-310&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

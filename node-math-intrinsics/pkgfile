@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-math-intrinsics'
+version='metadata-only'
+description='npm package math-intrinsics: ES Math-related intrinsics and helpers, robustly cached.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/math-intrinsics'
+source=()
+sha256=()
+depends=()
+catalog_only=1

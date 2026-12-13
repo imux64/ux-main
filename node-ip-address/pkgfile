@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ip-address'
+version='metadata-only'
+description='npm package ip-address: A library for parsing IPv4 and IPv6 IP addresses in node and the browser.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ip-address'
+source=()
+sha256=()
+depends=()
+catalog_only=1

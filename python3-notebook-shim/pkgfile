@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-notebook-shim'
+version='metadata-only'
+description='Python distribution notebook_shim: A shim layer for notebook traits and config. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/notebook_shim/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

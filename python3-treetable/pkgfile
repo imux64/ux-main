@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-treetable'
+version='metadata-only'
+description='Python distribution treetable: Helper to pretty print an ascii table with a tree-like structure. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/treetable/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

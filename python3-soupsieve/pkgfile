@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-soupsieve'
+version='metadata-only'
+description='Python distribution soupsieve: A modern CSS selector implementation for Beautiful Soup.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/soupsieve/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

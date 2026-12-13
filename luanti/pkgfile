@@ -1,0 +1,11 @@
+# Catalog source: curated upstream project catalog
+# Availability: metadata only; not a Pakger build recipe
+name='luanti'
+version='metadata-only'
+description='Open-source voxel sandbox game engine; catalog metadata only.'
+url='https://www.luanti.org/'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

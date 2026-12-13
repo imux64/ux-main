@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pymsgbox'
+version='metadata-only'
+description='Python distribution PyMsgBox: A simple, cross-platform, pure Python module for JavaScript-like message boxes.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/PyMsgBox/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

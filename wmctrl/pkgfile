@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='wmctrl'
+version='metadata-only'
+description='Debian package: control an EWMH/NetWM compatible X Window Manager. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=wmctrl&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for python
+name=python
+version=3.12.2
+description="The Python programming language"
+url="https://www.python.org/"
+source=(https://www.python.org/ftp/python/$version/Python-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(openssl zlib libffi expat sqlite readline xz bzip2 ncurses)
+configure_args=(--enable-shared --with-ensurepip=install --with-system-expat)

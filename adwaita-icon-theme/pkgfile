@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='adwaita-icon-theme'
+version='metadata-only'
+description='Debian package: default icon theme of GNOME. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=adwaita-icon-theme&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

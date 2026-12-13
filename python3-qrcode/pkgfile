@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-qrcode'
+version='metadata-only'
+description='Python distribution qrcode: QR Code image generator. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/qrcode/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-mathjax-full'
+version='metadata-only'
+description='npm package mathjax-full: Beautiful and accessible math in all browsers. MathJax is an open-source JavaScript display engine for LaTeX, MathML, and AsciiMath notation that works in all browsers and in server-side node ap'
+url='https://www.npmjs.com/package/mathjax-full'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-mda-xdrlib'
+version='metadata-only'
+description='Python distribution mda-xdrlib: Stand-alone XDRLIB module (from cpython 3.10.8). External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/mda-xdrlib/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

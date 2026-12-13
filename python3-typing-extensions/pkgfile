@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='python3-typing-extensions'
+version='metadata-only'
+description='Debian package: Backported and Experimental Type Hints for Python. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=python3-typing-extensions&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

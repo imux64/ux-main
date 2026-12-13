@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-supports-color'
+version='metadata-only'
+description='npm package supports-color: Detect whether a terminal supports color. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/supports-color'
+source=()
+sha256=()
+depends=()
+catalog_only=1

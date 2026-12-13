@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-fraction.js'
+version='metadata-only'
+description='npm package fraction.js: A rational number library. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/fraction.js'
+source=()
+sha256=()
+depends=()
+catalog_only=1

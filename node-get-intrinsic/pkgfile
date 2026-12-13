@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-get-intrinsic'
+version='metadata-only'
+description='npm package get-intrinsic: Get and robustly cache all JS language-level intrinsics at first require time. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/get-intrinsic'
+source=()
+sha256=()
+depends=()
+catalog_only=1

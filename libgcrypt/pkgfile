@@ -1,0 +1,9 @@
+# pkgfile for libgcrypt
+name=libgcrypt
+version=1.10.3
+description="General purpose crypto library from GnuPG"
+url="https://www.gnupg.org/"
+source=(https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libgpg-error)
+configure_args=(--disable-static)

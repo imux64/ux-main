@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libvpl2'
+version='metadata-only'
+description='Debian package: Intel Video Processing Library -- shared library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libvpl2&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

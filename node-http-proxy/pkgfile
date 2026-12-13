@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-http-proxy'
+version='metadata-only'
+description='npm package http-proxy: HTTP proxying for the masses. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/http-proxy'
+source=()
+sha256=()
+depends=()
+catalog_only=1

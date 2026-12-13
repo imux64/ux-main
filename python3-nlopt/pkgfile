@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-nlopt'
+version='metadata-only'
+description='Python distribution nlopt: Library for nonlinear optimization, wrapping many algorithms for global and local, constrained or unconstrained, optimization. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/nlopt/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

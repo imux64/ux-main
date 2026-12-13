@@ -1,0 +1,8 @@
+# pkgfile for time
+name=time
+version=1.9
+description="Reports resource usage of a command"
+url="https://www.gnu.org/software/time/"
+source=(https://ftp.gnu.org/gnu/time/time-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

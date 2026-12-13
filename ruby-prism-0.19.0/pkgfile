@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-prism-0.19.0'
+version='metadata-only'
+description='Ruby gem prism-0.19.0. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/prism-0.19.0'
+source=()
+sha256=()
+depends=()
+catalog_only=1

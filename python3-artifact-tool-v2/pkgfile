@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-artifact-tool-v2'
+version='metadata-only'
+description='Python distribution artifact_tool_v2: Python project. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/artifact_tool_v2/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

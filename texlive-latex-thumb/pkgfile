@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-thumb'
+version='metadata-only'
+description='TeX Live macro/document component latex/thumb; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=thumb'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

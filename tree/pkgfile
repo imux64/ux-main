@@ -1,0 +1,14 @@
+# pkgfile for tree
+name=tree
+version=2.1.1
+description="Displays directory contents as a tree"
+url="https://oldmanprogrammer.net/source.php?dir=projects/tree"
+source=(https://oldmanprogrammer.net/tar/tree/tree-$version.tgz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  make
+  install -Dm755 tree "$PKG/usr/bin/tree"
+  install -Dm644 doc/tree.1 "$PKG/usr/share/man/man1/tree.1"
+}

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-fortawesome-fontawesome-svg-core'
+version='metadata-only'
+description='npm package @fortawesome/fontawesome-svg-core: The iconic font, CSS, and SVG framework. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@fortawesome/fontawesome-svg-core'
+source=()
+sha256=()
+depends=()
+catalog_only=1

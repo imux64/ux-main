@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-plotnine'
+version='metadata-only'
+description='Python distribution plotnine: A Grammar of Graphics for Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/plotnine/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

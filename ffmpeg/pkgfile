@@ -1,0 +1,14 @@
+# pkgfile for ffmpeg
+name=ffmpeg
+version=6.1.1
+description="Audio and video converter and toolkit"
+url="https://ffmpeg.org/"
+source=(https://ffmpeg.org/releases/ffmpeg-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(nasm zlib)
+
+build() {
+  ./configure --prefix=/usr --enable-shared --disable-static --disable-doc --disable-debug
+  make
+  make DESTDIR="$PKG" install
+}

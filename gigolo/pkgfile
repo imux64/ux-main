@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://docs.xfce.org/apps/gigolo/start
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=gigolo
+version=0.6.0
+description="Frontend for managing remote filesystem connections"
+url="https://docs.xfce.org/apps/gigolo/start"
+source=(https://archive.xfce.org/src/apps/gigolo/0.6/gigolo-$version.tar.bz2)
+depends=(gtk3 libxfce4ui)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

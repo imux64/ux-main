@@ -1,0 +1,15 @@
+# pkgfile for pigz
+name=pigz
+version=2.8
+description="Parallel implementation of gzip"
+url="https://zlib.net/pigz/"
+source=(https://zlib.net/pigz/pigz-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(zlib)
+
+build() {
+  make
+  install -Dm755 pigz "$PKG/usr/bin/pigz"
+  ln -s pigz "$PKG/usr/bin/unpigz"
+  install -Dm644 pigz.1 "$PKG/usr/share/man/man1/pigz.1"
+}

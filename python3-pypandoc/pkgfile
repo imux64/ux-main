@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pypandoc'
+version='metadata-only'
+description='Python distribution pypandoc: Thin wrapper for pandoc.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pypandoc/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

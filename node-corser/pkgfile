@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-corser'
+version='metadata-only'
+description='npm package corser: A highly configurable, middleware compatible implementation of CORS.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/corser'
+source=()
+sha256=()
+depends=()
+catalog_only=1

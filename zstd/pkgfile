@@ -1,0 +1,14 @@
+# pkgfile for zstd
+name=zstd
+version=1.5.5
+description="Fast real-time compression algorithm"
+url="https://facebook.github.io/zstd/"
+source=(https://github.com/facebook/zstd/releases/download/v$version/zstd-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  make prefix=/usr
+  make prefix=/usr DESTDIR="$PKG" install
+  rm -f "$PKG/usr/lib/libzstd.a"
+}

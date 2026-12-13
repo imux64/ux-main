@@ -1,0 +1,8 @@
+# pkgfile for htop
+name=htop
+version=3.3.0
+description="Interactive process viewer"
+url="https://htop.dev/"
+source=(https://github.com/htop-dev/htop/releases/download/$version/htop-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)

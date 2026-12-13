@@ -1,0 +1,9 @@
+# pkgfile for curl
+name=curl
+version=8.5.0
+description="Command-line tool and library for transferring data with URLs"
+url="https://curl.se/"
+source=(https://curl.se/download/curl-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(openssl zlib)
+configure_args=(--with-openssl --without-libpsl --disable-static)

@@ -1,0 +1,9 @@
+# pkgfile for nettle
+name=nettle
+version=3.9.1
+description="Low-level cryptographic library"
+url="https://www.gnu.org/software/nettle/"
+source=(https://ftp.gnu.org/gnu/nettle/nettle-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(gmp)
+configure_args=(--disable-static)

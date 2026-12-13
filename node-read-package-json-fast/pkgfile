@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-read-package-json-fast'
+version='metadata-only'
+description='npm package read-package-json-fast: Like read-package-json, but faster. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/read-package-json-fast'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for expat
+name=expat
+version=2.5.0
+description="Stream-oriented XML parser library"
+url="https://libexpat.github.io/"
+source=(https://github.com/libexpat/libexpat/releases/download/R_2_5_0/expat-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

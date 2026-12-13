@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-numpy-financial'
+version='metadata-only'
+description='Python distribution numpy-financial: Simple financial functions. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/numpy-financial/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

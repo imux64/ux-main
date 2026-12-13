@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libatk-wrapper-java-jni'
+version='metadata-only'
+description='Debian package: ATK implementation for Java using JNI (JNI bindings). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libatk-wrapper-java-jni&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

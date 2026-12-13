@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libtommath1'
+version='metadata-only'
+description='Debian package: multiple-precision integer library [runtime]. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libtommath1&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

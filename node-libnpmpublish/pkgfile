@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-libnpmpublish'
+version='metadata-only'
+description='npm package libnpmpublish: Programmatic API for the bits behind npm publish and unpublish. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/libnpmpublish'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='linux-headers-6.12.107+deb13-common'
+version='metadata-only'
+description='Debian package: Common header files for Linux 6.12.107+deb13. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=linux-headers-6.12.107%2Bdeb13-common&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

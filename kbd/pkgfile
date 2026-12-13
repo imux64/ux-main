@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://kbd-project.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=kbd
+version=2.7.1
+description="Linux console keyboard and font utilities"
+url="https://kbd-project.org/"
+source=(https://www.kernel.org/pub/linux/utils/kbd/kbd-$version.tar.xz)
+depends=()
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

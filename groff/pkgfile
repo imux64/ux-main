@@ -1,0 +1,8 @@
+# pkgfile for groff
+name=groff
+version=1.23.0
+description="Typesetting system used for man pages"
+url="https://www.gnu.org/software/groff/"
+source=(https://ftp.gnu.org/gnu/groff/groff-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

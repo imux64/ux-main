@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-nashpy'
+version='metadata-only'
+description='Python distribution nashpy: A library with algorithms on 2 player games.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/nashpy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

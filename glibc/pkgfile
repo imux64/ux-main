@@ -1,0 +1,23 @@
+# GNU C Library. Build in an out-of-tree directory; use in a test root first.
+name=glibc
+version=2.44
+description="GNU C Library: C runtime, dynamic loader and development headers"
+url="https://www.gnu.org/software/libc/"
+source=(https://ftp.gnu.org/gnu/glibc/glibc-$version.tar.xz)
+build_depends=(binutils linux-headers make)
+build_cwd=source
+build() {
+    local srcdir="$SRC/glibc-$version"
+    local builddir="$SRC/build-glibc"
+    mkdir -p "$builddir"
+    cd "$builddir"
+    libc_cv_slibdir=/lib "$srcdir/configure" \\
+        --prefix=/usr \\
+        --libdir=/usr/lib \\
+        --with-headers=/usr/include \\
+        --enable-kernel=5.10 \\
+        --enable-stack-protector=strong \\
+        --disable-werror
+    make
+    make DESTDIR="$PKG" install
+}

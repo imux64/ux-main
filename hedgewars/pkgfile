@@ -1,0 +1,11 @@
+# Catalog source: curated upstream project catalog
+# Availability: metadata only; not a Pakger build recipe
+name='hedgewars'
+version='metadata-only'
+description='Turn-based strategy game; catalog metadata only.'
+url='https://www.hedgewars.org/'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

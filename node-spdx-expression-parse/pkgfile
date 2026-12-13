@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-spdx-expression-parse'
+version='metadata-only'
+description='npm package spdx-expression-parse: parse SPDX license expressions. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/spdx-expression-parse'
+source=()
+sha256=()
+depends=()
+catalog_only=1

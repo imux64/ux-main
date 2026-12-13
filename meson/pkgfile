@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://mesonbuild.com/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=meson
+version=1.12.1
+description="High-level build system written in Python"
+url="https://mesonbuild.com/"
+source=(https://files.pythonhosted.org/packages/source/m/meson/meson-$version.tar.gz)
+sha256=(ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743)
+depends=()
+build_depends=(python)
+# Notes: Build host requirement: Python 3 and pip. The source distribution hash is from the PyPI release page.
+build_cwd=auto
+build() {
+    # Meson is distributed as a Python source package. The build host needs pip.
+    python3 -m pip install --no-deps --no-build-isolation --root="$PKG" --prefix=/usr .
+}

@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live BibTeX tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texbib-csf-polish-csf'
+version='metadata-only'
+description='BibTeX component: csf/polish-csf. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=polish%20csf'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

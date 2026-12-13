@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-psutils'
+version='metadata-only'
+description='Python distribution psutils: Manipulate PDF and PostScript documents. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/psutils/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for libxcb
+name=libxcb
+version=1.16
+description="X protocol C binding"
+url="https://xcb.freedesktop.org/"
+source=(https://xorg.freedesktop.org/archive/individual/lib/libxcb-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(xcb-proto libpthread-stubs libXau libXdmcp python)
+configure_args=(--without-doxygen --disable-static)

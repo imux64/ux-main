@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='tcl8.6'
+version='metadata-only'
+description='Debian package: Tcl (the Tool Command Language) v8.6 - shell. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=tcl8.6&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for nmap
+name=nmap
+version=7.94
+description="Network scanner"
+url="https://nmap.org/"
+source=(https://nmap.org/dist/nmap-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--without-zenmap --without-ndiff --without-nmap-update)

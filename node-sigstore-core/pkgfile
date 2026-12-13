@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-sigstore-core'
+version='metadata-only'
+description='npm package @sigstore/core: Base library for Sigstore. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@sigstore/core'
+source=()
+sha256=()
+depends=()
+catalog_only=1

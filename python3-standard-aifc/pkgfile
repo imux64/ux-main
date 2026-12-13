@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-standard-aifc'
+version='metadata-only'
+description='Python distribution standard-aifc: Standard library aifc redistribution. "dead battery".. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/standard-aifc/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

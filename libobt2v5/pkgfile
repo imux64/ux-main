@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libobt2v5'
+version='metadata-only'
+description='Debian package: parsing library for openbox. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libobt2v5&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

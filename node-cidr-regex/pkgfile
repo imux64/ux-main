@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-cidr-regex'
+version='metadata-only'
+description='npm package cidr-regex: Regular expression for matching IP addresses in CIDR notation. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/cidr-regex'
+source=()
+sha256=()
+depends=()
+catalog_only=1

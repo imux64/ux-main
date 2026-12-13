@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_sliced_to_array_loose'
+version='metadata-only'
+description='npm package _sliced_to_array_loose: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_sliced_to_array_loose'
+source=()
+sha256=()
+depends=()
+catalog_only=1

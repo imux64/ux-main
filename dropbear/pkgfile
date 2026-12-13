@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://matt.ucc.asn.au/dropbear/dropbear.html
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=dropbear
+version=2026.95
+description="Small SSH server and client suite"
+url="https://matt.ucc.asn.au/dropbear/dropbear.html"
+source=(https://matt.ucc.asn.au/dropbear/releases/dropbear-$version.tar.bz2)
+depends=(zlib)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --disable-pam --disable-wtmp --disable-lastlog
+    make PROGRAMS="dropbear dbclient dropbearkey dropbearconvert scp" MULTI=1
+    make DESTDIR="$PKG" install
+}

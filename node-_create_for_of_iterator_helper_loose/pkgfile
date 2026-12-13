@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_create_for_of_iterator_helper_loose'
+version='metadata-only'
+description='npm package _create_for_of_iterator_helper_loose: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_create_for_of_iterator_helper_loose'
+source=()
+sha256=()
+depends=()
+catalog_only=1

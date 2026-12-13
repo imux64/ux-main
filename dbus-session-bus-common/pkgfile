@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='dbus-session-bus-common'
+version='metadata-only'
+description='Debian package: simple interprocess messaging system (session bus configuration). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=dbus-session-bus-common&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,21 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://graphviz.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=graphviz
+version=16.1.3
+description="Graph visualization tools and libraries"
+url="https://graphviz.org/"
+source=(https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/$version/graphviz-$version.tar.xz)
+depends=(expat libtool zlib)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ -x ./configure ]; then
+        ./configure --prefix=/usr --disable-static --without-qt --without-gdk
+        make
+        make DESTDIR="$PKG" install
+    else
+        echo "graphviz: upstream source does not contain configure" >&2
+        return 1
+    fi
+}

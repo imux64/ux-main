@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-postcss-value-parser'
+version='metadata-only'
+description='npm package postcss-value-parser: Transforms css values and at-rule params into the tree. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/postcss-value-parser'
+source=()
+sha256=()
+depends=()
+catalog_only=1

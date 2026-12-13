@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pypdfium2'
+version='metadata-only'
+description='Python distribution pypdfium2: Python bindings to PDFium. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pypdfium2/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

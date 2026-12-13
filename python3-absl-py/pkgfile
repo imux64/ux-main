@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-absl-py'
+version='metadata-only'
+description='Python distribution absl-py: Abseil Python Common Libraries, see https://github.com/abseil/abseil-py.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/absl-py/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

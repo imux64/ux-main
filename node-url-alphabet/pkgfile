@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-url-alphabet'
+version='metadata-only'
+description='npm package url-alphabet: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/url-alphabet'
+source=()
+sha256=()
+depends=()
+catalog_only=1

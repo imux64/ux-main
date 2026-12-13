@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libdouble-conversion3'
+version='metadata-only'
+description='Debian package: routines to convert IEEE floats to and from strings. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libdouble-conversion3&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

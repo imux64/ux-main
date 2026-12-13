@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-arviz-plots'
+version='metadata-only'
+description='Python distribution arviz-plots: ArviZ-plots provides ready to use and composable plots for Bayesian Workflow.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/arviz-plots/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

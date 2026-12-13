@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live dvips tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texdvips-config'
+version='metadata-only'
+description='DVI/PostScript component: config. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=config'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

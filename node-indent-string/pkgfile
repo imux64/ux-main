@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-indent-string'
+version='metadata-only'
+description='npm package indent-string: Indent each line in a string. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/indent-string'
+source=()
+sha256=()
+depends=()
+catalog_only=1

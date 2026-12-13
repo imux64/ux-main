@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-geopandas'
+version='metadata-only'
+description='Python distribution geopandas: Geographic pandas extensions. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/geopandas/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

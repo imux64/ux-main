@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='fonts-liberation-sans-narrow'
+version='metadata-only'
+description='Debian package: Sans-serif Narrow fonts to replace commonly used Arial Narrow. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=fonts-liberation-sans-narrow&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

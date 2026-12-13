@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jupyterlab-server'
+version='metadata-only'
+description='Python distribution jupyterlab_server: A set of server components for JupyterLab and JupyterLab like applications.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jupyterlab_server/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

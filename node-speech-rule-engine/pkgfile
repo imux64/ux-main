@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-speech-rule-engine'
+version='metadata-only'
+description='npm package speech-rule-engine: A standalone speech rule engine for XML structures, based on the original engine from ChromeVox.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/speech-rule-engine'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-datetime-timezone-america-adak'
+version='metadata-only'
+description='Perl module DateTime::TimeZone::America::Adak detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/DateTime::TimeZone::America::Adak'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

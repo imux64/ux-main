@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-odfpy'
+version='metadata-only'
+description='Python distribution odfpy: Python API and tools to manipulate OpenDocument files. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/odfpy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

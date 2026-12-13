@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-fastapi-cloud-cli'
+version='metadata-only'
+description='Python distribution fastapi-cloud-cli: Deploy and manage FastAPI Cloud apps from the command line 🚀. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/fastapi-cloud-cli/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

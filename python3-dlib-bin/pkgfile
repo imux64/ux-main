@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-dlib-bin'
+version='metadata-only'
+description='Python distribution dlib-bin: A toolkit for making real world machine learning and data analysis applications. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/dlib-bin/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

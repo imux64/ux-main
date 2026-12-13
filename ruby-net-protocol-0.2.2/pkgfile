@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-net-protocol-0.2.2'
+version='metadata-only'
+description='Ruby gem net-protocol-0.2.2. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/net-protocol-0.2.2'
+source=()
+sha256=()
+depends=()
+catalog_only=1

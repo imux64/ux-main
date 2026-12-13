@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-common-ancestor-path'
+version='metadata-only'
+description='npm package common-ancestor-path: Find the common ancestor of 2 or more paths on Windows or Unix. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/common-ancestor-path'
+source=()
+sha256=()
+depends=()
+catalog_only=1

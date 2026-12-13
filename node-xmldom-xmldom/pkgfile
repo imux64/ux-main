@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-xmldom-xmldom'
+version='metadata-only'
+description='npm package @xmldom/xmldom: A pure JavaScript W3C standard-based (XML DOM Level 2 Core) DOMParser and XMLSerializer module.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@xmldom/xmldom'
+source=()
+sha256=()
+depends=()
+catalog_only=1

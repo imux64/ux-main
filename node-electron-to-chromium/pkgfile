@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-electron-to-chromium'
+version='metadata-only'
+description='npm package electron-to-chromium: Provides a list of electron-to-chromium version mappings. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/electron-to-chromium'
+source=()
+sha256=()
+depends=()
+catalog_only=1

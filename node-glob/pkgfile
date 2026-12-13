@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-glob'
+version='metadata-only'
+description='npm package glob: the most correct and second fastest glob implementation in JavaScript. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/glob'
+source=()
+sha256=()
+depends=()
+catalog_only=1

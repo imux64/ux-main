@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libcfitsio10t64'
+version='metadata-only'
+description='Debian package: shared library for I/O with FITS format data files. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libcfitsio10t64&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

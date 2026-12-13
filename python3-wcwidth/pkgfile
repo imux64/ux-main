@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-wcwidth'
+version='metadata-only'
+description='Python distribution wcwidth: Measures the displayed width of unicode strings in a terminal. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/wcwidth/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

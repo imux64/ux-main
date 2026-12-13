@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-side-channel-weakmap'
+version='metadata-only'
+description='npm package side-channel-weakmap: Store information about any JS value in a side channel. Uses WeakMap if available.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/side-channel-weakmap'
+source=()
+sha256=()
+depends=()
+catalog_only=1

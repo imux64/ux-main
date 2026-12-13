@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-isaacs-string-locale-compare'
+version='metadata-only'
+description='npm package @isaacs/string-locale-compare: Compare strings with Intl.Collator if available, falling back to String.localeCompare otherwise. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@isaacs/string-locale-compare'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libformula-java'
+version='metadata-only'
+description='Debian package: Excel(tm) style formula expressions library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libformula-java&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-argon2-cffi-bindings'
+version='metadata-only'
+description='Python distribution argon2-cffi-bindings: Low-level CFFI bindings for Argon2. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/argon2-cffi-bindings/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

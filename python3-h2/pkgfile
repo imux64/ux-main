@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-h2'
+version='metadata-only'
+description='Python distribution h2: Pure-Python HTTP/2 protocol implementation. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/h2/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

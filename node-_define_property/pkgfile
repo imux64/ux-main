@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_define_property'
+version='metadata-only'
+description='npm package _define_property: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_define_property'
+source=()
+sha256=()
+depends=()
+catalog_only=1

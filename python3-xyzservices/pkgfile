@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-xyzservices'
+version='metadata-only'
+description='Python distribution xyzservices: Source of XYZ tiles providers. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/xyzservices/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

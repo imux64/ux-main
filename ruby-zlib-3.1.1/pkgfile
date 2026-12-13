@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-zlib-3.1.1'
+version='metadata-only'
+description='Ruby gem zlib-3.1.1. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/zlib-3.1.1'
+source=()
+sha256=()
+depends=()
+catalog_only=1

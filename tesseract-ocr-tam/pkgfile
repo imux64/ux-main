@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='tesseract-ocr-tam'
+version='metadata-only'
+description='Debian package: tesseract-ocr language files for Tamil. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=tesseract-ocr-tam&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

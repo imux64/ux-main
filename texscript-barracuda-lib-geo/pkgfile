@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live scripts tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texscript-barracuda-lib-geo'
+version='metadata-only'
+description='TeX Live utility-script component: barracuda/lib-geo. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=lib%20geo'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-corepack'
+version='metadata-only'
+description='npm package corepack: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/corepack'
+source=()
+sha256=()
+depends=()
+catalog_only=1

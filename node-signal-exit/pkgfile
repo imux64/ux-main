@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-signal-exit'
+version='metadata-only'
+description='npm package signal-exit: when you want to fire an event no matter how a process exits.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/signal-exit'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-numexpr'
+version='metadata-only'
+description='Python distribution numexpr: Fast numerical expression evaluator for NumPy. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/numexpr/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

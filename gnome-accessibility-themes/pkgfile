@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='gnome-accessibility-themes'
+version='metadata-only'
+description='Debian package: High Contrast GTK 2 theme and icons. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=gnome-accessibility-themes&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://p11-glue.github.io/p11-glue/p11-kit.html
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=p11-kit
+version=0.26.1
+description="PKCS#11 module loading and trust policy library"
+url="https://p11-glue.github.io/p11-glue/p11-kit.html"
+source=(https://github.com/p11-glue/p11-kit/releases/download/$version/p11-kit-$version.tar.xz)
+depends=(libffi libtasn1)
+build_depends=(meson ninja pkgconf)
+# Notes: Optional system trust store integration must be configured by the IMUX certificate bundle package.
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

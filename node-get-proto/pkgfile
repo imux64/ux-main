@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-get-proto'
+version='metadata-only'
+description='npm package get-proto: Robustly get the [[Prototype]] of an object. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/get-proto'
+source=()
+sha256=()
+depends=()
+catalog_only=1

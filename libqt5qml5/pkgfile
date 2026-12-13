@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libqt5qml5'
+version='metadata-only'
+description='Debian package: Qt 5 QML module. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libqt5qml5&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-tifffile'
+version='metadata-only'
+description='Python distribution tifffile: Read and write TIFF files. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/tifffile/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

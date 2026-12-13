@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-comm'
+version='metadata-only'
+description='Python distribution comm: Jupyter Python Comm implementation, for usage in ipykernel, xeus-python etc.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/comm/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-thinc'
+version='metadata-only'
+description='Python distribution thinc: A refreshing functional take on deep learning, compatible with your favorite libraries. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/thinc/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

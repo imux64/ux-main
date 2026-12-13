@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-python-dateutil'
+version='metadata-only'
+description='Python distribution python-dateutil: Extensions to the standard Python datetime module. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/python-dateutil/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

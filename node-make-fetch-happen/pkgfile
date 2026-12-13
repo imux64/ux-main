@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-make-fetch-happen'
+version='metadata-only'
+description='npm package make-fetch-happen: Opinionated, caching, retrying fetch client. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/make-fetch-happen'
+source=()
+sha256=()
+depends=()
+catalog_only=1

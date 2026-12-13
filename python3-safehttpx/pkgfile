@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-safehttpx'
+version='metadata-only'
+description='Python distribution safehttpx: A small Python library created to help developers protect their applications from Server Side Request Forgery (SSRF) attacks.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/safehttpx/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyrect'
+version='metadata-only'
+description='Python distribution PyRect: PyRect is a simple module with a Rect class for Pygame-like rectangular areas.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/PyRect/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

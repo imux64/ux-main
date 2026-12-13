@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='python3-typeguard'
+version='metadata-only'
+description='Debian package: Run-time type checker for Python. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=python3-typeguard&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

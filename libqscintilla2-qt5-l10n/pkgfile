@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libqscintilla2-qt5-l10n'
+version='metadata-only'
+description='Debian package: Scintilla source code editing widget for Qt5, translation files. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libqscintilla2-qt5-l10n&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

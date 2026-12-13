@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-time-0.3.0'
+version='metadata-only'
+description='Ruby gem time-0.3.0. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/time-0.3.0'
+source=()
+sha256=()
+depends=()
+catalog_only=1

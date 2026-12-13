@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-zipp'
+version='metadata-only'
+description='Python distribution zipp: Backport of pathlib-compatible object wrapper for zip files. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/zipp/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

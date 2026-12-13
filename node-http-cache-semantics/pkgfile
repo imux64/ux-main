@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-http-cache-semantics'
+version='metadata-only'
+description='npm package http-cache-semantics: Parses Cache-Control and other headers. Helps building correct HTTP caches and proxies. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/http-cache-semantics'
+source=()
+sha256=()
+depends=()
+catalog_only=1

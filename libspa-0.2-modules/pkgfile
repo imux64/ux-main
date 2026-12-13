@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libspa-0.2-modules'
+version='metadata-only'
+description='Debian package: libraries for the PipeWire multimedia server Simple Plugin API - modules. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libspa-0.2-modules&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

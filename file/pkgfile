@@ -1,0 +1,8 @@
+# pkgfile for file
+name=file
+version=5.45
+description="File type identification utility and libmagic"
+url="https://www.darwinsys.com/file/"
+source=(https://astron.com/pub/file/file-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(zlib)

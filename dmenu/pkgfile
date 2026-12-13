@@ -1,0 +1,15 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://tools.suckless.org/dmenu/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=dmenu
+version=5.3
+description="Dynamic menu for X11"
+url="https://tools.suckless.org/dmenu/"
+source=(https://dl.suckless.org/tools/dmenu-$version.tar.gz)
+depends=(libX11 xorg-libxft)
+build_depends=(make)
+build_cwd=auto
+build() {
+    make PREFIX=/usr X11INC=/usr/include X11LIB=/usr/lib
+    make PREFIX=/usr DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-normalize-range'
+version='metadata-only'
+description='npm package normalize-range: Utility for normalizing a numeric range, with a wrapping function useful for polar coordinates. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/normalize-range'
+source=()
+sha256=()
+depends=()
+catalog_only=1

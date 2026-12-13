@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libavcodec61'
+version='metadata-only'
+description='Debian package: FFmpeg library with de/encoders for audio/video codecs - runtime files. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libavcodec61&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

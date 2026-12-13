@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-lru-cache'
+version='metadata-only'
+description='npm package lru-cache: A cache object that deletes the least-recently-used items.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/lru-cache'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-affine'
+version='metadata-only'
+description='Python distribution affine: Matrices describing affine transformation of the plane. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/affine/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

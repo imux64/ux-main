@@ -1,0 +1,8 @@
+# pkgfile for tmux
+name=tmux
+version=3.4
+description="Terminal multiplexer"
+url="https://github.com/tmux/tmux"
+source=(https://github.com/tmux/tmux/releases/download/$version/tmux-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libevent ncurses)

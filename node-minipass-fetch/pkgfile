@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-minipass-fetch'
+version='metadata-only'
+description='npm package minipass-fetch: An implementation of window.fetch in Node.js using Minipass streams. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/minipass-fetch'
+source=()
+sha256=()
+depends=()
+catalog_only=1

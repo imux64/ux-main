@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libjpeg62-turbo'
+version='metadata-only'
+description='Debian package: libjpeg-turbo JPEG runtime library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libjpeg62-turbo&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

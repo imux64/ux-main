@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_class_check_private_static_access'
+version='metadata-only'
+description='npm package _class_check_private_static_access: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_class_check_private_static_access'
+source=()
+sha256=()
+depends=()
+catalog_only=1

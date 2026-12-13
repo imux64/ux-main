@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ssri'
+version='metadata-only'
+description='npm package ssri: Standard Subresource Integrity library -- parses, serializes, generates, and verifies integrity metadata according to the SRI spec.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ssri'
+source=()
+sha256=()
+depends=()
+catalog_only=1

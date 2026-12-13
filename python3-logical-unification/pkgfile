@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-logical-unification'
+version='metadata-only'
+description='Python distribution logical-unification: Logical unification in Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/logical-unification/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

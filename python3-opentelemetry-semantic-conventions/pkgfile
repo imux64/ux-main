@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-opentelemetry-semantic-conventions'
+version='metadata-only'
+description='Python distribution opentelemetry-semantic-conventions: OpenTelemetry Semantic Conventions. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/opentelemetry-semantic-conventions/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

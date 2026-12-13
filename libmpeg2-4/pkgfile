@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libmpeg2-4'
+version='metadata-only'
+description='Debian package: MPEG1 and MPEG2 video decoder library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libmpeg2-4&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

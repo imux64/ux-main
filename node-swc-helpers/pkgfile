@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-swc-helpers'
+version='metadata-only'
+description='npm package @swc/helpers: External helpers for the swc project.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@swc/helpers'
+source=()
+sha256=()
+depends=()
+catalog_only=1

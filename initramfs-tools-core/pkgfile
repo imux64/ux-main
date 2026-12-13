@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='initramfs-tools-core'
+version='metadata-only'
+description='Debian package: generic modular initramfs generator (core tools). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=initramfs-tools-core&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-cmd-shim'
+version='metadata-only'
+description='npm package cmd-shim: Used in npm for command line application support. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/cmd-shim'
+source=()
+sha256=()
+depends=()
+catalog_only=1

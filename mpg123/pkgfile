@@ -1,0 +1,8 @@
+# pkgfile for mpg123
+name=mpg123
+version=1.32.4
+description="MPEG audio decoder and player"
+url="https://www.mpg123.de/"
+source=(https://downloads.sourceforge.net/mpg123/mpg123-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

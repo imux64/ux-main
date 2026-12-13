@@ -1,0 +1,8 @@
+# pkgfile for patchelf
+name=patchelf
+version=0.18.0
+description="Modify the dynamic linker and RPATH of ELF binaries"
+url="https://github.com/NixOS/patchelf"
+source=(https://github.com/NixOS/patchelf/releases/download/$version/patchelf-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

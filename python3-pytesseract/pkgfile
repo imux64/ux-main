@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pytesseract'
+version='metadata-only'
+description='Python distribution pytesseract: Python-tesseract is a python wrapper for Google'\''s Tesseract-OCR. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pytesseract/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

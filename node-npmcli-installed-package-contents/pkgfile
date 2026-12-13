@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npmcli-installed-package-contents'
+version='metadata-only'
+description='npm package @npmcli/installed-package-contents: Get the list of files installed in a package in node_modules, including bundled dependencies. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@npmcli/installed-package-contents'
+source=()
+sha256=()
+depends=()
+catalog_only=1

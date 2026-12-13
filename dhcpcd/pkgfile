@@ -1,0 +1,14 @@
+# pkgfile for dhcpcd
+name=dhcpcd
+version=10.0.6
+description="DHCP and IPv6RA client"
+url="https://github.com/NetworkConfiguration/dhcpcd"
+source=(https://github.com/NetworkConfiguration/dhcpcd/releases/download/v$version/dhcpcd-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  ./configure --prefix=/usr --sysconfdir=/etc --libexecdir=/usr/lib/dhcpcd --dbdir=/var/lib/dhcpcd --runstatedir=/run
+  make
+  make DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libxnnpack0.20241108'
+version='metadata-only'
+description='Debian package: High-efficiency floating-point neural network inference operators (libs). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libxnnpack0.20241108&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

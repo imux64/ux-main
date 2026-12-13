@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.webmproject.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libvpx
+version=1.17.0
+description="VP8 and VP9 video codec library"
+url="https://www.webmproject.org/"
+source=(https://github.com/webmproject/libvpx/archive/refs/tags/v$version.tar.gz)
+depends=(yasm)
+build_depends=(make)
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --disable-examples --disable-unit-tests \
+        --enable-vp8 --enable-vp9 --enable-pic
+    make
+    make DESTDIR="$PKG" install
+}

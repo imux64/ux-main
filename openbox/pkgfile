@@ -1,0 +1,21 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://openbox.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=openbox
+version=3.6.1
+description="Configurable stacking window manager for X11"
+url="https://openbox.org/"
+source=(https://openbox.org/dist/openbox/openbox-$version.tar.xz)
+depends=(pango xorg-libxft xorg-libxrandr xorg-libxinerama xorg-libsm libxml2)
+build_depends=(autoconf automake libtool make pkgconf)
+# Notes: Official Openbox 3.6.1 release archive; optional startup-notification support is not enabled by this recipe.
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-imageio'
+version='metadata-only'
+description='Python distribution ImageIO: Read and write images and video across all major formats. Supports scientific and volumetric data.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ImageIO/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

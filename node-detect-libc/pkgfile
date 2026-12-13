@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-detect-libc'
+version='metadata-only'
+description='npm package detect-libc: Node.js module to detect the C standard library (libc) implementation family and version. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/detect-libc'
+source=()
+sha256=()
+depends=()
+catalog_only=1

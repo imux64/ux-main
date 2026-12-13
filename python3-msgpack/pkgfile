@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-msgpack'
+version='metadata-only'
+description='Python distribution msgpack: MessagePack serializer. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/msgpack/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

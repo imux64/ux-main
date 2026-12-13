@@ -1,0 +1,9 @@
+# pkgfile for sdl2
+name=sdl2
+version=2.30.0
+description="Simple DirectMedia Layer 2"
+url="https://www.libsdl.org/"
+source=(https://www.libsdl.org/release/SDL2-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

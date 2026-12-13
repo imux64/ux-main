@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyannoteai-sdk'
+version='metadata-only'
+description='Python distribution pyannoteai-sdk: Official pyannoteAI Python SDK. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyannoteai-sdk/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

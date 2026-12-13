@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://xkbcommon.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libxkbcommon
+version=1.13.2
+description="XKB keyboard handling library"
+url="https://xkbcommon.org/"
+source=(https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-$version.tar.gz)
+depends=(xorgproto)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

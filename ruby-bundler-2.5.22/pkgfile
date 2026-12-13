@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-bundler-2.5.22'
+version='metadata-only'
+description='Ruby gem bundler-2.5.22. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/bundler-2.5.22'
+source=()
+sha256=()
+depends=()
+catalog_only=1

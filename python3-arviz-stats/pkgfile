@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-arviz-stats'
+version='metadata-only'
+description='Python distribution arviz-stats: Statistical computation and diagnostics for ArviZ.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/arviz-stats/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

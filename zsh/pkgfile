@@ -1,0 +1,9 @@
+# pkgfile for zsh
+name=zsh
+version=5.9
+description="Powerful interactive shell"
+url="https://www.zsh.org/"
+source=(https://downloads.sourceforge.net/zsh/zsh-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)
+configure_args=(--sysconfdir=/etc/zsh --enable-etcdir=/etc/zsh --with-tcsetpgrp)

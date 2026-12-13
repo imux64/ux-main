@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-simple-ascii-tables'
+version='metadata-only'
+description='Python distribution simple-ascii-tables: Simple, minimal, dependency-free ASCII tables for Python.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/simple-ascii-tables/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

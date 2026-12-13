@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-biblatex-ajc2020unofficial'
+version='metadata-only'
+description='TeX Live macro/document component latex/biblatex-ajc2020unofficial; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=biblatex-ajc2020unofficial'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

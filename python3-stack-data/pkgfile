@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-stack-data'
+version='metadata-only'
+description='Python distribution stack-data: Extract data from python stack frames and tracebacks for informative displays. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/stack-data/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

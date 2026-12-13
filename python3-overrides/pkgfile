@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-overrides'
+version='metadata-only'
+description='Python distribution overrides: A decorator to automatically detect mismatch when overriding a method.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/overrides/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

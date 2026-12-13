@@ -1,0 +1,9 @@
+# pkgfile for attr
+name=attr
+version=2.5.2
+description="Extended attribute tools and library"
+url="https://savannah.nongnu.org/projects/attr"
+source=(https://download.savannah.nongnu.org/releases/attr/attr-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static --sysconfdir=/etc)

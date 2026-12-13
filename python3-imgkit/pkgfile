@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-imgkit'
+version='metadata-only'
+description='Python distribution imgkit: Wkhtmltopdf python wrapper to convert html to image using the webkit rendering engine and qt. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/imgkit/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-promzard'
+version='metadata-only'
+description='npm package promzard: prompting wizardly. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/promzard'
+source=()
+sha256=()
+depends=()
+catalog_only=1

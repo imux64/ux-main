@@ -1,0 +1,17 @@
+# pkgfile for nginx
+name=nginx
+version=1.25.4
+description="HTTP server and reverse proxy"
+url="https://nginx.org/"
+source=(https://nginx.org/download/nginx-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(pcre2 zlib openssl)
+
+build() {
+  ./configure --prefix=/usr --sbin-path=/usr/bin/nginx --conf-path=/etc/nginx/nginx.conf \
+    --pid-path=/run/nginx.pid --lock-path=/run/nginx.lock \
+    --http-log-path=/var/log/nginx/access.log --error-log-path=/var/log/nginx/error.log \
+    --with-http_ssl_module --with-http_v2_module
+  make
+  make DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# pkgfile for libuv
+name=libuv
+version=1.47.0
+description="Cross-platform asynchronous I/O library"
+url="https://libuv.org/"
+source=(https://dist.libuv.org/dist/v$version/libuv-v$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

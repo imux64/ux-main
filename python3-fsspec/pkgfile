@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-fsspec'
+version='metadata-only'
+description='Python distribution fsspec: File-system specification. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/fsspec/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

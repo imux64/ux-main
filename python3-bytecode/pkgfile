@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-bytecode'
+version='metadata-only'
+description='Python distribution bytecode: Python module to generate and modify bytecode. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/bytecode/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

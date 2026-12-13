@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-es-errors'
+version='metadata-only'
+description='npm package es-errors: A simple cache for a few of the JS Error constructors.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/es-errors'
+source=()
+sha256=()
+depends=()
+catalog_only=1

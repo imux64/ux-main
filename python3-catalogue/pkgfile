@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-catalogue'
+version='metadata-only'
+description='Python distribution catalogue: Super lightweight function registries for your library. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/catalogue/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

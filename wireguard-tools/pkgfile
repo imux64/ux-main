@@ -1,0 +1,9 @@
+# Catalog source: CRUX contrib PortDB
+name='wireguard-tools'
+version='metadata-only'
+description='CRUX contrib port catalog entry (wireguard-tools). Catalog metadata only; native Pakger recipe not imported.'
+url='https://crux.nu/ports/crux-3.8/contrib/wireguard-tools/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

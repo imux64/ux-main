@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/iputils/iputils
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=iputils
+version=20250605
+description="Essential Linux network diagnostic utilities"
+url="https://github.com/iputils/iputils"
+source=(https://github.com/iputils/iputils/archive/refs/tags/$version.tar.gz)
+depends=(libcap)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload \
+        -Dman=false -Dsystemdunitdir=no
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

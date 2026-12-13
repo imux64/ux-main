@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-readline-0.0.4'
+version='metadata-only'
+description='Ruby gem readline-0.0.4. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/readline-0.0.4'
+source=()
+sha256=()
+depends=()
+catalog_only=1

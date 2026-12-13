@@ -1,0 +1,8 @@
+# pkgfile for autoconf
+name=autoconf
+version=2.71
+description="Generates configure scripts from templates"
+url="https://www.gnu.org/software/autoconf/"
+source=(https://ftp.gnu.org/gnu/autoconf/autoconf-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(m4)

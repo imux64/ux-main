@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-tslib'
+version='metadata-only'
+description='npm package tslib: Runtime library for TypeScript helper functions. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/tslib'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,8 @@
+# pkgfile for nasm
+name=nasm
+version=2.16.01
+description="Netwide assembler for x86"
+url="https://www.nasm.us/"
+source=(https://www.nasm.us/pub/nasm/releasebuilds/$version/nasm-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

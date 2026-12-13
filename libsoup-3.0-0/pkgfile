@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libsoup-3.0-0'
+version='metadata-only'
+description='Debian package: HTTP library implementation in C -- Shared library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libsoup-3.0-0&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

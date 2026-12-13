@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-ruamel-yaml-clib'
+version='metadata-only'
+description='Python distribution ruamel.yaml.clib: C version of reader, parser and emitter for ruamel.yaml derived from libyaml. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ruamel.yaml.clib/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

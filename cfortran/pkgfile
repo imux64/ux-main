@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='cfortran'
+version='metadata-only'
+description='Debian package: Header file permitting Fortran routines to be called in C/C++. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=cfortran&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-tuf-js'
+version='metadata-only'
+description='npm package tuf-js: JavaScript implementation of The Update Framework (TUF). External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/tuf-js'
+source=()
+sha256=()
+depends=()
+catalog_only=1

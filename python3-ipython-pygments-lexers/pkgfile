@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-ipython-pygments-lexers'
+version='metadata-only'
+description='Python distribution ipython_pygments_lexers: Defines a variety of Pygments lexers for highlighting IPython code.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ipython_pygments_lexers/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

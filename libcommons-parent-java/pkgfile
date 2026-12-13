@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libcommons-parent-java'
+version='metadata-only'
+description='Debian package: Maven metadata for Apache Commons project. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libcommons-parent-java&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

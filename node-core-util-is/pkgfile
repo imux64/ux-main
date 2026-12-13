@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-core-util-is'
+version='metadata-only'
+description='npm package core-util-is: The `util.is*` functions introduced in Node v0.12.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/core-util-is'
+source=()
+sha256=()
+depends=()
+catalog_only=1

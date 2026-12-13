@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_update'
+version='metadata-only'
+description='npm package _update: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_update'
+source=()
+sha256=()
+depends=()
+catalog_only=1

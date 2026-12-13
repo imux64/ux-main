@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-zopfli'
+version='metadata-only'
+description='Python distribution zopfli: Zopfli module for python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/zopfli/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

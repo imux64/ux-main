@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/lloyd/yajl
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=yajl
+version=2.1.0
+description="Yet Another JSON Library"
+url="https://github.com/lloyd/yajl"
+source=(https://github.com/lloyd/yajl/archive/refs/tags/$version.tar.gz)
+depends=()
+build_depends=(cmake ninja)
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

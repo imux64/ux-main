@@ -1,0 +1,9 @@
+# pkgfile for libunistring
+name=libunistring
+version=1.1
+description="Unicode string library"
+url="https://www.gnu.org/software/libunistring/"
+source=(https://ftp.gnu.org/gnu/libunistring/libunistring-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

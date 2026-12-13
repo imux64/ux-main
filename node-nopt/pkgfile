@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-nopt'
+version='metadata-only'
+description='npm package nopt: Option parsing for Node, supporting types, shorthands, etc. Used by npm.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/nopt'
+source=()
+sha256=()
+depends=()
+catalog_only=1

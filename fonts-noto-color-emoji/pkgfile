@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='fonts-noto-color-emoji'
+version='metadata-only'
+description='Debian package: color emoji font from Google. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=fonts-noto-color-emoji&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-torchaudio'
+version='metadata-only'
+description='Python distribution torchaudio: An audio package for PyTorch. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/torchaudio/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

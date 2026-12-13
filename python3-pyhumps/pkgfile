@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyhumps'
+version='metadata-only'
+description='Python distribution pyhumps: 🐫 Convert strings (and dictionary keys) between snake case, camel case and pascal case in Python. Inspired by Humps for Node. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyhumps/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

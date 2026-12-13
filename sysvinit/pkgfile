@@ -1,0 +1,13 @@
+# System V init and shutdown utilities.
+name=sysvinit
+version=3.18
+description="System V init, shutdown, reboot and runlevel utilities"
+url="https://savannah.nongnu.org/projects/sysvinit/"
+source=(https://deb.debian.org/debian/pool/main/s/sysvinit/sysvinit_$version.orig.tar.gz)
+depends=()
+build_depends=(make)
+build_cwd=auto
+build() {
+    make
+    make ROOT="$PKG" install
+}

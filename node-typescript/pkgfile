@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-typescript'
+version='metadata-only'
+description='npm package typescript: TypeScript is a language for application scale JavaScript development. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/typescript'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npm-package-arg'
+version='metadata-only'
+description='npm package npm-package-arg: Parse the things that can be arguments to `npm install`. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/npm-package-arg'
+source=()
+sha256=()
+depends=()
+catalog_only=1

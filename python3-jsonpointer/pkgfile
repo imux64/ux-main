@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jsonpointer'
+version='metadata-only'
+description='Python distribution jsonpointer: Identify specific nodes in a JSON document (RFC 6901). External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jsonpointer/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

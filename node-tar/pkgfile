@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-tar'
+version='metadata-only'
+description='npm package tar: tar for node. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/tar'
+source=()
+sha256=()
+depends=()
+catalog_only=1

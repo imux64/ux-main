@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-test-unit-3.6.1'
+version='metadata-only'
+description='Ruby gem test-unit-3.6.1. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/test-unit-3.6.1'
+source=()
+sha256=()
+depends=()
+catalog_only=1

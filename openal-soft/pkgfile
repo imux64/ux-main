@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://openal-soft.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=openal-soft
+version=1.24.3
+description="Cross-platform software implementation of OpenAL"
+url="https://openal-soft.org/"
+source=(https://github.com/kcat/openal-soft/archive/refs/tags/$version.tar.gz)
+depends=(alsa-lib)
+build_depends=(cmake ninja)
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

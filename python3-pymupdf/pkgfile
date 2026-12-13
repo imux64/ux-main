@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pymupdf'
+version='metadata-only'
+description='Python distribution PyMuPDF: A high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/PyMuPDF/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live scripts tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texscript-multibibliography'
+version='metadata-only'
+description='TeX Live utility-script component: multibibliography. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=multibibliography'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

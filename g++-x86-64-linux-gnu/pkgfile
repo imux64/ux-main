@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='g++-x86-64-linux-gnu'
+version='metadata-only'
+description='Debian package: GNU C++ compiler for the amd64 architecture. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=g%2B%2B-x86-64-linux-gnu&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

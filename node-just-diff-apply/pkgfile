@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-just-diff-apply'
+version='metadata-only'
+description='npm package just-diff-apply: Apply a diff to an object. Optionally supports jsonPatch protocol. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/just-diff-apply'
+source=()
+sha256=()
+depends=()
+catalog_only=1

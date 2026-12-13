@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libdconf1'
+version='metadata-only'
+description='Debian package: simple configuration storage system - runtime library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libdconf1&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

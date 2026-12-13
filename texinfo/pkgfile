@@ -1,0 +1,8 @@
+# pkgfile for texinfo
+name=texinfo
+version=7.1
+description="GNU documentation system (info, makeinfo)"
+url="https://www.gnu.org/software/texinfo/"
+source=(https://ftp.gnu.org/gnu/texinfo/texinfo-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)

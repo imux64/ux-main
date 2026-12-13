@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-foreground-child'
+version='metadata-only'
+description='npm package foreground-child: Run a child as if it'\''s the foreground process. Give it stdio. Exit when it exits.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/foreground-child'
+source=()
+sha256=()
+depends=()
+catalog_only=1

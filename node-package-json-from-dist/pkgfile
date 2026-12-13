@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-package-json-from-dist'
+version='metadata-only'
+description='npm package package-json-from-dist: Load the local package.json from either src or dist folder. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/package-json-from-dist'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npmcli-query'
+version='metadata-only'
+description='npm package @npmcli/query: npm query parser and tools. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@npmcli/query'
+source=()
+sha256=()
+depends=()
+catalog_only=1

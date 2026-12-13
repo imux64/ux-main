@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-minimist'
+version='metadata-only'
+description='npm package minimist: parse argument options. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/minimist'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-pdfpagediff'
+version='metadata-only'
+description='TeX Live macro/document component latex/pdfpagediff; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=pdfpagediff'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

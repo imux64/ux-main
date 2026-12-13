@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='firebird4.0-common-doc'
+version='metadata-only'
+description='Debian package: copyright, licensing and changelogs of firebird4.0. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=firebird4.0-common-doc&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

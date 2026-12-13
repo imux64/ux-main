@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-aproba'
+version='metadata-only'
+description='npm package aproba: A ridiculously light-weight argument validator (now browser friendly). External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/aproba'
+source=()
+sha256=()
+depends=()
+catalog_only=1

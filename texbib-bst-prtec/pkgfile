@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live scripts and BibTeX trees
+# Availability: metadata only; not a Pakger build recipe
+name='texbib-bst-prtec'
+version='metadata-only'
+description='BibTeX component bst/prtec; local distribution component metadata only, not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=prtec'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

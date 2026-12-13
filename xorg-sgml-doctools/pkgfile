@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='xorg-sgml-doctools'
+version='metadata-only'
+description='Debian package: Common tools for building X.Org SGML documentation. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=xorg-sgml-doctools&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

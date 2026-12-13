@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.gnu.org/software/bc/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=bc
+version=1.07.1
+description="Arbitrary precision command-line calculator"
+url="https://www.gnu.org/software/bc/"
+source=(https://ftp.gnu.org/gnu/bc/bc-$version.tar.gz)
+depends=(readline)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

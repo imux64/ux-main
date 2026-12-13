@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npm-registry-fetch'
+version='metadata-only'
+description='npm package npm-registry-fetch: Fetch-based http client for use with npm registry APIs. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/npm-registry-fetch'
+source=()
+sha256=()
+depends=()
+catalog_only=1

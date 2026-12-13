@@ -1,0 +1,15 @@
+# pkgfile for openssl
+name=openssl
+version=3.2.1
+description="TLS/SSL toolkit and general-purpose crypto library"
+url="https://www.openssl.org/"
+source=(https://github.com/openssl/openssl/releases/download/openssl-$version/openssl-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(zlib)
+
+# needs perl on the build machine
+build() {
+  ./config --prefix=/usr --openssldir=/etc/ssl --libdir=lib shared zlib-dynamic
+  make
+  make DESTDIR="$PKG" install_sw install_ssldirs
+}

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-moviepy'
+version='metadata-only'
+description='Python distribution moviepy: Video editing with Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/moviepy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

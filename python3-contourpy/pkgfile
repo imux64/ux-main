@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-contourpy'
+version='metadata-only'
+description='Python distribution contourpy: Python library for calculating contours of 2D quadrilateral grids. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/contourpy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

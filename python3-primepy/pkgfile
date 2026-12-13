@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-primepy'
+version='metadata-only'
+description='Python distribution primePy: This module contains several useful functions to work with prime numbers. from primePy import primes. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/primePy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

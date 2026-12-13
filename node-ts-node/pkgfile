@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ts-node'
+version='metadata-only'
+description='npm package ts-node: TypeScript execution environment and REPL for node.js, with source map support. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ts-node'
+source=()
+sha256=()
+depends=()
+catalog_only=1

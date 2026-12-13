@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-trame-components'
+version='metadata-only'
+description='Python distribution trame-components: Core components for trame widgets. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/trame-components/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-yallist'
+version='metadata-only'
+description='npm package yallist: Yet Another Linked List. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/yallist'
+source=()
+sha256=()
+depends=()
+catalog_only=1

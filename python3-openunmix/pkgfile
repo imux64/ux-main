@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-openunmix'
+version='metadata-only'
+description='Python distribution openunmix: PyTorch-based music source separation toolkit. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/openunmix/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,8 @@
+# pkgfile for bison
+name=bison
+version=3.8.2
+description="General-purpose parser generator"
+url="https://www.gnu.org/software/bison/"
+source=(https://ftp.gnu.org/gnu/bison/bison-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(m4)

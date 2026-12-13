@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-path-scurry'
+version='metadata-only'
+description='npm package path-scurry: walk paths fast and efficiently. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/path-scurry'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-srsly'
+version='metadata-only'
+description='Python distribution srsly: Modern high-performance serialization utilities for Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/srsly/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

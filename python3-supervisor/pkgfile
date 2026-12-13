@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-supervisor'
+version='metadata-only'
+description='Python distribution supervisor: A system for controlling process state under UNIX. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/supervisor/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

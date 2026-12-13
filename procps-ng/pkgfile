@@ -1,0 +1,9 @@
+# pkgfile for procps-ng
+name=procps-ng
+version=4.0.4
+description="Utilities for browsing /proc (ps, top, free, ...)"
+url="https://gitlab.com/procps-ng/procps"
+source=(https://downloads.sourceforge.net/procps-ng/procps-ng-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)
+configure_args=(--disable-static --disable-kill)

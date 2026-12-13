@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libtasn1-doc'
+version='metadata-only'
+description='Debian package: Manage ASN.1 structures (documentation). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libtasn1-doc&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

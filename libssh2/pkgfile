@@ -1,0 +1,9 @@
+# pkgfile for libssh2
+name=libssh2
+version=1.11.0
+description="Client-side SSH2 library"
+url="https://www.libssh2.org/"
+source=(https://www.libssh2.org/download/libssh2-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(openssl zlib)
+configure_args=(--disable-static)

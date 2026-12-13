@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyogrio'
+version='metadata-only'
+description='Python distribution pyogrio: Vectorized spatial vector file format I/O using GDAL/OGR. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyogrio/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

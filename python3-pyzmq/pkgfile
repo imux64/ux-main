@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyzmq'
+version='metadata-only'
+description='Python distribution pyzmq: Python bindings for 0MQ. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyzmq/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

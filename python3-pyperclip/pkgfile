@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyperclip'
+version='metadata-only'
+description='Python distribution pyperclip: A cross-platform clipboard module for Python. (Only handles plain text for now.). External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyperclip/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-libnpmaccess'
+version='metadata-only'
+description='npm package libnpmaccess: programmatic library for `npm access` commands. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/libnpmaccess'
+source=()
+sha256=()
+depends=()
+catalog_only=1

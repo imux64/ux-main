@@ -1,0 +1,9 @@
+# pkgfile for libseccomp
+name=libseccomp
+version=2.5.5
+description="Seccomp syscall filtering library"
+url="https://github.com/seccomp/libseccomp"
+source=(https://github.com/seccomp/libseccomp/releases/download/v$version/libseccomp-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

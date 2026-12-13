@@ -1,0 +1,9 @@
+# pkgfile for fontconfig
+name=fontconfig
+version=2.15.0
+description="Font configuration and lookup library"
+url="https://www.fontconfig.org/"
+source=(https://www.freedesktop.org/software/fontconfig/release/fontconfig-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(freetype expat)
+configure_args=(--sysconfdir=/etc --localstatedir=/var --disable-docs --disable-static)

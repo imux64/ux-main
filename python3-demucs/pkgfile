@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-demucs'
+version='metadata-only'
+description='Python distribution demucs: Music source separation in the waveform domain.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/demucs/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

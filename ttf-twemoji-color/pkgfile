@@ -1,0 +1,9 @@
+# Catalog source: CRUX contrib PortDB
+name='ttf-twemoji-color'
+version='metadata-only'
+description='CRUX contrib port catalog entry (ttf-twemoji-color). Catalog metadata only; native Pakger recipe not imported.'
+url='https://crux.nu/ports/crux-3.8/contrib/ttf-twemoji-color/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='python3-pkg-resources'
+version='metadata-only'
+description='Debian package: Package Discovery and Resource Access using pkg_resources. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=python3-pkg-resources&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

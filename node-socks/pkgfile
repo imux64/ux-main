@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-socks'
+version='metadata-only'
+description='npm package socks: Fully featured SOCKS proxy client supporting SOCKSv4, SOCKSv4a, and SOCKSv5. Includes Bind and Associate functionality.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/socks'
+source=()
+sha256=()
+depends=()
+catalog_only=1

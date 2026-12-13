@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-libnpmhook'
+version='metadata-only'
+description='npm package libnpmhook: programmatic API for managing npm registry hooks. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/libnpmhook'
+source=()
+sha256=()
+depends=()
+catalog_only=1

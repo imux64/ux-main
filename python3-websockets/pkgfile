@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-websockets'
+version='metadata-only'
+description='Python distribution websockets: An implementation of the WebSocket Protocol (RFC 6455 & 7692). External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/websockets/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

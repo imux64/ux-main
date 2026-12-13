@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-http-proxy-agent'
+version='metadata-only'
+description='npm package http-proxy-agent: An HTTP(s) proxy `http.Agent` implementation for HTTP. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/http-proxy-agent'
+source=()
+sha256=()
+depends=()
+catalog_only=1

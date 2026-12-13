@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-json-stringify-nice'
+version='metadata-only'
+description='npm package json-stringify-nice: Stringify an object sorting scalars before objects, and defaulting to 2-space indent. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/json-stringify-nice'
+source=()
+sha256=()
+depends=()
+catalog_only=1

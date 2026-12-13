@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-opener'
+version='metadata-only'
+description='npm package opener: Opens stuff, like webpages and files and executables, cross-platform. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/opener'
+source=()
+sha256=()
+depends=()
+catalog_only=1

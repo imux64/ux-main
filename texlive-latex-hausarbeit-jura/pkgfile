@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-hausarbeit-jura'
+version='metadata-only'
+description='TeX Live macro/document component latex/hausarbeit-jura; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=hausarbeit-jura'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

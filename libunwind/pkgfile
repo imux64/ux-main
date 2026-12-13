@@ -1,0 +1,9 @@
+# pkgfile for libunwind
+name=libunwind
+version=1.8.1
+description="Portable stack unwinding library"
+url="https://www.nongnu.org/libunwind/"
+source=(https://github.com/libunwind/libunwind/releases/download/v$version/libunwind-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

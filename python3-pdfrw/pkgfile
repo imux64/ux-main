@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pdfrw'
+version='metadata-only'
+description='Python distribution pdfrw: PDF file reader/writer library. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pdfrw/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

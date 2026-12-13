@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://docs.xfce.org/xfce/thunar-media-tags-plugin/start
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=thunar-media-tags-plugin
+version=0.4.0
+description="Media tag editing plugin for Thunar"
+url="https://docs.xfce.org/xfce/thunar-media-tags-plugin/start"
+source=(https://archive.xfce.org/src/thunar-media-tags-plugin/0.4/thunar-media-tags-plugin-$version.tar.bz2)
+depends=(thunar taglib)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

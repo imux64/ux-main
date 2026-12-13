@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-minipass-pipeline'
+version='metadata-only'
+description='npm package minipass-pipeline: create a pipeline of streams using Minipass. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/minipass-pipeline'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-isoduration'
+version='metadata-only'
+description='Python distribution isoduration: Operations with ISO 8601 durations. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/isoduration/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

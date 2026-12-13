@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='ripgrep'
+version='metadata-only'
+description='Debian package: Recursively searches directories for a regex pattern. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=ripgrep&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libuno-purpenvhelpergcc3-3t64'
+version='metadata-only'
+description='Debian package: LibreOffice UNO runtime environment -- "purpose environment" helper. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libuno-purpenvhelpergcc3-3t64&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

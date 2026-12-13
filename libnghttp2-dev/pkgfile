@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libnghttp2-dev'
+version='metadata-only'
+description='Debian package: library implementing HTTP/2 protocol (development files). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libnghttp2-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

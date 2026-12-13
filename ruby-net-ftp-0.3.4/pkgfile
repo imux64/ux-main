@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-net-ftp-0.3.4'
+version='metadata-only'
+description='Ruby gem net-ftp-0.3.4. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/net-ftp-0.3.4'
+source=()
+sha256=()
+depends=()
+catalog_only=1

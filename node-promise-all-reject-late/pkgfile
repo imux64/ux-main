@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-promise-all-reject-late'
+version='metadata-only'
+description='npm package promise-all-reject-late: Like Promise.all, but save rejections until all promises are resolved. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/promise-all-reject-late'
+source=()
+sha256=()
+depends=()
+catalog_only=1

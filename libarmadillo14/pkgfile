@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libarmadillo14'
+version='metadata-only'
+description='Debian package: streamlined C++ linear algebra library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libarmadillo14&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

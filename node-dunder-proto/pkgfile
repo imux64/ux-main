@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-dunder-proto'
+version='metadata-only'
+description='npm package dunder-proto: If available, the `Object.prototype.__proto__` accessor and mutator, call-bound. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/dunder-proto'
+source=()
+sha256=()
+depends=()
+catalog_only=1

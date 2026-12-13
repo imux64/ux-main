@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libopenh264-8'
+version='metadata-only'
+description='Debian package: OpenH264 Video Codec. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libopenh264-8&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

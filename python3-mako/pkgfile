@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-mako'
+version='metadata-only'
+description='Python distribution Mako: A super-fast templating language that borrows the best ideas from the existing templating languages.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/Mako/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

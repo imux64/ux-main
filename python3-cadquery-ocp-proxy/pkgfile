@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-cadquery-ocp-proxy'
+version='metadata-only'
+description='Python distribution cadquery-ocp-proxy: Proxy package to track cadquery_ocp / cadquery_ocp_novtk version. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/cadquery-ocp-proxy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

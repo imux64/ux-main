@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-nltk'
+version='metadata-only'
+description='Python distribution nltk: Natural Language Toolkit. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/nltk/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

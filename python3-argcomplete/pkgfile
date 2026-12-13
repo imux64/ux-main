@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='python3-argcomplete'
+version='metadata-only'
+description='Debian package: bash/zsh tab completion for argparse (for Python 3). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=python3-argcomplete&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

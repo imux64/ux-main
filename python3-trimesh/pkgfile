@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-trimesh'
+version='metadata-only'
+description='Python distribution trimesh: Import, export, process, analyze and view triangular meshes.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/trimesh/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,10 @@
+# GNU Binutils: assembler, linker, and binary utilities.
+name=binutils
+version=2.47
+description="GNU assembler, linker and binary utilities"
+url="https://www.gnu.org/software/binutils/"
+source=(https://ftp.gnu.org/gnu/binutils/binutils-$version.tar.bz2)
+sha256=(3068128c75cda9f898ccb4211d360246e8e195ffcc9dfb655b23ae23a54800e8)
+depends=(zlib)
+build_depends=(make)
+configure_args=(--enable-shared --enable-64-bit-bfd --disable-werror --disable-gprofng --with-system-zlib)

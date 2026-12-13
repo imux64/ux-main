@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='rubygems-integration'
+version='metadata-only'
+description='Debian package: integration of Debian Ruby packages with Rubygems. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=rubygems-integration&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

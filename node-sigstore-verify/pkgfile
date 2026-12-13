@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-sigstore-verify'
+version='metadata-only'
+description='npm package @sigstore/verify: Verification of Sigstore signatures. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@sigstore/verify'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for libtasn1
+name=libtasn1
+version=4.19.0
+description="ASN.1 library"
+url="https://www.gnu.org/software/libtasn1/"
+source=(https://ftp.gnu.org/gnu/libtasn1/libtasn1-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

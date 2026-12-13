@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-cloudpathlib'
+version='metadata-only'
+description='Python distribution cloudpathlib: pathlib-style classes for cloud storage services.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/cloudpathlib/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

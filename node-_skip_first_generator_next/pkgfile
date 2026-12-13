@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_skip_first_generator_next'
+version='metadata-only'
+description='npm package _skip_first_generator_next: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_skip_first_generator_next'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for libedit
+name=libedit
+version=20230828-3.1
+description="BSD command line editing library"
+url="https://thrysoee.dk/editline/"
+source=(https://thrysoee.dk/editline/libedit-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)
+configure_args=(--disable-static)

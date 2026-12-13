@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-smart-open'
+version='metadata-only'
+description='Python distribution smart_open: Utils for streaming large files (S3, HDFS, GCS, SFTP, Azure Blob Storage, gzip, bz2, zst...). External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/smart_open/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

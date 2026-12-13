@@ -1,0 +1,8 @@
+# pkgfile for which
+name=which
+version=2.21
+description="Shows the full path of commands"
+url="https://www.gnu.org/software/which/"
+source=(https://ftp.gnu.org/gnu/which/which-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-clone'
+version='metadata-only'
+description='npm package clone: deep cloning of objects and arrays. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/clone'
+source=()
+sha256=()
+depends=()
+catalog_only=1

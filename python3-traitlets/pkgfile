@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-traitlets'
+version='metadata-only'
+description='Python distribution traitlets: Traitlets Python configuration system. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/traitlets/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

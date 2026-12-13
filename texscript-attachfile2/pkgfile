@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live scripts tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texscript-attachfile2'
+version='metadata-only'
+description='TeX Live utility-script component: attachfile2. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=attachfile2'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

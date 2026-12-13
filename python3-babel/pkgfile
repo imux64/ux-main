@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-babel'
+version='metadata-only'
+description='Python distribution babel: Internationalization utilities. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/babel/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

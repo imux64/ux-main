@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='fonts-croscore'
+version='metadata-only'
+description='Debian package: width-compatible fonts for improved on-screen readability. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=fonts-croscore&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

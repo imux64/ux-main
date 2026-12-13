@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-statsmodels'
+version='metadata-only'
+description='Python distribution statsmodels: Statistical computations and models for Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/statsmodels/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

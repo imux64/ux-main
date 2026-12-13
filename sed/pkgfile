@@ -1,0 +1,8 @@
+# pkgfile for sed
+name=sed
+version=4.9
+description="Stream editor for filtering and transforming text"
+url="https://www.gnu.org/software/sed/"
+source=(https://ftp.gnu.org/gnu/sed/sed-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

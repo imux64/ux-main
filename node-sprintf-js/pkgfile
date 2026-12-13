@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-sprintf-js'
+version='metadata-only'
+description='npm package sprintf-js: JavaScript sprintf implementation. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/sprintf-js'
+source=()
+sha256=()
+depends=()
+catalog_only=1

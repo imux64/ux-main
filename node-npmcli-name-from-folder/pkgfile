@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npmcli-name-from-folder'
+version='metadata-only'
+description='npm package @npmcli/name-from-folder: Get the package name from a folder path. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@npmcli/name-from-folder'
+source=()
+sha256=()
+depends=()
+catalog_only=1

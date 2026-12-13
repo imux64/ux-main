@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libz3-4'
+version='metadata-only'
+description='Debian package: theorem prover from Microsoft Research - runtime libraries. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libz3-4&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

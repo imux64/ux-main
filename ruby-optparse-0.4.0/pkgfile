@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-optparse-0.4.0'
+version='metadata-only'
+description='Ruby gem optparse-0.4.0. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/optparse-0.4.0'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-rasterio'
+version='metadata-only'
+description='Python distribution rasterio: Fast and direct raster I/O for use with NumPy. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/rasterio/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

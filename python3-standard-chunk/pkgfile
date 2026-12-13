@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-standard-chunk'
+version='metadata-only'
+description='Python distribution standard-chunk: Standard library chunk redistribution. "dead battery".. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/standard-chunk/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

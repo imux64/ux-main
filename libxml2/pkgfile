@@ -1,0 +1,9 @@
+# pkgfile for libxml2
+name=libxml2
+version=2.12.4
+description="XML parsing library"
+url="https://gitlab.gnome.org/GNOME/libxml2"
+source=(https://download.gnome.org/sources/libxml2/2.12/libxml2-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(zlib xz)
+configure_args=(--without-python --disable-static)

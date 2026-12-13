@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-typer-slim'
+version='metadata-only'
+description='Python distribution typer-slim: Typer, build great CLIs. Easy to code. Based on Python type hints.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/typer-slim/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pypdf'
+version='metadata-only'
+description='Python distribution pypdf: A pure-python PDF library capable of splitting, merging, cropping, and transforming PDF files. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pypdf/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

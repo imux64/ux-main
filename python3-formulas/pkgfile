@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-formulas'
+version='metadata-only'
+description='Python distribution formulas: Parse and compile Excel formulas and workbooks in python code.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/formulas/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

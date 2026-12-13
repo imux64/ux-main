@@ -1,0 +1,13 @@
+# pkgfile for rust
+name=rust
+version=1.76.0
+description="Rust compiler and cargo (official x86_64 binary build)"
+url="https://www.rust-lang.org/"
+source=(https://static.rust-lang.org/dist/rust-$version-x86_64-unknown-linux-gnu.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+# x86_64 Linux only; installs the prebuilt toolchain from the official installer
+build() {
+  ./install.sh --prefix=/usr --destdir="$PKG" --disable-ldconfig --without=rust-docs
+}

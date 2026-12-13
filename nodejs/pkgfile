@@ -1,0 +1,15 @@
+# pkgfile for nodejs
+name=nodejs
+version=20.11.1
+description="JavaScript runtime built on V8"
+url="https://nodejs.org/"
+source=(https://nodejs.org/dist/v$version/node-v$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(python zlib)
+
+# very long build (V8)
+build() {
+  ./configure --prefix=/usr --shared-zlib
+  make
+  make DESTDIR="$PKG" install
+}

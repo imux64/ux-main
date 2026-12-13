@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-minipass-sized'
+version='metadata-only'
+description='npm package minipass-sized: A Minipass stream that raises an error if you get a different number of bytes than expected. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/minipass-sized'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-sympy'
+version='metadata-only'
+description='Python distribution sympy: Computer algebra system (CAS) in Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/sympy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

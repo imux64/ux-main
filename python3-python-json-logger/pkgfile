@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-python-json-logger'
+version='metadata-only'
+description='Python distribution python-json-logger: JSON Log Formatter for the Python Logging Package. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/python-json-logger/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

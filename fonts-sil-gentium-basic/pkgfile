@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='fonts-sil-gentium-basic'
+version='metadata-only'
+description='Debian package: smart Unicode font families (Basic and Book Basic) based on Gentium. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=fonts-sil-gentium-basic&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

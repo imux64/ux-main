@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live dvips tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texdvips-pst-cox'
+version='metadata-only'
+description='DVI/PostScript component: pst-cox. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=pst%20cox'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

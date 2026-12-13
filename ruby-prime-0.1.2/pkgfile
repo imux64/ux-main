@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-prime-0.1.2'
+version='metadata-only'
+description='Ruby gem prime-0.1.2. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/prime-0.1.2'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-libnpmsearch'
+version='metadata-only'
+description='npm package libnpmsearch: Programmatic API for searching in npm and compatible registries.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/libnpmsearch'
+source=()
+sha256=()
+depends=()
+catalog_only=1

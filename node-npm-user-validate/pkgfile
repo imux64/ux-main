@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npm-user-validate'
+version='metadata-only'
+description='npm package npm-user-validate: User validations for npm. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/npm-user-validate'
+source=()
+sha256=()
+depends=()
+catalog_only=1

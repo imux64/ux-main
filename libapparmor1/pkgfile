@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libapparmor1'
+version='metadata-only'
+description='Debian package: changehat AppArmor library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libapparmor1&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for pcre2
+name=pcre2
+version=10.42
+description="Perl-compatible regular expression library"
+url="https://github.com/PCRE2Project/pcre2"
+source=(https://github.com/PCRE2Project/pcre2/releases/download/pcre2-$version/pcre2-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--enable-pcre2-16 --enable-pcre2-32 --enable-jit --disable-static)

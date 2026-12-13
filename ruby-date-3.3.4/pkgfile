@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-date-3.3.4'
+version='metadata-only'
+description='Ruby gem date-3.3.4. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/date-3.3.4'
+source=()
+sha256=()
+depends=()
+catalog_only=1

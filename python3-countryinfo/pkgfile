@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-countryinfo'
+version='metadata-only'
+description='Python distribution countryinfo: countryinfo is a python module for returning data about countries, ISO info and states/provinces within them.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/countryinfo/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,8 @@
+# pkgfile for tcpdump
+name=tcpdump
+version=4.99.4
+description="Network packet analyzer"
+url="https://www.tcpdump.org/"
+source=(https://www.tcpdump.org/release/tcpdump-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libpcap)

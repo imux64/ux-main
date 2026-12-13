@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-xml-sax-pureperl-productions'
+version='metadata-only'
+description='Perl module XML::SAX::PurePerl::Productions detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/XML::SAX::PurePerl::Productions'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

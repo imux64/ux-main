@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-img-sharp-linuxmusl-x64'
+version='metadata-only'
+description='npm package @img/sharp-linuxmusl-x64: Prebuilt sharp for use with Linux (musl) x64. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@img/sharp-linuxmusl-x64'
+source=()
+sha256=()
+depends=()
+catalog_only=1

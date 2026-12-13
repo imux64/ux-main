@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-speechbrain'
+version='metadata-only'
+description='Python distribution speechbrain: All-in-one speech toolkit in pure Python and Pytorch. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/speechbrain/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

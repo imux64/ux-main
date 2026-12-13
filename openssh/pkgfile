@@ -1,0 +1,14 @@
+# pkgfile for openssh
+name=openssh
+version=9.6p1
+description="SSH client, server and tools"
+url="https://www.openssh.com/"
+source=(https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(openssl zlib)
+
+build() {
+  ./configure --prefix=/usr --sysconfdir=/etc/ssh --with-privsep-path=/var/lib/sshd
+  make
+  make DESTDIR="$PKG" install-nokeys
+}

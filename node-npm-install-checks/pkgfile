@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npm-install-checks'
+version='metadata-only'
+description='npm package npm-install-checks: Check the engines and platform fields in package.json. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/npm-install-checks'
+source=()
+sha256=()
+depends=()
+catalog_only=1

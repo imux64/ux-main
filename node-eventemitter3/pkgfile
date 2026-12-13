@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-eventemitter3'
+version='metadata-only'
+description='npm package eventemitter3: EventEmitter3 focuses on performance while maintaining a Node.js AND browser compatible interface.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/eventemitter3'
+source=()
+sha256=()
+depends=()
+catalog_only=1

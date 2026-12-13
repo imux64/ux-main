@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-has-symbols'
+version='metadata-only'
+description='npm package has-symbols: Determine if the JS environment has Symbol support. Supports spec, or shams.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/has-symbols'
+source=()
+sha256=()
+depends=()
+catalog_only=1

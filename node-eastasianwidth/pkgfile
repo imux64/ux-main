@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-eastasianwidth'
+version='metadata-only'
+description='npm package eastasianwidth: Get East Asian Width from a character.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/eastasianwidth'
+source=()
+sha256=()
+depends=()
+catalog_only=1

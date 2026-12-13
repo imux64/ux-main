@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jinja2'
+version='metadata-only'
+description='Python distribution Jinja2: A very fast and expressive template engine.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/Jinja2/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

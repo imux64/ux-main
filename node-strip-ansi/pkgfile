@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-strip-ansi'
+version='metadata-only'
+description='npm package strip-ansi: Strip ANSI escape codes from a string. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/strip-ansi'
+source=()
+sha256=()
+depends=()
+catalog_only=1

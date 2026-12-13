@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-svglib'
+version='metadata-only'
+description='Python distribution svglib: A pure-Python library for reading and converting SVG. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/svglib/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

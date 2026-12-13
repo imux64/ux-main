@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pretty-midi'
+version='metadata-only'
+description='Python distribution pretty_midi: Functions and classes for handling MIDI data conveniently.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pretty_midi/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

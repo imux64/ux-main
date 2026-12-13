@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-treeverse'
+version='metadata-only'
+description='npm package treeverse: Walk any kind of tree structure depth- or breadth-first. Supports promises and advanced map-reduce operations with a very small API.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/treeverse'
+source=()
+sha256=()
+depends=()
+catalog_only=1

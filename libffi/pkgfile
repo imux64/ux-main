@@ -1,0 +1,9 @@
+# pkgfile for libffi
+name=libffi
+version=3.4.4
+description="Portable foreign function interface library"
+url="https://sourceware.org/libffi/"
+source=(https://github.com/libffi/libffi/releases/download/v$version/libffi-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static --with-gcc-arch=native)

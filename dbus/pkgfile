@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.freedesktop.org/wiki/Software/dbus/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=dbus
+version=1.16.6
+description="Inter-process message bus system"
+url="https://www.freedesktop.org/wiki/Software/dbus/"
+source=(https://dbus.freedesktop.org/releases/dbus/dbus-$version.tar.xz)
+depends=(expat)
+build_depends=(meson ninja pkgconf)
+# Notes: Systemd integration and documentation/tests are disabled for IMUX.
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libexecdir=lib/dbus --buildtype=release --wrap-mode=nodownload \
+        -Dsystemd=disabled -Dtests=false -Ddocs=false
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

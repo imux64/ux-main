@@ -1,0 +1,13 @@
+# pkgfile for zip
+name=zip
+version=3.0
+description="Create ZIP archives"
+url="https://infozip.sourceforge.net/"
+source=(https://downloads.sourceforge.net/infozip/zip${version/./}.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  make -f unix/Makefile generic_gcc
+  make -f unix/Makefile prefix="$PKG/usr" MANDIR="$PKG/usr/share/man/man1" install
+}

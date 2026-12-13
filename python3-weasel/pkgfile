@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-weasel'
+version='metadata-only'
+description='Python distribution weasel: Weasel: A small and easy workflow system. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/weasel/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

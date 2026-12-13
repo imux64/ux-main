@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libgdk-pixbuf2.0-common'
+version='metadata-only'
+description='Debian package: GDK Pixbuf library - data files. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libgdk-pixbuf2.0-common&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,26 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.xfce.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libxfce4util
+version=4.20.0
+description="Utility library for Xfce"
+url="https://www.xfce.org/"
+source=(https://archive.xfce.org/src/xfce/libxfce4util/4.20/libxfce4util-$version.tar.bz2)
+depends=(glib)
+build_depends=(meson ninja pkgconf)
+# Notes: Official Xfce 4.20 stable source archive. The pkgfile detects upstream Meson or Autotools build metadata at build time.
+build_cwd=auto
+build() {
+    if [ -f meson.build ]; then
+        meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+        meson compile -C build
+        DESTDIR="$PKG" meson install -C build
+    elif [ -x ./configure ]; then
+        ./configure --prefix=/usr --sysconfdir=/etc --disable-static --disable-nls
+        make
+        make DESTDIR="$PKG" install
+    else
+        echo "No supported Meson or Autotools build entry point found" >&2
+        return 1
+    fi
+}

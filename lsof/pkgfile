@@ -1,0 +1,8 @@
+# pkgfile for lsof
+name=lsof
+version=4.99.3
+description="Lists open files"
+url="https://github.com/lsof-org/lsof"
+source=(https://github.com/lsof-org/lsof/releases/download/$version/lsof-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

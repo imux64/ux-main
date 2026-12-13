@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-lightgbm'
+version='metadata-only'
+description='Python distribution lightgbm: LightGBM Python-package. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/lightgbm/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

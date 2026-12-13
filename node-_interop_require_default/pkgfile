@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_interop_require_default'
+version='metadata-only'
+description='npm package _interop_require_default: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_interop_require_default'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,8 @@
+# pkgfile for findutils
+name=findutils
+version=4.9.0
+description="Find, locate and xargs"
+url="https://www.gnu.org/software/findutils/"
+source=(https://ftp.gnu.org/gnu/findutils/findutils-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

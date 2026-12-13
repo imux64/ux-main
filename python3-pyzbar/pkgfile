@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyzbar'
+version='metadata-only'
+description='Python distribution pyzbar: Read one-dimensional barcodes and QR codes from Python 2 and 3.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyzbar/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

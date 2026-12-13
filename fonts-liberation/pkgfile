@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='fonts-liberation'
+version='metadata-only'
+description='Debian package: fonts with the same metrics as Times, Arial and Courier. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=fonts-liberation&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

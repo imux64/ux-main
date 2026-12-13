@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-mhchemparser'
+version='metadata-only'
+description='npm package mhchemparser: Parser to convert mhchem syntax to LaTeX syntax, for downstream inclusion in MathJax, KaTeX and similar projects.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/mhchemparser'
+source=()
+sha256=()
+depends=()
+catalog_only=1

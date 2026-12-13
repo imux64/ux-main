@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/BLAKE2/libb2
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libb2
+version=0.98.1
+description="BLAKE2 hash function library"
+url="https://github.com/BLAKE2/libb2"
+source=(https://github.com/BLAKE2/libb2/releases/download/v$version/libb2-$version.tar.gz)
+depends=()
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

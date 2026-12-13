@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libreoffice-script-provider-python'
+version='metadata-only'
+description='Debian package: Python script support provider for LibreOffice scripting framework. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libreoffice-script-provider-python&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

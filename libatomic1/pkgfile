@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libatomic1'
+version='metadata-only'
+description='Debian package: support library providing __atomic built-in functions. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libatomic1&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.kernel.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=iproute2
+version=6.18.0
+description="Linux IP routing and traffic-control utilities"
+url="https://www.kernel.org/"
+source=(https://www.kernel.org/pub/linux/utils/net/iproute2/iproute2-$version.tar.xz)
+depends=(libcap)
+build_depends=(make)
+build_cwd=auto
+build() {
+    ./configure
+    make SBINDIR=/usr/bin CONFDIR=/etc/iproute2
+    make DESTDIR="$PKG" SBINDIR=/usr/bin CONFDIR=/etc/iproute2 install
+}

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-anyio'
+version='metadata-only'
+description='Python distribution anyio: High-level concurrency and networking framework on top of asyncio or Trio. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/anyio/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

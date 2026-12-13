@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-ezdxf'
+version='metadata-only'
+description='Python distribution ezdxf: A Python package to create/manipulate DXF drawings.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ezdxf/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

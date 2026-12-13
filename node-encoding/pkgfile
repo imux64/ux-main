@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-encoding'
+version='metadata-only'
+description='npm package encoding: Convert encodings, uses iconv-lite. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/encoding'
+source=()
+sha256=()
+depends=()
+catalog_only=1

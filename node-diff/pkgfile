@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-diff'
+version='metadata-only'
+description='npm package diff: A javascript text diff implementation.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/diff'
+source=()
+sha256=()
+depends=()
+catalog_only=1

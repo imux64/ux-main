@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-guitlogo'
+version='metadata-only'
+description='TeX Live macro/document component latex/guitlogo; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=guitlogo'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

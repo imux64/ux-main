@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-rdkit'
+version='metadata-only'
+description='Python distribution rdkit: A collection of chemoinformatics and machine-learning software written in C++ and Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/rdkit/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

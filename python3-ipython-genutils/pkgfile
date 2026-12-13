@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-ipython-genutils'
+version='metadata-only'
+description='Python distribution ipython-genutils: Vestigial utilities from IPython. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ipython-genutils/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-cssesc'
+version='metadata-only'
+description='npm package cssesc: A JavaScript library for escaping CSS strings and identifiers while generating the shortest possible ASCII-only output.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/cssesc'
+source=()
+sha256=()
+depends=()
+catalog_only=1

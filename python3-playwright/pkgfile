@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-playwright'
+version='metadata-only'
+description='Python distribution playwright: A high-level API to automate web browsers. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/playwright/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.infradead.org/~tgr/libnl/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libnl
+version=3.12.0
+description="Netlink protocol library and utilities"
+url="https://www.infradead.org/~tgr/libnl/"
+source=(https://www.kernel.org/pub/linux/libs/netlink/libnl3/libnl-$version.tar.gz)
+depends=()
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc --disable-static --disable-cli
+    make
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-clean-stack'
+version='metadata-only'
+description='npm package clean-stack: Clean up error stack traces. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/clean-stack'
+source=()
+sha256=()
+depends=()
+catalog_only=1

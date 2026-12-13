@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-l3build'
+version='metadata-only'
+description='TeX Live macro/document component latex/l3build; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=l3build'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

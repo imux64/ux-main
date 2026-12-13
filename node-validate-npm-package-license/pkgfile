@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-validate-npm-package-license'
+version='metadata-only'
+description='npm package validate-npm-package-license: Give me a string and I'\''ll tell you if it'\''s a valid npm package license string. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/validate-npm-package-license'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://xorg.freedesktop.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=xorg-libxfixes
+version=6.0.2
+description="X11 Fixes extension client library"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/lib/libXfixes-$version.tar.xz)
+depends=(libX11 xorgproto)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

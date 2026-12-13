@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-nbclient'
+version='metadata-only'
+description='Python distribution nbclient: A client library for executing notebooks. Formerly nbconvert'\''s ExecutePreprocessor.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/nbclient/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

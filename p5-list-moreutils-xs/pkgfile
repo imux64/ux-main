@@ -1,0 +1,9 @@
+# Catalog source: CRUX contrib PortDB
+name='p5-list-moreutils-xs'
+version='metadata-only'
+description='CRUX contrib port catalog entry (p5-list-moreutils-xs). Catalog metadata only; native Pakger recipe not imported.'
+url='https://crux.nu/ports/crux-3.8/contrib/p5-list-moreutils-xs/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

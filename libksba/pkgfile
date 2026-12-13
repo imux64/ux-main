@@ -1,0 +1,9 @@
+# pkgfile for libksba
+name=libksba
+version=1.6.5
+description="X.509 and CMS library"
+url="https://www.gnupg.org/"
+source=(https://www.gnupg.org/ftp/gcrypt/libksba/libksba-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libgpg-error)
+configure_args=(--disable-static)

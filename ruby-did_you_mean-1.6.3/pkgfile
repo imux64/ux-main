@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-did_you_mean-1.6.3'
+version='metadata-only'
+description='Ruby gem did_you_mean-1.6.3. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/did_you_mean-1.6.3'
+source=()
+sha256=()
+depends=()
+catalog_only=1

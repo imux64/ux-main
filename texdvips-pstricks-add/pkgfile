@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live dvips tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texdvips-pstricks-add'
+version='metadata-only'
+description='DVI/PostScript component: pstricks-add. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=pstricks%20add'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

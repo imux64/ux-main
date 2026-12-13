@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-emoji-regex'
+version='metadata-only'
+description='npm package emoji-regex: A regular expression to match all Emoji-only symbols as per the Unicode Standard.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/emoji-regex'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jedi'
+version='metadata-only'
+description='Python distribution jedi: An autocompletion tool for Python that can be used for text editors.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jedi/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

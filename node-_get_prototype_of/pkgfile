@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_get_prototype_of'
+version='metadata-only'
+description='npm package _get_prototype_of: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_get_prototype_of'
+source=()
+sha256=()
+depends=()
+catalog_only=1

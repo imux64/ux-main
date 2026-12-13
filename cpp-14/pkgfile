@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='cpp-14'
+version='metadata-only'
+description='Debian package: GNU C preprocessor. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=cpp-14&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

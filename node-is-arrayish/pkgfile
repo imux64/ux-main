@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-is-arrayish'
+version='metadata-only'
+description='npm package is-arrayish: Determines if an object can be used as an array. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/is-arrayish'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-just-diff'
+version='metadata-only'
+description='npm package just-diff: Return an object representing the diffs between two objects. Supports jsonPatch protocol. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/just-diff'
+source=()
+sha256=()
+depends=()
+catalog_only=1

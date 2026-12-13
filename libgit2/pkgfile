@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://libgit2.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libgit2
+version=1.9.7
+description="Portable C implementation of Git core methods"
+url="https://libgit2.org/"
+source=(https://github.com/libgit2/libgit2/archive/refs/tags/v$version.tar.gz)
+depends=(http-parser zlib openssl)
+build_depends=(cmake ninja)
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

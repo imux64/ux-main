@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='fonts-noto-cjk'
+version='metadata-only'
+description='Debian package: "No Tofu" font families with large Unicode coverage (CJK regular and bold). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=fonts-noto-cjk&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-oai-walnut'
+version='metadata-only'
+description='npm package @oai/walnut: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@oai/walnut'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='dpkg-dev'
+version='metadata-only'
+description='Debian package: Debian package development tools. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=dpkg-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

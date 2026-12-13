@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pydyf'
+version='metadata-only'
+description='Python distribution pydyf: A low-level PDF generator.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pydyf/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

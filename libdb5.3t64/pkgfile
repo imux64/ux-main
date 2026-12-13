@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libdb5.3t64'
+version='metadata-only'
+description='Debian package: Berkeley v5.3 Database Libraries [runtime]. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libdb5.3t64&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

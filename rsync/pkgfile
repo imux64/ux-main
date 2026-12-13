@@ -1,0 +1,9 @@
+# pkgfile for rsync
+name=rsync
+version=3.2.7
+description="Fast incremental file transfer"
+url="https://rsync.samba.org/"
+source=(https://download.samba.org/pub/rsync/src/rsync-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-xxhash --disable-zstd --disable-lz4 --disable-openssl)

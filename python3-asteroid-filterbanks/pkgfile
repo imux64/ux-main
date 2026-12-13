@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-asteroid-filterbanks'
+version='metadata-only'
+description='Python distribution asteroid-filterbanks: Asteroid'\''s filterbanks. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/asteroid-filterbanks/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

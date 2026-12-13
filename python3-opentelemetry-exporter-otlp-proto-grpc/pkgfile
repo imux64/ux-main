@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-opentelemetry-exporter-otlp-proto-grpc'
+version='metadata-only'
+description='Python distribution opentelemetry-exporter-otlp-proto-grpc: OpenTelemetry Collector Protobuf over gRPC Exporter. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/opentelemetry-exporter-otlp-proto-grpc/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

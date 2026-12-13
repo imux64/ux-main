@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-reline-0.5.10'
+version='metadata-only'
+description='Ruby gem reline-0.5.10. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/reline-0.5.10'
+source=()
+sha256=()
+depends=()
+catalog_only=1

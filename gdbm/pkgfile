@@ -1,0 +1,9 @@
+# pkgfile for gdbm
+name=gdbm
+version=1.23
+description="GNU database library"
+url="https://www.gnu.org/software/gdbm/"
+source=(https://ftp.gnu.org/gnu/gdbm/gdbm-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--enable-libgdbm-compat --disable-static)

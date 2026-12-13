@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-which'
+version='metadata-only'
+description='npm package which: Like which(1) unix command. Find the first instance of an executable in the PATH.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/which'
+source=()
+sha256=()
+depends=()
+catalog_only=1

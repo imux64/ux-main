@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pydot'
+version='metadata-only'
+description='Python distribution pydot: Python interface to Graphviz'\''s Dot. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pydot/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

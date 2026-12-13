@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_to_property_key'
+version='metadata-only'
+description='npm package _to_property_key: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_to_property_key'
+source=()
+sha256=()
+depends=()
+catalog_only=1

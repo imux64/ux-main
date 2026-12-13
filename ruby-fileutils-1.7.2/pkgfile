@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-fileutils-1.7.2'
+version='metadata-only'
+description='Ruby gem fileutils-1.7.2. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/fileutils-1.7.2'
+source=()
+sha256=()
+depends=()
+catalog_only=1

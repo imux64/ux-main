@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/anholt/libepoxy
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libepoxy
+version=1.5.10
+description="OpenGL function pointer management library"
+url="https://github.com/anholt/libepoxy"
+source=(https://github.com/anholt/libepoxy/archive/refs/tags/$version.tar.gz)
+depends=()
+build_depends=(meson ninja pkgconf)
+# Notes: Requires OpenGL/EGL development headers and libraries from the target graphics stack.
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

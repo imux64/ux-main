@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='uno-libs-private'
+version='metadata-only'
+description='Debian package: LibreOffice UNO runtime environment -- private libraries used by public ones. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=uno-libs-private&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

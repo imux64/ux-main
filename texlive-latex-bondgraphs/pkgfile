@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-bondgraphs'
+version='metadata-only'
+description='TeX Live macro/document component latex/bondgraphs; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=bondgraphs'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

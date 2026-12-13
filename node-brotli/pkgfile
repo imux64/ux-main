@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-brotli'
+version='metadata-only'
+description='npm package brotli: A port of the Brotli compression algorithm as used in WOFF2. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/brotli'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyscreeze'
+version='metadata-only'
+description='Python distribution PyScreeze: A simple, cross-platform screenshot module for Python 2 and 3.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/PyScreeze/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

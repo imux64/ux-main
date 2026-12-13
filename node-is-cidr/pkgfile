@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-is-cidr'
+version='metadata-only'
+description='npm package is-cidr: Check if a string is an IP address in CIDR notation. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/is-cidr'
+source=()
+sha256=()
+depends=()
+catalog_only=1

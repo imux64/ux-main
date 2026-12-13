@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-send2trash'
+version='metadata-only'
+description='Python distribution Send2Trash: Send file to trash natively under Mac OS X, Windows and Linux. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/Send2Trash/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

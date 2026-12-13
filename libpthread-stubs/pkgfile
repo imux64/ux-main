@@ -1,0 +1,8 @@
+# pkgfile for libpthread-stubs
+name=libpthread-stubs
+version=0.5
+description="Pthread stubs needed by libxcb"
+url="https://www.x.org/"
+source=(https://xorg.freedesktop.org/archive/individual/lib/libpthread-stubs-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-groovy'
+version='metadata-only'
+description='Python distribution groovy: A small Python library created to help developers protect their applications from Server Side Request Forgery (SSRF) attacks.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/groovy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

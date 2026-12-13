@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-arviz'
+version='metadata-only'
+description='Python distribution arviz: Expose features from _ArviZverse_ refactored packages together in the ``arviz`` namespace.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/arviz/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,8 @@
+# pkgfile for libtool
+name=libtool
+version=2.4.7
+description="Generic library support script"
+url="https://www.gnu.org/software/libtool/"
+source=(https://ftp.gnu.org/gnu/libtool/libtool-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(m4)

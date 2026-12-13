@@ -1,0 +1,8 @@
+# pkgfile for indent
+name=indent
+version=2.2.13
+description="C source code formatter"
+url="https://www.gnu.org/software/indent/"
+source=(https://ftp.gnu.org/gnu/indent/indent-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

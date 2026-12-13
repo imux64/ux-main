@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyttsx3'
+version='metadata-only'
+description='Python distribution pyttsx3: Text to Speech (TTS) library for Python 3. Works without internet connection or delay. Supports multiple TTS engines, including Sapi5, nsss, and espeak.. External ecosystem catalog only; not'
+url='https://pypi.org/project/pyttsx3/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

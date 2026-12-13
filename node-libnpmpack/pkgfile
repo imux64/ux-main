@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-libnpmpack'
+version='metadata-only'
+description='npm package libnpmpack: Programmatic API for the bits behind npm pack. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/libnpmpack'
+source=()
+sha256=()
+depends=()
+catalog_only=1

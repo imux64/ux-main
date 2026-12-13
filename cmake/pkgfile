@@ -1,0 +1,14 @@
+# pkgfile for cmake
+name=cmake
+version=3.28.3
+description="Cross-platform build system generator"
+url="https://cmake.org/"
+source=(https://github.com/Kitware/CMake/releases/download/v$version/cmake-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  ./bootstrap --prefix=/usr --parallel=$(nproc) -- -DCMAKE_USE_OPENSSL=OFF
+  make
+  make DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-cligj'
+version='metadata-only'
+description='Python distribution cligj: Click params for commmand line interfaces to GeoJSON. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/cligj/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

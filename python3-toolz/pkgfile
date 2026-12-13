@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-toolz'
+version='metadata-only'
+description='Python distribution toolz: List processing tools and functional utilities. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/toolz/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

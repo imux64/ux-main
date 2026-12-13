@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-audioop-lts'
+version='metadata-only'
+description='Python distribution audioop-lts: LTS Port of Python audioop. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/audioop-lts/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

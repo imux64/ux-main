@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-irb-1.13.1'
+version='metadata-only'
+description='Ruby gem irb-1.13.1. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/irb-1.13.1'
+source=()
+sha256=()
+depends=()
+catalog_only=1

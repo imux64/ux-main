@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-types-node'
+version='metadata-only'
+description='npm package @types/node: TypeScript definitions for node. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@types/node'
+source=()
+sha256=()
+depends=()
+catalog_only=1

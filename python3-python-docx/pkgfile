@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-python-docx'
+version='metadata-only'
+description='Python distribution python-docx: Create, read, and update Microsoft Word .docx files.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/python-docx/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jupyter-server-terminals'
+version='metadata-only'
+description='Python distribution jupyter_server_terminals: A Jupyter Server Extension Providing Terminals.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jupyter_server_terminals/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

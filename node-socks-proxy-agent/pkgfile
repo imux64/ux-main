@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-socks-proxy-agent'
+version='metadata-only'
+description='npm package socks-proxy-agent: A SOCKS proxy `http.Agent` implementation for HTTP and HTTPS. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/socks-proxy-agent'
+source=()
+sha256=()
+depends=()
+catalog_only=1

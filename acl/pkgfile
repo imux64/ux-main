@@ -1,0 +1,9 @@
+# pkgfile for acl
+name=acl
+version=2.3.2
+description="Access control list tools and library"
+url="https://savannah.nongnu.org/projects/acl"
+source=(https://download.savannah.nongnu.org/releases/acl/acl-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(attr)
+configure_args=(--disable-static)

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_is_native_function'
+version='metadata-only'
+description='npm package _is_native_function: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_is_native_function'
+source=()
+sha256=()
+depends=()
+catalog_only=1

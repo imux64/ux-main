@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-log-log4perl-level'
+version='metadata-only'
+description='Perl module Log::Log4perl::Level detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/Log::Log4perl::Level'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

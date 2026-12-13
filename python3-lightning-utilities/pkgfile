@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-lightning-utilities'
+version='metadata-only'
+description='Python distribution lightning-utilities: Lightning toolbox for across the our ecosystem.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/lightning-utilities/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

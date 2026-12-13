@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live dvips tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texdvips-tex-ps'
+version='metadata-only'
+description='DVI/PostScript component: tex-ps. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=tex%20ps'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

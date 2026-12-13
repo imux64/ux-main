@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-io-console-0.7.1'
+version='metadata-only'
+description='Ruby gem io-console-0.7.1. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/io-console-0.7.1'
+source=()
+sha256=()
+depends=()
+catalog_only=1

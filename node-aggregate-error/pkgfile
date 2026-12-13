@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-aggregate-error'
+version='metadata-only'
+description='npm package aggregate-error: Create an error from multiple errors. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/aggregate-error'
+source=()
+sha256=()
+depends=()
+catalog_only=1

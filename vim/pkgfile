@@ -1,0 +1,9 @@
+# pkgfile for vim
+name=vim
+version=9.1.0000
+description="Highly configurable text editor"
+url="https://www.vim.org/"
+source=(vim-$version.tar.gz::https://github.com/vim/vim/archive/refs/tags/v$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)
+configure_args=(--with-tlib=ncursesw --with-features=huge)

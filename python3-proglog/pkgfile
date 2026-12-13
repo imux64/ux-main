@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-proglog'
+version='metadata-only'
+description='Python distribution proglog: Log and progress bar manager for console, notebooks, web.... External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/proglog/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

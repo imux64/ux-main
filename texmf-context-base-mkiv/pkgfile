@@ -1,0 +1,11 @@
+# Catalog source: local TeXMF distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texmf-context-base-mkiv'
+version='metadata-only'
+description='TeXMF macro/document component context/base/mkiv; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=mkiv'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

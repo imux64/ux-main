@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jupyter-client'
+version='metadata-only'
+description='Python distribution jupyter_client: Jupyter protocol implementation and client libraries. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jupyter_client/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

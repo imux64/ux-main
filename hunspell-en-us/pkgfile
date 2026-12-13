@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='hunspell-en-us'
+version='metadata-only'
+description='Debian package: English_american dictionary for hunspell. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=hunspell-en-us&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

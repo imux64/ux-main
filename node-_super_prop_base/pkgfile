@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_super_prop_base'
+version='metadata-only'
+description='npm package _super_prop_base: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_super_prop_base'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-path-key'
+version='metadata-only'
+description='npm package path-key: Get the PATH environment variable key cross-platform. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/path-key'
+source=()
+sha256=()
+depends=()
+catalog_only=1

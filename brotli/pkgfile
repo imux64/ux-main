@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/google/brotli
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=brotli
+version=1.2.1
+description="Brotli compression library and tools"
+url="https://github.com/google/brotli"
+source=(https://github.com/google/brotli/archive/refs/tags/v$version.tar.gz)
+depends=()
+build_depends=(cmake ninja)
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

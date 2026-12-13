@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-iconv-lite'
+version='metadata-only'
+description='npm package iconv-lite: Convert character encodings in pure javascript.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/iconv-lite'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-markdownify'
+version='metadata-only'
+description='Python distribution markdownify: Convert HTML to markdown.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/markdownify/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

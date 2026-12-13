@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='librist4'
+version='metadata-only'
+description='Debian package: Reliable Internet Stream Transport -- shared library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=librist4&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

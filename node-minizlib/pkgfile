@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-minizlib'
+version='metadata-only'
+description='npm package minizlib: A small fast zlib stream built on [minipass](http://npm.im/minipass) and Node.js'\''s zlib binding.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/minizlib'
+source=()
+sha256=()
+depends=()
+catalog_only=1

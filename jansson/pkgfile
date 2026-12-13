@@ -1,0 +1,9 @@
+# pkgfile for jansson
+name=jansson
+version=2.14
+description="C library for JSON"
+url="https://github.com/akheron/jansson"
+source=(https://github.com/akheron/jansson/releases/download/v$version/jansson-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

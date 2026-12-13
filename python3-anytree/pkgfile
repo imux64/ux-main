@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-anytree'
+version='metadata-only'
+description='Python distribution anytree: Powerful and Lightweight Python Tree Data Structure with various plugins. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/anytree/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

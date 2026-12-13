@@ -1,0 +1,8 @@
+# pkgfile for patch
+name=patch
+version=2.7.6
+description="Apply diff files to originals"
+url="https://www.gnu.org/software/patch/"
+source=(https://ftp.gnu.org/gnu/patch/patch-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

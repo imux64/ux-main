@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-err-code'
+version='metadata-only'
+description='npm package err-code: Create an error with a code. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/err-code'
+source=()
+sha256=()
+depends=()
+catalog_only=1

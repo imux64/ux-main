@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-portfinder'
+version='metadata-only'
+description='npm package portfinder: A simple tool to find an open port on the current machine. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/portfinder'
+source=()
+sha256=()
+depends=()
+catalog_only=1

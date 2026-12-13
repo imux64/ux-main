@@ -1,0 +1,15 @@
+# BusyBox multi-call binary. Deliberately install the single binary only so it
+# does not overwrite GNU coreutils or other commands on an IMUX host.
+name=busybox
+version=1.38.0
+description="BusyBox compact Unix utilities in a single executable"
+url="https://busybox.net/"
+source=(https://busybox.net/downloads/busybox-$version.tar.bz2)
+sha256=(34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2)
+depends=()
+build_depends=(make)
+build() {
+    make defconfig
+    make
+    install -Dm755 busybox "$PKG/usr/bin/busybox"
+}

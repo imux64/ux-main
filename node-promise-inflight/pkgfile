@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-promise-inflight'
+version='metadata-only'
+description='npm package promise-inflight: One promise for multiple requests in flight to avoid async duplication. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/promise-inflight'
+source=()
+sha256=()
+depends=()
+catalog_only=1

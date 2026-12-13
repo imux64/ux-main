@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npm-packlist'
+version='metadata-only'
+description='npm package npm-packlist: Get a list of the files to add from a folder into an npm package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/npm-packlist'
+source=()
+sha256=()
+depends=()
+catalog_only=1

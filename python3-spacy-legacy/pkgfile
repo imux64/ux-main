@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-spacy-legacy'
+version='metadata-only'
+description='Python distribution spacy-legacy: Legacy registered functions for spaCy backwards compatibility. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/spacy-legacy/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

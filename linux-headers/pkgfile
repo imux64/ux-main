@@ -1,0 +1,13 @@
+# Linux userspace kernel headers from the maintained 6.12 LTS series.
+name=linux-headers
+version=6.12.121
+description="Linux kernel UAPI headers for userspace development"
+url="https://www.kernel.org/"
+source=(https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-$version.tar.xz)
+build_depends=(make perl)
+build_cwd=source
+build() {
+    cd "$SRC/linux-$version"
+    make mrproper
+    make headers_install INSTALL_HDR_PATH="$PKG/usr"
+}

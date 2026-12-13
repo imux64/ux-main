@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://supertuxkart.net/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=supertuxkart
+version=1.5
+description="3D kart racing game"
+url="https://supertuxkart.net/"
+source=(https://github.com/supertuxkart/stk-code/archive/refs/tags/$version.tar.gz)
+depends=(sdl2 openal-soft libvorbis libogg curl freetype zlib)
+build_depends=(cmake ninja)
+# Notes: Source build recipe. The project also needs its upstream media assets and Irrlicht-based engine dependencies; review build output before enabling in a production repo.
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

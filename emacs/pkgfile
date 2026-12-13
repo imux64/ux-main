@@ -1,0 +1,9 @@
+# pkgfile for emacs
+name=emacs
+version=29.2
+description="Extensible text editor (terminal build, no X)"
+url="https://www.gnu.org/software/emacs/"
+source=(https://ftp.gnu.org/gnu/emacs/emacs-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)
+configure_args=(--without-x --without-sound --with-gnutls=no --with-native-compilation=no --without-json)

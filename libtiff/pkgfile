@@ -1,0 +1,9 @@
+# pkgfile for libtiff
+name=libtiff
+version=4.6.0
+description="TIFF image library and tools"
+url="https://libtiff.gitlab.io/libtiff/"
+source=(https://download.osgeo.org/libtiff/tiff-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(zlib libjpeg-turbo xz)
+configure_args=(--disable-static)

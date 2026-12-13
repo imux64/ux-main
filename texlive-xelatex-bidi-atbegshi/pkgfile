@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-xelatex-bidi-atbegshi'
+version='metadata-only'
+description='TeX Live macro/document component xelatex/bidi-atbegshi; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=bidi-atbegshi'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

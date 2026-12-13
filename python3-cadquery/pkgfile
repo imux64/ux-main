@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-cadquery'
+version='metadata-only'
+description='Python distribution cadquery: CadQuery is a parametric scripting language for creating and traversing CAD models. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/cadquery/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

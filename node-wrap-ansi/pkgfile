@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-wrap-ansi'
+version='metadata-only'
+description='npm package wrap-ansi: Wordwrap a string with ANSI escape codes. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/wrap-ansi'
+source=()
+sha256=()
+depends=()
+catalog_only=1

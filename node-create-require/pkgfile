@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-create-require'
+version='metadata-only'
+description='npm package create-require: Polyfill for Node.js module.createRequire (<= v12.2.0). External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/create-require'
+source=()
+sha256=()
+depends=()
+catalog_only=1

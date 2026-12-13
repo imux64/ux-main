@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-trame-client'
+version='metadata-only'
+description='Python distribution trame-client: Internal client of trame. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/trame-client/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

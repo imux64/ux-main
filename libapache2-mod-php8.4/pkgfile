@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libapache2-mod-php8.4'
+version='metadata-only'
+description='Debian package: server-side, HTML-embedded scripting language (Apache 2 module). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libapache2-mod-php8.4&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

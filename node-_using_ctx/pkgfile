@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_using_ctx'
+version='metadata-only'
+description='npm package _using_ctx: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_using_ctx'
+source=()
+sha256=()
+depends=()
+catalog_only=1

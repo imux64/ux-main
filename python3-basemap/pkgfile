@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-basemap'
+version='metadata-only'
+description='Python distribution basemap: Plot data on map projections with matplotlib. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/basemap/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

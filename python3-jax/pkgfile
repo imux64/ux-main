@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jax'
+version='metadata-only'
+description='Python distribution jax: Differentiate, compile, and transform Numpy code.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jax/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,8 @@
+# pkgfile for diffutils
+name=diffutils
+version=3.10
+description="Show differences between files (diff, cmp, sdiff)"
+url="https://www.gnu.org/software/diffutils/"
+source=(https://ftp.gnu.org/gnu/diffutils/diffutils-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

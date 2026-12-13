@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-archy'
+version='metadata-only'
+description='npm package archy: render nested hierarchies `npm ls` style with unicode pipes. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/archy'
+source=()
+sha256=()
+depends=()
+catalog_only=1

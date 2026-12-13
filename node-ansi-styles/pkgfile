@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ansi-styles'
+version='metadata-only'
+description='npm package ansi-styles: ANSI escape codes for styling strings in the terminal. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ansi-styles'
+source=()
+sha256=()
+depends=()
+catalog_only=1

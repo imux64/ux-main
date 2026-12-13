@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='xauth'
+version='metadata-only'
+description='Debian package: X authentication utility. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=xauth&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,15 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/rhboot/efivar
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=efivar
+version=39
+description="UEFI variable library and tools"
+url="https://github.com/rhboot/efivar"
+source=(https://github.com/rhboot/efivar/archive/refs/tags/$version.tar.gz)
+depends=()
+build_depends=(make)
+build_cwd=auto
+build() {
+    make
+    make DESTDIR="$PKG" libdir=/usr/lib install
+}

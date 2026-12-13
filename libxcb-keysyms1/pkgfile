@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libxcb-keysyms1'
+version='metadata-only'
+description='Debian package: utility libraries for X C Binding -- keysyms. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libxcb-keysyms1&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

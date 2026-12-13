@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-promise-retry'
+version='metadata-only'
+description='npm package promise-retry: Retries a function that returns a promise, leveraging the power of the retry module.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/promise-retry'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-fontkit'
+version='metadata-only'
+description='npm package fontkit: An advanced font engine for Node and the browser. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/fontkit'
+source=()
+sha256=()
+depends=()
+catalog_only=1

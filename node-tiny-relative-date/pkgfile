@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-tiny-relative-date'
+version='metadata-only'
+description='npm package tiny-relative-date: Tiny function that provides relative, human-readable dates.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/tiny-relative-date'
+source=()
+sha256=()
+depends=()
+catalog_only=1

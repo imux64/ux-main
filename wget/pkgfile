@@ -1,0 +1,9 @@
+# pkgfile for wget
+name=wget
+version=1.21.4
+description="Non-interactive network downloader"
+url="https://www.gnu.org/software/wget/"
+source=(https://ftp.gnu.org/gnu/wget/wget-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(openssl pkgconf zlib)
+configure_args=(--with-ssl=openssl --without-libpsl --disable-pcre --disable-pcre2)

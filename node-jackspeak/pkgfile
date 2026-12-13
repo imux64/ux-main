@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-jackspeak'
+version='metadata-only'
+description='npm package jackspeak: A very strict and proper argument parser.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/jackspeak'
+source=()
+sha256=()
+depends=()
+catalog_only=1

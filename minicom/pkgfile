@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://salsa.debian.org/minicom-team/minicom
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=minicom
+version=2.10
+description="Serial communication terminal"
+url="https://salsa.debian.org/minicom-team/minicom"
+source=(https://salsa.debian.org/minicom-team/minicom/-/archive/$version/minicom-$version.tar.gz)
+depends=(ncurses)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    ./autogen.sh
+    ./configure --prefix=/usr --sysconfdir=/etc --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

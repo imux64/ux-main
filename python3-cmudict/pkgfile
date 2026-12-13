@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-cmudict'
+version='metadata-only'
+description='Python distribution cmudict: A versioned python wrapper package for The CMU Pronouncing Dictionary data files.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/cmudict/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

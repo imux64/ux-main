@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-alembic'
+version='metadata-only'
+description='Python distribution alembic: A database migration tool for SQLAlchemy.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/alembic/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

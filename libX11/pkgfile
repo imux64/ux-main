@@ -1,0 +1,9 @@
+# pkgfile for libX11
+name=libX11
+version=1.8.7
+description="Xlib client library"
+url="https://www.x.org/"
+source=(https://xorg.freedesktop.org/archive/individual/lib/libX11-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(xorgproto xtrans libxcb)
+configure_args=(--disable-static --disable-specs)

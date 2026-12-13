@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libxslt1-dev'
+version='metadata-only'
+description='Debian package: XSLT 1.0 processing library - development kit. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libxslt1-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

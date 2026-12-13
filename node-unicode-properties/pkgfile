@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-unicode-properties'
+version='metadata-only'
+description='npm package unicode-properties: Provides fast access to unicode character properties. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/unicode-properties'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for libbsd
+name=libbsd
+version=0.11.8
+description="Utility functions from BSD systems"
+url="https://libbsd.freedesktop.org/"
+source=(https://libbsd.freedesktop.org/releases/libbsd-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libmd)
+configure_args=(--disable-static)

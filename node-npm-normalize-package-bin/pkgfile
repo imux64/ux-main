@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npm-normalize-package-bin'
+version='metadata-only'
+description='npm package npm-normalize-package-bin: Turn any flavor of allowable package.json bin into a normalized object. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/npm-normalize-package-bin'
+source=()
+sha256=()
+depends=()
+catalog_only=1

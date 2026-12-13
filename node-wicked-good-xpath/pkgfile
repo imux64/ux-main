@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-wicked-good-xpath'
+version='metadata-only'
+description='npm package wicked-good-xpath: Pure JS implementation of the DOM Level 3 XPath specification. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/wicked-good-xpath'
+source=()
+sha256=()
+depends=()
+catalog_only=1

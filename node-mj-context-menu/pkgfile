@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-mj-context-menu'
+version='metadata-only'
+description='npm package mj-context-menu: A generic context menu. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/mj-context-menu'
+source=()
+sha256=()
+depends=()
+catalog_only=1

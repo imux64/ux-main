@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='python3-numpy-dev'
+version='metadata-only'
+description='Debian package: Python library for numerical computations (Python 3 headers). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=python3-numpy-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

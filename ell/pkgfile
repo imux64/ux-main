@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://git.kernel.org/pub/scm/libs/ell/ell.git/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=ell
+version=0.76
+description="Embedded Linux Library used by wireless services"
+url="https://git.kernel.org/pub/scm/libs/ell/ell.git/"
+source=(https://www.kernel.org/pub/linux/libs/ell/ell-$version.tar.xz)
+depends=()
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# pkgfile for libxslt
+name=libxslt
+version=1.1.39
+description="XSLT processing library"
+url="https://gitlab.gnome.org/GNOME/libxslt"
+source=(https://download.gnome.org/sources/libxslt/1.1/libxslt-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libxml2)
+configure_args=(--without-python --disable-static)

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-h5py'
+version='metadata-only'
+description='Python distribution h5py: Read and write HDF5 files from Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/h5py/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

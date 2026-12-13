@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libidn2-dev'
+version='metadata-only'
+description='Debian package: Internationalized domain names (IDNA2008/TR46) development files. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libidn2-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

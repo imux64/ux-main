@@ -1,0 +1,8 @@
+# pkgfile for gmp
+name=gmp
+version=6.3.0
+description="GNU multiple precision arithmetic library"
+url="https://www.gnu.org/software/gmp/"
+source=(https://ftp.gnu.org/gnu/gmp/gmp-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

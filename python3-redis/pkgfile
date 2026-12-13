@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='python3-redis'
+version='metadata-only'
+description='Debian package: Python bindings for Redis, a persistent key-value database. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=python3-redis&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

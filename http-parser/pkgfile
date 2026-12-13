@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/nodejs/http-parser
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=http-parser
+version=2.9.4
+description="HTTP request and response parser library"
+url="https://github.com/nodejs/http-parser"
+source=(https://github.com/nodejs/http-parser/archive/refs/tags/v$version.tar.gz)
+depends=()
+build_depends=(make)
+build_cwd=auto
+build() {
+    make library
+    install -Dm644 libhttp_parser.a "$PKG/usr/lib/libhttp_parser.a"
+    install -Dm644 http_parser.h "$PKG/usr/include/http_parser.h"
+}

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-fastapi'
+version='metadata-only'
+description='Python distribution fastapi: FastAPI framework, high performance, easy to learn, fast to code, ready for production. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/fastapi/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

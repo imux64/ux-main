@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-string-split-by'
+version='metadata-only'
+description='npm package string-split-by: Split string by any separator excluding brackets, quotes and escaped characters. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/string-split-by'
+source=()
+sha256=()
+depends=()
+catalog_only=1

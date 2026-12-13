@@ -1,0 +1,8 @@
+# pkgfile for xtrans
+name=xtrans
+version=1.5.0
+description="X transport library"
+url="https://www.x.org/"
+source=(https://xorg.freedesktop.org/archive/individual/lib/xtrans-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://docs.xfce.org/apps/xfce4-terminal/start
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=xfce4-terminal
+version=1.1.5
+description="Terminal emulator for Xfce"
+url="https://docs.xfce.org/apps/xfce4-terminal/start"
+source=(https://archive.xfce.org/src/apps/xfce4-terminal/1.1/xfce4-terminal-$version.tar.bz2)
+depends=(gtk3 libxfce4ui vte)
+build_depends=(meson ninja pkgconf)
+# Notes: Requires VTE; VTE is supplied as another recipe below.
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

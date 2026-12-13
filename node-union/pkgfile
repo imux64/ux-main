@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-union'
+version='metadata-only'
+description='npm package union: A hybrid buffered / streaming middleware kernel backwards compatible with connect.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/union'
+source=()
+sha256=()
+depends=()
+catalog_only=1

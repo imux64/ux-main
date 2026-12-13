@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-postcss-selector-parser'
+version='metadata-only'
+description='npm package postcss-selector-parser: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/postcss-selector-parser'
+source=()
+sha256=()
+depends=()
+catalog_only=1

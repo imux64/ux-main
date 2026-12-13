@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libxcb-render-util0'
+version='metadata-only'
+description='Debian package: utility libraries for X C Binding -- render-util. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libxcb-render-util0&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

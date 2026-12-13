@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-iniconfig'
+version='metadata-only'
+description='Python distribution iniconfig: brain-dead simple config-ini parsing. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/iniconfig/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

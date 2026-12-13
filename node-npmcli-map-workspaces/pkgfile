@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npmcli-map-workspaces'
+version='metadata-only'
+description='npm package @npmcli/map-workspaces: Retrieves a name:pathname Map for a given workspaces config. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@npmcli/map-workspaces'
+source=()
+sha256=()
+depends=()
+catalog_only=1

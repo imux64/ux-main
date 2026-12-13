@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_new_arrow_check'
+version='metadata-only'
+description='npm package _new_arrow_check: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_new_arrow_check'
+source=()
+sha256=()
+depends=()
+catalog_only=1

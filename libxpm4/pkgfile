@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libxpm4'
+version='metadata-only'
+description='Debian package: X11 pixmap library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libxpm4&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

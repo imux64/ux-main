@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live scripts tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texscript-citation-style-language'
+version='metadata-only'
+description='TeX Live utility-script component: citation-style-language. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=citation%20style%20language'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

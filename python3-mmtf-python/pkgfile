@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-mmtf-python'
+version='metadata-only'
+description='Python distribution mmtf-python: A decoding libary for the PDB mmtf format. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/mmtf-python/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

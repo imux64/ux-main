@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-baseline-browser-mapping'
+version='metadata-only'
+description='npm package baseline-browser-mapping: A library for obtaining browser versions with their maximum supported Baseline feature set and Widely Available status.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/baseline-browser-mapping'
+source=()
+sha256=()
+depends=()
+catalog_only=1

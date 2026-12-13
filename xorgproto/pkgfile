@@ -1,0 +1,8 @@
+# pkgfile for xorgproto
+name=xorgproto
+version=2023.2
+description="X.Org protocol headers"
+url="https://www.x.org/"
+source=(https://xorg.freedesktop.org/archive/individual/proto/xorgproto-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

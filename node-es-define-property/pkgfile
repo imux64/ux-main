@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-es-define-property'
+version='metadata-only'
+description='npm package es-define-property: `Object.defineProperty`, but not IE 8'\''s broken one.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/es-define-property'
+source=()
+sha256=()
+depends=()
+catalog_only=1

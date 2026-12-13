@@ -1,0 +1,9 @@
+# pkgfile for flac
+name=flac
+version=1.4.3
+description="Free Lossless Audio Codec"
+url="https://xiph.org/flac/"
+source=(https://downloads.xiph.org/releases/flac/flac-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libogg)
+configure_args=(--disable-static --disable-thorough-tests)

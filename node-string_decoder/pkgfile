@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-string_decoder'
+version='metadata-only'
+description='npm package string_decoder: The string_decoder module from Node core. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/string_decoder'
+source=()
+sha256=()
+depends=()
+catalog_only=1

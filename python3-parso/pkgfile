@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-parso'
+version='metadata-only'
+description='Python distribution parso: A Python Parser. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/parso/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

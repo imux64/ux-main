@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jaxlib'
+version='metadata-only'
+description='Python distribution jaxlib: XLA library for JAX. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jaxlib/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://gitlab.gnome.org/GNOME/vte
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=vte
+version=0.82.0
+description="Terminal emulator widget for GTK applications"
+url="https://gitlab.gnome.org/GNOME/vte"
+source=(https://download.gnome.org/sources/vte/0.82/vte-$version.tar.xz)
+depends=(gtk3 pango glib)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

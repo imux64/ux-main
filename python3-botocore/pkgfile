@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-botocore'
+version='metadata-only'
+description='Python distribution botocore: Low-level, data-driven core of boto 3.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/botocore/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

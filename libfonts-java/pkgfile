@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libfonts-java'
+version='metadata-only'
+description='Debian package: Java fonts layouting library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libfonts-java&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

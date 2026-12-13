@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-torchvision'
+version='metadata-only'
+description='Python distribution torchvision: image and video datasets and models for torch deep learning. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/torchvision/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

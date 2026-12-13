@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-hasown'
+version='metadata-only'
+description='npm package hasown: A robust, ES3 compatible, "has own property" predicate.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/hasown'
+source=()
+sha256=()
+depends=()
+catalog_only=1

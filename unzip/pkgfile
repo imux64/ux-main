@@ -1,0 +1,13 @@
+# pkgfile for unzip
+name=unzip
+version=6.0
+description="Extract ZIP archives"
+url="https://infozip.sourceforge.net/"
+source=(https://downloads.sourceforge.net/infozip/unzip${version/./}.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  make -f unix/Makefile LOC="-std=gnu89 -Wno-implicit-function-declaration -Wno-int-conversion" generic
+  make -f unix/Makefile prefix="$PKG/usr" MANDIR="$PKG/usr/share/man/man1" install
+}

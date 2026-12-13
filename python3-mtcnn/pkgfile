@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-mtcnn'
+version='metadata-only'
+description='Python distribution mtcnn: Multitask Cascaded Convolutional Networks for face detection and alignment (MTCNN) in Python >= 3.10 and TensorFlow >= 2.12. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/mtcnn/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

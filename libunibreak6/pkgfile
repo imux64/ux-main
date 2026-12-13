@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libunibreak6'
+version='metadata-only'
+description='Debian package: line breaking library for Unicode (shared library). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libunibreak6&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

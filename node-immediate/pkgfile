@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-immediate'
+version='metadata-only'
+description='npm package immediate: A cross browser microtask library. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/immediate'
+source=()
+sha256=()
+depends=()
+catalog_only=1

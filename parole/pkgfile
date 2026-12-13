@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://docs.xfce.org/apps/parole/start
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=parole
+version=4.20.0
+description="Media player for the Xfce desktop"
+url="https://docs.xfce.org/apps/parole/start"
+source=(https://archive.xfce.org/src/apps/parole/4.20/parole-$version.tar.bz2)
+depends=(gtk3 gstreamer libxfce4ui)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-shdoc'
+version='metadata-only'
+description='TeX Live macro/document component latex/shdoc; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=shdoc'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libmount1'
+version='metadata-only'
+description='Debian package: device mounting library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libmount1&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for libXau
+name=libXau
+version=1.0.11
+description="X authorization library"
+url="https://www.x.org/"
+source=(https://xorg.freedesktop.org/archive/individual/lib/libXau-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(xorgproto)
+configure_args=(--disable-static)

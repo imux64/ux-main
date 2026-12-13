@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-asn1crypto'
+version='metadata-only'
+description='Python distribution asn1crypto: Fast ASN.1 parser and serializer with definitions for private keys, public keys, certificates, CRL, OCSP, CMS, PKCS#3, PKCS#7, PKCS#8, PKCS#12, PKCS#5, X.509 and TSP. External ecosystem ca'
+url='https://pypi.org/project/asn1crypto/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

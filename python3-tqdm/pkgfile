@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-tqdm'
+version='metadata-only'
+description='Python distribution tqdm: Fast, Extensible Progress Meter. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/tqdm/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

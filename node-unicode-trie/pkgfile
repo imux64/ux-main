@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-unicode-trie'
+version='metadata-only'
+description='npm package unicode-trie: Unicode Trie data structure for fast character metadata lookup, ported from ICU. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/unicode-trie'
+source=()
+sha256=()
+depends=()
+catalog_only=1

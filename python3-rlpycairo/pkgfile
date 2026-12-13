@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-rlpycairo'
+version='metadata-only'
+description='Python distribution rlPyCairo: Plugin backend renderer for reportlab.graphics.renderPM. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/rlPyCairo/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-namex'
+version='metadata-only'
+description='Python distribution namex: A simple utility to separate the implementation of your Python package and its public API surface.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/namex/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

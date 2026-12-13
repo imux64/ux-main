@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-julius'
+version='metadata-only'
+description='Python distribution julius: Nice DSP sweets: resampling, FFT Convolutions. All with PyTorch, differentiable and with CUDA support.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/julius/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

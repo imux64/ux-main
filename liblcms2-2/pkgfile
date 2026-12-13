@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='liblcms2-2'
+version='metadata-only'
+description='Debian package: Little CMS 2 color management library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=liblcms2-2&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

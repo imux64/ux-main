@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pdfplumber'
+version='metadata-only'
+description='Python distribution pdfplumber: Plumb a PDF for detailed information about each char, rectangle, and line.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pdfplumber/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

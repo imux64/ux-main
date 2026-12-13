@@ -1,0 +1,11 @@
+# Catalog source: curated upstream project catalog
+# Availability: metadata only; not a Pakger build recipe
+name='lxsession'
+version='metadata-only'
+description='Session manager from LXDE; catalog metadata only.'
+url='https://github.com/lxde/lxsession'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

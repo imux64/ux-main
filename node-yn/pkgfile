@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-yn'
+version='metadata-only'
+description='npm package yn: Parse yes/no like values. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/yn'
+source=()
+sha256=()
+depends=()
+catalog_only=1

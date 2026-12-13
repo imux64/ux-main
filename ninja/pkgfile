@@ -1,0 +1,13 @@
+# pkgfile for ninja
+name=ninja
+version=1.11.1
+description="Small, fast build system"
+url="https://ninja-build.org/"
+source=(ninja-$version.tar.gz::https://github.com/ninja-build/ninja/archive/v$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(python)
+
+build() {
+  python3 configure.py --bootstrap
+  install -Dm755 ninja "$PKG/usr/bin/ninja"
+}

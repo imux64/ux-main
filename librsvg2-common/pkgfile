@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='librsvg2-common'
+version='metadata-only'
+description='Debian package: SAX-based renderer library for SVG files (extra runtime). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=librsvg2-common&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

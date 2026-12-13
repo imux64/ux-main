@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ignore-walk'
+version='metadata-only'
+description='npm package ignore-walk: Nested/recursive `.gitignore`/`.npmignore` parsing and filtering.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ignore-walk'
+source=()
+sha256=()
+depends=()
+catalog_only=1

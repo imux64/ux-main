@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: http://software.schmorp.de/pkg/libev.html
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libev
+version=4.33
+description="High-performance event loop library"
+url="http://software.schmorp.de/pkg/libev.html"
+source=(http://dist.schmorp.de/libev/Attic/libev-$version.tar.gz)
+depends=()
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

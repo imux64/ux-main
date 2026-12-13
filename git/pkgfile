@@ -1,0 +1,14 @@
+# pkgfile for git
+name=git
+version=2.43.0
+description="Distributed version control system (without perl/python/tcl parts)"
+url="https://git-scm.com/"
+source=(https://mirrors.edge.kernel.org/pub/software/scm/git/git-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(curl openssl zlib expat)
+
+build() {
+  local opts="prefix=/usr NO_PERL=1 NO_PYTHON=1 NO_TCLTK=1 NO_GETTEXT=1"
+  make $opts
+  make $opts DESTDIR="$PKG" install
+}

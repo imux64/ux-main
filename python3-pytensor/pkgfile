@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pytensor'
+version='metadata-only'
+description='Python distribution pytensor: Optimizing compiler for evaluating mathematical expressions on CPUs and GPUs.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pytensor/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

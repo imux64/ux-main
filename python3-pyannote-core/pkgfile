@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyannote-core'
+version='metadata-only'
+description='Python distribution pyannote-core: Advanced data structures for handling temporal segments with attached labels. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyannote-core/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

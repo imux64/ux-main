@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-strscan-3.0.9'
+version='metadata-only'
+description='Ruby gem strscan-3.0.9. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/strscan-3.0.9'
+source=()
+sha256=()
+depends=()
+catalog_only=1

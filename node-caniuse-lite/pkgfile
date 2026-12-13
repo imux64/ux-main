@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-caniuse-lite'
+version='metadata-only'
+description='npm package caniuse-lite: A smaller version of caniuse-db, with only the essentials!. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/caniuse-lite'
+source=()
+sha256=()
+depends=()
+catalog_only=1

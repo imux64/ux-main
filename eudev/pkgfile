@@ -1,0 +1,21 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://github.com/eudev-project/eudev
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=eudev
+version=3.2.14
+description="Device manager and udev-compatible daemon"
+url="https://github.com/eudev-project/eudev"
+source=(https://github.com/eudev-project/eudev/releases/download/v$version/eudev-$version.tar.gz)
+depends=(kmod gperf libcap)
+build_depends=(autoconf automake libtool make pkgconf)
+# Notes: System integration still requires IMUX service scripts and device-node policy.
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

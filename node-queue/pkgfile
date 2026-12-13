@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-queue'
+version='metadata-only'
+description='npm package queue: asynchronous function queue with adjustable concurrency. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/queue'
+source=()
+sha256=()
+depends=()
+catalog_only=1

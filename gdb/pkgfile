@@ -1,0 +1,9 @@
+# pkgfile for gdb
+name=gdb
+version=14.2
+description="GNU debugger"
+url="https://www.gnu.org/software/gdb/"
+source=(https://ftp.gnu.org/gnu/gdb/gdb-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses readline zlib gmp mpfr)
+configure_args=(--with-system-readline --with-system-zlib --disable-nls)

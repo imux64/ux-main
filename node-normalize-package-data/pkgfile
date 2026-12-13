@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-normalize-package-data'
+version='metadata-only'
+description='npm package normalize-package-data: Normalizes data that can be found in package.json files.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/normalize-package-data'
+source=()
+sha256=()
+depends=()
+catalog_only=1

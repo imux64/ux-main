@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='icu-devtools'
+version='metadata-only'
+description='Debian package: Development utilities for International Components for Unicode. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=icu-devtools&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

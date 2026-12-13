@@ -1,0 +1,9 @@
+# pkgfile for libevent
+name=libevent
+version=2.1.12
+description="Asynchronous event notification library"
+url="https://libevent.org/"
+source=(https://github.com/libevent/libevent/releases/download/release-$version-stable/libevent-$version-stable.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-openssl --disable-static)

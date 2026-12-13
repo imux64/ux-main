@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jaraco-context'
+version='metadata-only'
+description='Python distribution jaraco.context: Useful decorators and context managers. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jaraco.context/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

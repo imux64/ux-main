@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='openscad'
+version='metadata-only'
+description='Debian package: script file based graphical CAD environment. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=openscad&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

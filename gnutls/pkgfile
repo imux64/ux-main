@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.gnutls.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=gnutls
+version=3.8.14
+description="TLS and X.509 cryptographic library"
+url="https://www.gnutls.org/"
+source=(https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-$version.tar.xz)
+depends=(libunistring nettle libtasn1 p11-kit)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --disable-static --disable-nls --disable-guile \
+        --with-default-trust-store-file=/etc/ssl/certs/ca-certificates.crt
+    make
+    make DESTDIR="$PKG" install
+}

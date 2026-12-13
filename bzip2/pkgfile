@@ -1,0 +1,19 @@
+# pkgfile for bzip2
+name=bzip2
+version=1.0.8
+description="High-quality block-sorting compressor"
+url="https://sourceware.org/bzip2/"
+source=(https://sourceware.org/pub/bzip2/bzip2-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  make -f Makefile-libbz2_so
+  make clean
+  make
+  make PREFIX="$PKG/usr" install
+  install -Dm755 libbz2.so.$version "$PKG/usr/lib/libbz2.so.$version"
+  ln -sf libbz2.so.$version "$PKG/usr/lib/libbz2.so.1.0"
+  ln -sf libbz2.so.1.0 "$PKG/usr/lib/libbz2.so"
+  rm -f "$PKG/usr/lib/libbz2.a"
+}

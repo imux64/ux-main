@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='debian-archive-keyring'
+version='metadata-only'
+description='Debian package: OpenPGP archive certificates of the Debian archive. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=debian-archive-keyring&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

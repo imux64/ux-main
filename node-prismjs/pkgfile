@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-prismjs'
+version='metadata-only'
+description='npm package prismjs: Lightweight, robust, elegant syntax highlighting. A spin-off project from Dabblet.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/prismjs'
+source=()
+sha256=()
+depends=()
+catalog_only=1

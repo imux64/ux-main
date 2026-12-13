@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libisl23'
+version='metadata-only'
+description='Debian package: manipulating sets and relations of integer points bounded by linear constraints. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libisl23&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

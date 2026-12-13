@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-arviz-base'
+version='metadata-only'
+description='Python distribution arviz-base: Base ArviZ features and converters.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/arviz-base/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

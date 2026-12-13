@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-walk-up-path'
+version='metadata-only'
+description='npm package walk-up-path: Given a path string, return a generator that walks up the path, emitting each dirname.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/walk-up-path'
+source=()
+sha256=()
+depends=()
+catalog_only=1

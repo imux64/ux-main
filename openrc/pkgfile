@@ -1,0 +1,26 @@
+# OpenRC dependency-based service manager and init support.
+name=openrc
+version=0.64.1
+description="OpenRC dependency-based init and service manager"
+url="https://github.com/OpenRC/openrc"
+source=(https://deb.debian.org/debian/pool/main/o/openrc/openrc_$version.orig.tar.xz)
+depends=(libcap)
+build_depends=(meson ninja pkgconf python)
+build_cwd=source
+build() {
+    local srcdir
+    srcdir=$(find "$SRC" -mindepth 1 -maxdepth 2 -type f -name meson.build -print -quit | sed 's|/meson.build$||')
+    test -n "$srcdir"
+    meson setup "$SRC/build-openrc" "$srcdir" \\
+        --prefix=/usr \\
+        --bindir=bin \\
+        --sbindir=sbin \\
+        --libdir=lib \\
+        --libexecdir=lib \\
+        --sysconfdir=/etc \\
+        --localstatedir=/var \\
+        --buildtype=release \\
+        --wrap-mode=nodownload
+    meson compile -C "$SRC/build-openrc"
+    DESTDIR="$PKG" meson install -C "$SRC/build-openrc"
+}

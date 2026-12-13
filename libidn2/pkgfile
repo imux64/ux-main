@@ -1,0 +1,9 @@
+# pkgfile for libidn2
+name=libidn2
+version=2.3.7
+description="Internationalized domain name library"
+url="https://www.gnu.org/software/libidn/"
+source=(https://ftp.gnu.org/gnu/libidn/libidn2-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libunistring)
+configure_args=(--disable-static)

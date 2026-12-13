@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://icculus.org/physfs/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=physfs
+version=3.2.0
+description="Library for abstracting archive and directory filesystems"
+url="https://icculus.org/physfs/"
+source=(https://github.com/icculus/physfs/archive/refs/tags/release-$version.tar.gz)
+depends=()
+build_depends=(cmake ninja)
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

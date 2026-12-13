@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-hpack'
+version='metadata-only'
+description='Python distribution hpack: Pure-Python HPACK header encoding. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/hpack/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

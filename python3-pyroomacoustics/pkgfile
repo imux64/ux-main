@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyroomacoustics'
+version='metadata-only'
+description='Python distribution pyroomacoustics: A simple framework for room acoustics and audio processing in Python.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyroomacoustics/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libopenjp2-7-dev'
+version='metadata-only'
+description='Debian package: development files for OpenJPEG, a JPEG 2000 image library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libopenjp2-7-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-biber-langtag'
+version='metadata-only'
+description='Perl module Biber::LangTag detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/Biber::LangTag'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

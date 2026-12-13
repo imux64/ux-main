@@ -1,0 +1,9 @@
+# pkgfile for libvorbis
+name=libvorbis
+version=1.3.7
+description="Vorbis audio codec library"
+url="https://xiph.org/vorbis/"
+source=(https://downloads.xiph.org/releases/vorbis/libvorbis-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libogg)
+configure_args=(--disable-static)

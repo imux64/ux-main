@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://nlnetlabs.nl/projects/unbound/about/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libunbound
+version=1.26.3
+description="DNSSEC validating resolver library"
+url="https://nlnetlabs.nl/projects/unbound/about/"
+source=(https://nlnetlabs.nl/downloads/unbound/unbound-$version.tar.gz)
+depends=(expat openssl)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc --disable-static --with-libunbound-only
+    make
+    make DESTDIR="$PKG" install
+}

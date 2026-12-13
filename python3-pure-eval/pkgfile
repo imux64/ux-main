@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pure-eval'
+version='metadata-only'
+description='Python distribution pure_eval: Safely evaluate AST nodes without side effects. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pure_eval/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

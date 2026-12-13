@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-multipledispatch'
+version='metadata-only'
+description='Python distribution multipledispatch: Multiple dispatch. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/multipledispatch/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

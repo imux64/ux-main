@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.nongnu.org/ratpoison/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=ratpoison
+version=1.4.9
+description="Keyboard-driven tiling window manager for X11"
+url="https://www.nongnu.org/ratpoison/"
+source=(https://download.savannah.nongnu.org/releases/ratpoison/ratpoison-$version.tar.xz)
+depends=(libX11 xorg-libxft xorg-libxrandr xorg-libxinerama)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

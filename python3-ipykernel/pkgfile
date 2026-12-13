@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-ipykernel'
+version='metadata-only'
+description='Python distribution ipykernel: IPython Kernel for Jupyter. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ipykernel/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

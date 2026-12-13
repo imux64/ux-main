@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pystoi'
+version='metadata-only'
+description='Python distribution pystoi: Computes Short Term Objective Intelligibility measure. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pystoi/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-rfc3339-validator'
+version='metadata-only'
+description='Python distribution rfc3339-validator: A pure python RFC3339 validator. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/rfc3339-validator/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libavahi-client3'
+version='metadata-only'
+description='Debian package: Avahi client library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libavahi-client3&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

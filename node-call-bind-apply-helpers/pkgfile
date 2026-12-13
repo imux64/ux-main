@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-call-bind-apply-helpers'
+version='metadata-only'
+description='npm package call-bind-apply-helpers: Helper functions around Function call/apply/bind, for use in `call-bind`. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/call-bind-apply-helpers'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libevdev2'
+version='metadata-only'
+description='Debian package: wrapper library for evdev devices. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libevdev2&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

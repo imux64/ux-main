@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-tailwindcss'
+version='metadata-only'
+description='npm package tailwindcss: A utility-first CSS framework for rapidly building custom user interfaces.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/tailwindcss'
+source=()
+sha256=()
+depends=()
+catalog_only=1

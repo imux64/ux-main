@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-docx2txt'
+version='metadata-only'
+description='Python distribution docx2txt: A pure python-based utility to extract text and images from docx files.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/docx2txt/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

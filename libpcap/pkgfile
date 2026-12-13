@@ -1,0 +1,9 @@
+# pkgfile for libpcap
+name=libpcap
+version=1.10.4
+description="Packet capture library"
+url="https://www.tcpdump.org/"
+source=(https://www.tcpdump.org/release/libpcap-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

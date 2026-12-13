@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-text-table'
+version='metadata-only'
+description='npm package text-table: borderless text tables with alignment. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/text-table'
+source=()
+sha256=()
+depends=()
+catalog_only=1

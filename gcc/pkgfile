@@ -1,0 +1,28 @@
+# GNU Compiler Collection. Requires an existing C/C++ compiler to bootstrap.
+name=gcc
+version=16.2.0
+description="GNU Compiler Collection with C and C++ frontends"
+url="https://gcc.gnu.org/"
+source=(https://gcc.gnu.org/pub/gcc/releases/gcc-$version/gcc-$version.tar.xz)
+depends=(gmp mpfr mpc zlib zstd)
+build_depends=(binutils make gawk bison m4 perl)
+build_cwd=source
+build() {
+    local srcdir="$SRC/gcc-$version"
+    local builddir="$SRC/build-gcc"
+    mkdir -p "$builddir"
+    cd "$builddir"
+    "$srcdir/configure" \\
+        --prefix=/usr \\
+        --enable-languages=c,c++ \\
+        --enable-shared \\
+        --enable-threads=posix \\
+        --enable-default-pie \\
+        --enable-default-ssp \\
+        --disable-multilib \\
+        --disable-bootstrap \\
+        --disable-nls \\
+        --with-system-zlib
+    make
+    make DESTDIR="$PKG" install
+}

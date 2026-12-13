@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-databricks-sql-connector'
+version='metadata-only'
+description='Python distribution databricks-sql-connector: Databricks SQL Connector for Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/databricks-sql-connector/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live font tree
+# Catalog type: font-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texfont-map-dvipdfmx-ptex-fontmaps-noto-otc'
+version='metadata-only'
+description='TeX Live font-tree component: map/dvipdfmx/ptex-fontmaps/noto-otc. Font asset metadata only; not an independently installable Pakger package.'
+url='https://ctan.org/search?phrase=noto%20otc'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

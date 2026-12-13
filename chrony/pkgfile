@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://chrony-project.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=chrony
+version=4.9
+description="Network time synchronization daemon and client"
+url="https://chrony-project.org/"
+source=(https://chrony-project.org/releases/chrony-$version.tar.gz)
+depends=(libcap libedit ncurses)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc --chronyrundir=/run/chrony \
+        --with-user=chrony --disable-nftables
+    make
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-chownr'
+version='metadata-only'
+description='npm package chownr: like `chown -R`. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/chownr'
+source=()
+sha256=()
+depends=()
+catalog_only=1

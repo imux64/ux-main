@@ -1,0 +1,9 @@
+# pkgfile for oniguruma
+name=oniguruma
+version=6.9.9
+description="Regular expression library"
+url="https://github.com/kkos/oniguruma"
+source=(https://github.com/kkos/oniguruma/releases/download/v$version/onig-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

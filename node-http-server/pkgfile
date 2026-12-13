@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-http-server'
+version='metadata-only'
+description='npm package http-server: A simple zero-configuration command-line http server. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/http-server'
+source=()
+sha256=()
+depends=()
+catalog_only=1

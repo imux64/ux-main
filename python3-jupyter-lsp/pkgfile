@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jupyter-lsp'
+version='metadata-only'
+description='Python distribution jupyter-lsp: Multi-Language Server WebSocket proxy for Jupyter Notebook/Lab server. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jupyter-lsp/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

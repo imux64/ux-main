@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-aiosignal'
+version='metadata-only'
+description='Python distribution aiosignal: aiosignal: a list of registered asynchronous callbacks. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/aiosignal/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

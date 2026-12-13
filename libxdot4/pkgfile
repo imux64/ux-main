@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libxdot4'
+version='metadata-only'
+description='Debian package: rich set of graph drawing tools - xdot library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libxdot4&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

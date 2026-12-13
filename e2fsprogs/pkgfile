@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://e2fsprogs.sourceforge.net/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=e2fsprogs
+version=1.47.3
+description="Utilities and libraries for ext2, ext3 and ext4 filesystems"
+url="https://e2fsprogs.sourceforge.net/"
+source=(https://www.kernel.org/pub/linux/kernel/people/tytso/e2fsprogs/v$version/e2fsprogs-$version.tar.xz)
+depends=(util-linux zlib)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

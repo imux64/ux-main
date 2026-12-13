@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-undici-types'
+version='metadata-only'
+description='npm package undici-types: A stand-alone types package for Undici. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/undici-types'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libaom-dev'
+version='metadata-only'
+description='Debian package: AV1 Video Codec Library -- Development Files. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libaom-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

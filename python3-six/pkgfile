@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-six'
+version='metadata-only'
+description='Python distribution six: Python 2 and 3 compatibility utilities. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/six/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

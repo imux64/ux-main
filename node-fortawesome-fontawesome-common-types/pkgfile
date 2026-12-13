@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-fortawesome-fontawesome-common-types'
+version='metadata-only'
+description='npm package @fortawesome/fontawesome-common-types: The iconic font, CSS, and SVG framework. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@fortawesome/fontawesome-common-types'
+source=()
+sha256=()
+depends=()
+catalog_only=1

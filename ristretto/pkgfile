@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://docs.xfce.org/apps/ristretto/start
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=ristretto
+version=0.13.3
+description="Fast and lightweight image viewer for Xfce"
+url="https://docs.xfce.org/apps/ristretto/start"
+source=(https://archive.xfce.org/src/apps/ristretto/0.13/ristretto-$version.tar.bz2)
+depends=(gtk3 libxfce4ui gdk-pixbuf)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-datetime-timezone-america-north_dakota-new_salem'
+version='metadata-only'
+description='Perl module DateTime::TimeZone::America::North_Dakota::New_Salem detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/DateTime::TimeZone::America::North_Dakota::New_Salem'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

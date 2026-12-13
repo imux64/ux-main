@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ci-info'
+version='metadata-only'
+description='npm package ci-info: Get details about the current Continuous Integration environment. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ci-info'
+source=()
+sha256=()
+depends=()
+catalog_only=1

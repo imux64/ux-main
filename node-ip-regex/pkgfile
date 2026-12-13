@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-ip-regex'
+version='metadata-only'
+description='npm package ip-regex: Regular expression for matching IP addresses (IPv4 & IPv6). External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/ip-regex'
+source=()
+sha256=()
+depends=()
+catalog_only=1

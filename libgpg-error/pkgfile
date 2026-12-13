@@ -1,0 +1,9 @@
+# pkgfile for libgpg-error
+name=libgpg-error
+version=1.47
+description="Error codes shared by GnuPG libraries"
+url="https://www.gnupg.org/"
+source=(https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

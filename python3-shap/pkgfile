@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-shap'
+version='metadata-only'
+description='Python distribution shap: A unified approach to explain the output of any machine learning model.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/shap/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

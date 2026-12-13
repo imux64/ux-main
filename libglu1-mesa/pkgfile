@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libglu1-mesa'
+version='metadata-only'
+description='Debian package: Mesa OpenGL utility library (GLU). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libglu1-mesa&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

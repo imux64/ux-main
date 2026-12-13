@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-util-deprecate'
+version='metadata-only'
+description='npm package util-deprecate: The Node.js `util.deprecate()` function with browser support. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/util-deprecate'
+source=()
+sha256=()
+depends=()
+catalog_only=1

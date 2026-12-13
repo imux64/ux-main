@@ -1,0 +1,21 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.supertux.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=supertux
+version=0.7.0.1
+description="Classic 2D platform game starring Tux"
+url="https://www.supertux.org/"
+source=(https://github.com/SuperTux/supertux/releases/download/v$version/SuperTux-v$version-Source.tar.gz)
+sha256=(c3a3813bc57b8267960e4fcc33afe5f5cb468abe2a288fe58da4f288d0d7442c)
+depends=(sdl2 openal-soft libvorbis libogg freetype libpng physfs)
+build_depends=(cmake ninja)
+# Notes: Official source release. Large source archive. SHA-256 is taken from the official GitHub release assets.
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-debug-1.9.2'
+version='metadata-only'
+description='Ruby gem debug-1.9.2. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/debug-1.9.2'
+source=()
+sha256=()
+depends=()
+catalog_only=1

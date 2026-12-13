@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libraw1394-11'
+version='metadata-only'
+description='Debian package: library for direct access to IEEE 1394 bus (aka FireWire). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libraw1394-11&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

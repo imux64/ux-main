@@ -1,0 +1,8 @@
+# pkgfile for nano
+name=nano
+version=7.2
+description="Small, friendly text editor"
+url="https://www.nano-editor.org/"
+source=(https://www.nano-editor.org/dist/v7/nano-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)

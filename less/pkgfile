@@ -1,0 +1,8 @@
+# pkgfile for less
+name=less
+version=643
+description="Terminal pager program"
+url="https://www.greenwoodsoftware.com/less/"
+source=(https://www.greenwoodsoftware.com/less/less-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)

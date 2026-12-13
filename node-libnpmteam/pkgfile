@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-libnpmteam'
+version='metadata-only'
+description='npm package libnpmteam: npm Team management APIs. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/libnpmteam'
+source=()
+sha256=()
+depends=()
+catalog_only=1

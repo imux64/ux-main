@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-imurmurhash'
+version='metadata-only'
+description='npm package imurmurhash: An incremental implementation of MurmurHash3. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/imurmurhash'
+source=()
+sha256=()
+depends=()
+catalog_only=1

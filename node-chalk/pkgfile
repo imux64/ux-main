@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-chalk'
+version='metadata-only'
+description='npm package chalk: Terminal string styling done right. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/chalk'
+source=()
+sha256=()
+depends=()
+catalog_only=1

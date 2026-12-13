@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jupyter-server'
+version='metadata-only'
+description='Python distribution jupyter_server: The backend—i.e. core services, APIs, and REST endpoints—to Jupyter web applications.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jupyter_server/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

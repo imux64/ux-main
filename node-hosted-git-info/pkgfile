@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-hosted-git-info'
+version='metadata-only'
+description='npm package hosted-git-info: Provides metadata and conversions from repository urls for GitHub, Bitbucket and GitLab. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/hosted-git-info'
+source=()
+sha256=()
+depends=()
+catalog_only=1

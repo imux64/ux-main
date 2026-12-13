@@ -1,0 +1,9 @@
+# pkgfile for libpng
+name=libpng
+version=1.6.42
+description="Official PNG reference library"
+url="http://www.libpng.org/pub/png/libpng.html"
+source=(https://downloads.sourceforge.net/libpng/libpng-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(zlib)
+configure_args=(--disable-static)

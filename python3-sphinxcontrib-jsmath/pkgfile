@@ -1,0 +1,9 @@
+# Catalog source: CRUX contrib PortDB
+name='python3-sphinxcontrib-jsmath'
+version='metadata-only'
+description='CRUX contrib port catalog entry (python3-sphinxcontrib-jsmath). Catalog metadata only; native Pakger recipe not imported.'
+url='https://crux.nu/ports/crux-3.8/contrib/python3-sphinxcontrib-jsmath/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

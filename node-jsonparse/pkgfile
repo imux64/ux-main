@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-jsonparse'
+version='metadata-only'
+description='npm package jsonparse: This is a pure-js JSON streaming parser for node.js. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/jsonparse'
+source=()
+sha256=()
+depends=()
+catalog_only=1

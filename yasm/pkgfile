@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://yasm.tortall.net/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=yasm
+version=1.3.0
+description="Assembler for x86 and x86-64 architectures"
+url="https://yasm.tortall.net/"
+source=(https://github.com/yasm/yasm/releases/download/v$version/yasm-$version.tar.gz)
+depends=()
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

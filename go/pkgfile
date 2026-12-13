@@ -1,0 +1,16 @@
+# pkgfile for go
+name=go
+version=1.22.0
+description="Go compiler and tools (official x86_64 binary build)"
+url="https://go.dev/"
+source=(https://go.dev/dl/go$version.linux-amd64.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+# x86_64 Linux only
+build() {
+  install -d "$PKG/usr/lib/go" "$PKG/usr/bin"
+  cp -a . "$PKG/usr/lib/go"
+  ln -s ../lib/go/bin/go "$PKG/usr/bin/go"
+  ln -s ../lib/go/bin/gofmt "$PKG/usr/bin/gofmt"
+}

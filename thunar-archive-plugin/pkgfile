@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://docs.xfce.org/xfce/thunar-archive-plugin/start
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=thunar-archive-plugin
+version=0.5.3
+description="Archive integration plugin for Thunar"
+url="https://docs.xfce.org/xfce/thunar-archive-plugin/start"
+source=(https://archive.xfce.org/src/thunar-archive-plugin/0.5/thunar-archive-plugin-$version.tar.bz2)
+depends=(thunar)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

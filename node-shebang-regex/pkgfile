@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-shebang-regex'
+version='metadata-only'
+description='npm package shebang-regex: Regular expression for matching a shebang line. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/shebang-regex'
+source=()
+sha256=()
+depends=()
+catalog_only=1

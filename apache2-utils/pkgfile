@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='apache2-utils'
+version='metadata-only'
+description='Debian package: Apache HTTP Server (utility programs for web servers). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=apache2-utils&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

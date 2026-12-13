@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-is-fullwidth-code-point'
+version='metadata-only'
+description='npm package is-fullwidth-code-point: Check if the character represented by a given Unicode code point is fullwidth. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/is-fullwidth-code-point'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,20 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.freedesktop.org/wiki/Software/startup-notification/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=startup-notification
+version=0.12
+description="Startup notification protocol library"
+url="https://www.freedesktop.org/wiki/Software/startup-notification/"
+source=(https://www.freedesktop.org/software/startup-notification/releases/startup-notification-$version.tar.gz)
+depends=(libX11 xorg-libice xorg-libsm)
+build_depends=(autoconf automake libtool make pkgconf)
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

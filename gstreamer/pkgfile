@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://gstreamer.freedesktop.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=gstreamer
+version=1.28.10
+description="Multimedia streaming framework core"
+url="https://gstreamer.freedesktop.org/"
+source=(https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-$version.tar.xz)
+depends=(glib libcap)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload \
+        -Dtests=disabled -Dexamples=disabled
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

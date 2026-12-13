@@ -1,0 +1,9 @@
+# pkgfile for gnupg
+name=gnupg
+version=2.4.4
+description="GNU Privacy Guard: encryption and signing"
+url="https://www.gnupg.org/"
+source=(https://www.gnupg.org/ftp/gcrypt/gnupg/gnupg-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libgpg-error libgcrypt libassuan libksba npth zlib)
+configure_args=(--sysconfdir=/etc --disable-gnutls --disable-ldap)

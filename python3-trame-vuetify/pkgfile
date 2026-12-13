@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-trame-vuetify'
+version='metadata-only'
+description='Python distribution trame-vuetify: Vuetify widgets for trame. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/trame-vuetify/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

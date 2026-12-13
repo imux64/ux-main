@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-html-encoding-sniffer'
+version='metadata-only'
+description='npm package html-encoding-sniffer: Sniff the encoding from a HTML byte stream. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/html-encoding-sniffer'
+source=()
+sha256=()
+depends=()
+catalog_only=1

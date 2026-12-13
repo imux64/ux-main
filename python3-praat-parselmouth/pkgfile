@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-praat-parselmouth'
+version='metadata-only'
+description='Python distribution praat-parselmouth: Praat in Python, the Pythonic way. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/praat-parselmouth/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

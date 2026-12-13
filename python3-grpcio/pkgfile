@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-grpcio'
+version='metadata-only'
+description='Python distribution grpcio: HTTP/2-based RPC framework. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/grpcio/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

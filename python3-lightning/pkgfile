@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-lightning'
+version='metadata-only'
+description='Python distribution lightning: The Deep Learning framework to train, deploy, and ship AI products Lightning fast.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/lightning/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

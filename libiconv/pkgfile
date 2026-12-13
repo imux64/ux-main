@@ -1,0 +1,9 @@
+# pkgfile for libiconv
+name=libiconv
+version=1.17
+description="Character set conversion library"
+url="https://www.gnu.org/software/libiconv/"
+source=(https://ftp.gnu.org/gnu/libiconv/libiconv-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

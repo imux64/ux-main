@@ -1,0 +1,9 @@
+# pkgfile for jq
+name=jq
+version=1.7.1
+description="Lightweight command-line JSON processor"
+url="https://jqlang.github.io/jq/"
+source=(https://github.com/jqlang/jq/releases/download/jq-$version/jq-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--with-oniguruma=builtin --disable-docs --disable-static)

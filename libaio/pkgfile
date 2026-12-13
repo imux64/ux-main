@@ -1,0 +1,15 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://pagure.io/libaio
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libaio
+version=0.3.113
+description="Linux native asynchronous I/O library"
+url="https://pagure.io/libaio"
+source=(https://releases.pagure.org/libaio/libaio-$version.tar.gz)
+depends=()
+build_depends=(make)
+build_cwd=auto
+build() {
+    make
+    make prefix=/usr DESTDIR="$PKG" install
+}

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-opentelemetry-sdk'
+version='metadata-only'
+description='Python distribution opentelemetry-sdk: OpenTelemetry Python SDK. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/opentelemetry-sdk/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

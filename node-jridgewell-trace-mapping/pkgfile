@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-jridgewell-trace-mapping'
+version='metadata-only'
+description='npm package @jridgewell/trace-mapping: Trace the original position through a source map. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@jridgewell/trace-mapping'
+source=()
+sha256=()
+depends=()
+catalog_only=1

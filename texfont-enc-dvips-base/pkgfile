@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live font tree
+# Catalog type: font-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texfont-enc-dvips-base'
+version='metadata-only'
+description='TeX Live font-tree component: enc/dvips/base. Font asset metadata only; not an independently installable Pakger package.'
+url='https://ctan.org/search?phrase=base'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-color-convert'
+version='metadata-only'
+description='npm package color-convert: Plain color conversion functions. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/color-convert'
+source=()
+sha256=()
+depends=()
+catalog_only=1

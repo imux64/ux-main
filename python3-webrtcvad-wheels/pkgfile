@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-webrtcvad-wheels'
+version='metadata-only'
+description='Python distribution webrtcvad-wheels: Python interface to the Google WebRTC Voice Activity Detector (VAD) [released with binary wheels!]. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/webrtcvad-wheels/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

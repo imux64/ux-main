@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='tesseract-ocr-spa-old'
+version='metadata-only'
+description='Debian package: tesseract-ocr language files for Spanish, Castilian - Old. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=tesseract-ocr-spa-old&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

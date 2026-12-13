@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_iterable_to_array_limit'
+version='metadata-only'
+description='npm package _iterable_to_array_limit: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_iterable_to_array_limit'
+source=()
+sha256=()
+depends=()
+catalog_only=1

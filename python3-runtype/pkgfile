@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-runtype'
+version='metadata-only'
+description='Python distribution runtype: Type dispatch and validation for run-time Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/runtype/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

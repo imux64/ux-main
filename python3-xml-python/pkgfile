@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-xml-python'
+version='metadata-only'
+description='Python distribution xml-python: A library for making Python objects from XML.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/xml-python/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

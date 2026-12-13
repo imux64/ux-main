@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-has-flag'
+version='metadata-only'
+description='npm package has-flag: Check if argv has a specific flag. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/has-flag'
+source=()
+sha256=()
+depends=()
+catalog_only=1

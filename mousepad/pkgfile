@@ -1,0 +1,16 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://docs.xfce.org/apps/mousepad/start
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=mousepad
+version=0.6.3
+description="Text editor for Xfce"
+url="https://docs.xfce.org/apps/mousepad/start"
+source=(https://archive.xfce.org/src/apps/mousepad/0.6/mousepad-$version.tar.bz2)
+depends=(gtk3 libxfce4ui)
+build_depends=(meson ninja pkgconf)
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

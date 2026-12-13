@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-torch'
+version='metadata-only'
+description='Python distribution torch: Tensors and Dynamic neural networks in Python with strong GPU acceleration. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/torch/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

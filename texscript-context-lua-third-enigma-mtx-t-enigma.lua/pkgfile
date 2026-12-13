@@ -1,0 +1,12 @@
+# Catalog source: local TeX Live scripts tree
+# Catalog type: distribution-component
+# Availability: metadata only; this is not a Pakger build recipe
+name='texscript-context-lua-third-enigma-mtx-t-enigma.lua'
+version='metadata-only'
+description='TeX Live utility-script component: context/lua/third/enigma/mtx-t-enigma.lua. Local distribution component metadata; not independently installable by Pakger.'
+url='https://ctan.org/search?phrase=mtx%20t%20enigma.lua'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

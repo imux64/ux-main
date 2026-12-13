@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-agent-base'
+version='metadata-only'
+description='npm package agent-base: Turn a function into an `http.Agent` instance. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/agent-base'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for libassuan
+name=libassuan
+version=2.5.6
+description="IPC library used by GnuPG"
+url="https://www.gnupg.org/"
+source=(https://www.gnupg.org/ftp/gcrypt/libassuan/libassuan-$version.tar.bz2)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(libgpg-error)
+configure_args=(--disable-static)

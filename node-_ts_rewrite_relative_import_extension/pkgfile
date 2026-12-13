@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_ts_rewrite_relative_import_extension'
+version='metadata-only'
+description='npm package _ts_rewrite_relative_import_extension: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_ts_rewrite_relative_import_extension'
+source=()
+sha256=()
+depends=()
+catalog_only=1

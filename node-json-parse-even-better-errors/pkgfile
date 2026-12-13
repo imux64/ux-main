@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-json-parse-even-better-errors'
+version='metadata-only'
+description='npm package json-parse-even-better-errors: JSON.parse with context information on error. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/json-parse-even-better-errors'
+source=()
+sha256=()
+depends=()
+catalog_only=1

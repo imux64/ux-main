@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-process-nextick-args'
+version='metadata-only'
+description='npm package process-nextick-args: process.nextTick but always with args. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/process-nextick-args'
+source=()
+sha256=()
+depends=()
+catalog_only=1

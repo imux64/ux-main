@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-googleapis-common-protos'
+version='metadata-only'
+description='Python distribution googleapis-common-protos: Common protobufs used in Google APIs. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/googleapis-common-protos/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

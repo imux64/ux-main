@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-postcss'
+version='metadata-only'
+description='npm package postcss: Tool for transforming styles with JS plugins. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/postcss'
+source=()
+sha256=()
+depends=()
+catalog_only=1

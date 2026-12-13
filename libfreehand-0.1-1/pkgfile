@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libfreehand-0.1-1'
+version='metadata-only'
+description='Debian package: Library for parsing the FreeHand file format structure. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libfreehand-0.1-1&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

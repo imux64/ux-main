@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libxerces-c-dev'
+version='metadata-only'
+description='Debian package: validating XML parser library for C++ (development files). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libxerces-c-dev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

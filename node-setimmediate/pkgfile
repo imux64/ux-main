@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-setimmediate'
+version='metadata-only'
+description='npm package setimmediate: A shim for the setImmediate efficient script yielding API. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/setimmediate'
+source=()
+sha256=()
+depends=()
+catalog_only=1

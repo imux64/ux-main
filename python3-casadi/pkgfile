@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-casadi'
+version='metadata-only'
+description='Python distribution casadi: CasADi -- framework for algorithmic differentiation and numeric optimization. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/casadi/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

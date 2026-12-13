@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-spdx-license-ids'
+version='metadata-only'
+description='npm package spdx-license-ids: A list of SPDX license identifiers. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/spdx-license-ids'
+source=()
+sha256=()
+depends=()
+catalog_only=1

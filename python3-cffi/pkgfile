@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-cffi'
+version='metadata-only'
+description='Python distribution cffi: Foreign Function Interface for Python calling C code.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/cffi/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

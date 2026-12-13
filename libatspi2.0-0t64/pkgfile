@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libatspi2.0-0t64'
+version='metadata-only'
+description='Debian package: Assistive Technology Service Provider Interface - shared library. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libatspi2.0-0t64&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

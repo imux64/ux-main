@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-snowflake-connector-python'
+version='metadata-only'
+description='Python distribution snowflake-connector-python: Snowflake Connector for Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/snowflake-connector-python/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

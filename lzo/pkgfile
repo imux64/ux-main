@@ -1,0 +1,9 @@
+# pkgfile for lzo
+name=lzo
+version=2.10
+description="Real-time data compression library"
+url="http://www.oberhumer.com/opensource/lzo/"
+source=(http://www.oberhumer.com/opensource/lzo/download/lzo-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--enable-shared --disable-static)

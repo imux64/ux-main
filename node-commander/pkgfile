@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-commander'
+version='metadata-only'
+description='npm package commander: the complete solution for node.js command-line programs. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/commander'
+source=()
+sha256=()
+depends=()
+catalog_only=1

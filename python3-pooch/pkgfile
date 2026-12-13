@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pooch'
+version='metadata-only'
+description='Python distribution pooch: A friend to fetch your data files. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pooch/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

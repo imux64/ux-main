@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-rfc3986-validator'
+version='metadata-only'
+description='Python distribution rfc3986-validator: Pure python rfc3986 validator. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/rfc3986-validator/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-narwhals'
+version='metadata-only'
+description='Python distribution narwhals: Extremely lightweight compatibility layer between dataframe libraries. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/narwhals/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

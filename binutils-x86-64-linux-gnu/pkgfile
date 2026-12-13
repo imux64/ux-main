@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='binutils-x86-64-linux-gnu'
+version='metadata-only'
+description='Debian package: GNU binary utilities, for x86-64-linux-gnu target. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=binutils-x86-64-linux-gnu&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

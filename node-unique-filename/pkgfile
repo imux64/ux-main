@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-unique-filename'
+version='metadata-only'
+description='npm package unique-filename: Generate a unique filename for use in temporary directories or caches.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/unique-filename'
+source=()
+sha256=()
+depends=()
+catalog_only=1

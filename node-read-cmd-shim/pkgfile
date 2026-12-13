@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-read-cmd-shim'
+version='metadata-only'
+description='npm package read-cmd-shim: Figure out what a cmd-shim is pointing at. This acts as the equivalent of fs.readlink.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/read-cmd-shim'
+source=()
+sha256=()
+depends=()
+catalog_only=1

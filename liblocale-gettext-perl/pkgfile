@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='liblocale-gettext-perl'
+version='metadata-only'
+description='Debian package: module using libc functions for internationalization in Perl. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=liblocale-gettext-perl&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-hf-xet'
+version='metadata-only'
+description='Python distribution hf-xet: Fast transfer of large files with the Hugging Face Hub.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/hf-xet/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

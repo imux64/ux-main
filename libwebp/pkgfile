@@ -1,0 +1,9 @@
+# pkgfile for libwebp
+name=libwebp
+version=1.3.2
+description="WebP image library"
+url="https://developers.google.com/speed/webp"
+source=(https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--enable-libwebpmux --enable-libwebpdemux --enable-libwebpdecoder --disable-static)

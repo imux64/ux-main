@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-dfa'
+version='metadata-only'
+description='npm package dfa: A state machine compiler. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/dfa'
+source=()
+sha256=()
+depends=()
+catalog_only=1

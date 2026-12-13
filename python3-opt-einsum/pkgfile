@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-opt-einsum'
+version='metadata-only'
+description='Python distribution opt_einsum: Path optimization of einsum functions.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/opt_einsum/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

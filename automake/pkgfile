@@ -1,0 +1,8 @@
+# pkgfile for automake
+name=automake
+version=1.16.5
+description="Generates Makefile.in files from Makefile.am"
+url="https://www.gnu.org/software/automake/"
+source=(https://ftp.gnu.org/gnu/automake/automake-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(autoconf)

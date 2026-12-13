@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-cross-config-5.40.1-config'
+version='metadata-only'
+description='Perl module cross-config-5.40.1::Config detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/cross-config-5.40.1::Config'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

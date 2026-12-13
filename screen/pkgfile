@@ -1,0 +1,9 @@
+# pkgfile for screen
+name=screen
+version=4.9.1
+description="Full-screen terminal window manager"
+url="https://www.gnu.org/software/screen/"
+source=(https://ftp.gnu.org/gnu/screen/screen-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(ncurses)
+configure_args=(--with-system-screenrc=/etc/screenrc)

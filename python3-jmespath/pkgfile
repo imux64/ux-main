@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-jmespath'
+version='metadata-only'
+description='Python distribution jmespath: JSON Matching Expressions. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/jmespath/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

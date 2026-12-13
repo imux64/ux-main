@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-llvmlite'
+version='metadata-only'
+description='Python distribution llvmlite: lightweight wrapper around basic LLVM functionality. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/llvmlite/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

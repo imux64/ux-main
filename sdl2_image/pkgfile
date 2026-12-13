@@ -1,0 +1,9 @@
+# Catalog source: CRUX contrib PortDB
+name='sdl2_image'
+version='metadata-only'
+description='CRUX contrib port catalog entry (sdl2_image). Catalog metadata only; native Pakger recipe not imported.'
+url='https://crux.nu/ports/crux-3.8/contrib/sdl2_image/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

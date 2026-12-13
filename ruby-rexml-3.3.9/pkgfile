@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-rexml-3.3.9'
+version='metadata-only'
+description='Ruby gem rexml-3.3.9. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/rexml-3.3.9'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-weasyprint'
+version='metadata-only'
+description='Python distribution weasyprint: The Awesome Document Factory. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/weasyprint/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-pstore-0.1.3'
+version='metadata-only'
+description='Ruby gem pstore-0.1.3. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/pstore-0.1.3'
+source=()
+sha256=()
+depends=()
+catalog_only=1

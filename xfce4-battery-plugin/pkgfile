@@ -1,0 +1,12 @@
+# Catalog source: curated upstream project catalog
+# Catalog type: software-package
+# Availability: metadata only; this is not a Pakger build recipe
+name='xfce4-battery-plugin'
+version='metadata-only'
+description='Battery status panel plugin for the Xfce desktop; catalog metadata only.'
+url='https://docs.xfce.org/panel-plugins/xfce4-battery-plugin/start'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

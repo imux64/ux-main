@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-fqdn'
+version='metadata-only'
+description='Python distribution fqdn: Validates fully-qualified domain names against RFC 1123, so that they are acceptable to modern bowsers. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/fqdn/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

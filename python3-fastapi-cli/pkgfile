@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-fastapi-cli'
+version='metadata-only'
+description='Python distribution fastapi-cli: Run and manage FastAPI apps from the command line with FastAPI CLI. 🚀. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/fastapi-cli/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-gopd'
+version='metadata-only'
+description='npm package gopd: `Object.getOwnPropertyDescriptor`, but accounts for IE'\''s broken implementation.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/gopd'
+source=()
+sha256=()
+depends=()
+catalog_only=1

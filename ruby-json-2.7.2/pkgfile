@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-json-2.7.2'
+version='metadata-only'
+description='Ruby gem json-2.7.2. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/json-2.7.2'
+source=()
+sha256=()
+depends=()
+catalog_only=1

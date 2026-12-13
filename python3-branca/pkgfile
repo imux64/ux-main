@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-branca'
+version='metadata-only'
+description='Python distribution branca: Generate complex HTML+JS pages with Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/branca/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

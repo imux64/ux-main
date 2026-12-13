@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-skia-canvas'
+version='metadata-only'
+description='npm package skia-canvas: A multi-threaded, GPU-accelerated, Canvas API for Node. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/skia-canvas'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='hostname'
+version='metadata-only'
+description='Debian package: utility to set/show the host name or domain name. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=hostname&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libssh-4'
+version='metadata-only'
+description='Debian package: tiny C SSH library (OpenSSL flavor). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libssh-4&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

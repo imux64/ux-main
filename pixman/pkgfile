@@ -1,0 +1,9 @@
+# pkgfile for pixman
+name=pixman
+version=0.42.2
+description="Low-level pixel manipulation library"
+url="https://www.pixman.org/"
+source=(https://cairographics.org/releases/pixman-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

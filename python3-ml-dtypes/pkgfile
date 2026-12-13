@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-ml-dtypes'
+version='metadata-only'
+description='Python distribution ml_dtypes: ml_dtypes is a stand-alone implementation of several NumPy dtype extensions used in machine learning.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ml_dtypes/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

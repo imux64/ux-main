@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_initializer_warning_helper'
+version='metadata-only'
+description='npm package _initializer_warning_helper: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_initializer_warning_helper'
+source=()
+sha256=()
+depends=()
+catalog_only=1

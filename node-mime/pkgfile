@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-mime'
+version='metadata-only'
+description='npm package mime: A comprehensive library for mime-type mapping. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/mime'
+source=()
+sha256=()
+depends=()
+catalog_only=1

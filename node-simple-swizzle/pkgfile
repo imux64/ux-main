@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-simple-swizzle'
+version='metadata-only'
+description='npm package simple-swizzle: Simply swizzle your arguments. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/simple-swizzle'
+source=()
+sha256=()
+depends=()
+catalog_only=1

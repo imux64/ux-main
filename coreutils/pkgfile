@@ -1,0 +1,9 @@
+# pkgfile for coreutils
+name=coreutils
+version=9.4
+description="Basic file, shell and text utilities (ls, cp, cat, ...)"
+url="https://www.gnu.org/software/coreutils/"
+source=(https://ftp.gnu.org/gnu/coreutils/coreutils-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--enable-no-install-program=kill,uptime)

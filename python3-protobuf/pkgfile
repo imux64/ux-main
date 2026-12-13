@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-protobuf'
+version='metadata-only'
+description='Python distribution protobuf: Python project. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/protobuf/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

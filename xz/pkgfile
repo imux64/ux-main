@@ -1,0 +1,9 @@
+# pkgfile for xz
+name=xz
+version=5.4.6
+description="XZ/LZMA compression tools and library"
+url="https://tukaani.org/xz/"
+source=(https://github.com/tukaani-project/xz/releases/download/v$version/xz-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

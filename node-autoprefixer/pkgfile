@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-autoprefixer'
+version='metadata-only'
+description='npm package autoprefixer: Parse CSS and add vendor prefixes to CSS rules using values from the Can I Use website. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/autoprefixer'
+source=()
+sha256=()
+depends=()
+catalog_only=1

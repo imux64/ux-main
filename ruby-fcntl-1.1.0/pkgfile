@@ -1,0 +1,9 @@
+# Catalog source: RubyGems metadata
+name='ruby-fcntl-1.1.0'
+version='metadata-only'
+description='Ruby gem fcntl-1.1.0. External ecosystem catalog only; not installable by Pakger.'
+url='https://rubygems.org/gems/fcntl-1.1.0'
+source=()
+sha256=()
+depends=()
+catalog_only=1

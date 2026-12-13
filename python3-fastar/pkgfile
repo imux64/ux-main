@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-fastar'
+version='metadata-only'
+description='Python distribution fastar: High-level bindings for the Rust tar crate. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/fastar/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

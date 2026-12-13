@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-net-ftp-a'
+version='metadata-only'
+description='Perl module Net::FTP::A detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/Net::FTP::A'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

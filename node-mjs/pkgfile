@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-mjs'
+version='metadata-only'
+description='npm package mjs: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/mjs'
+source=()
+sha256=()
+depends=()
+catalog_only=1

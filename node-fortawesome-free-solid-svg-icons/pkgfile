@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-fortawesome-free-solid-svg-icons'
+version='metadata-only'
+description='npm package @fortawesome/free-solid-svg-icons: The iconic font, CSS, and SVG framework. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@fortawesome/free-solid-svg-icons'
+source=()
+sha256=()
+depends=()
+catalog_only=1

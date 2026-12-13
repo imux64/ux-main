@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-npm-audit-report'
+version='metadata-only'
+description='npm package npm-audit-report: Given a response from the npm security api, render it into a variety of security reports. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/npm-audit-report'
+source=()
+sha256=()
+depends=()
+catalog_only=1

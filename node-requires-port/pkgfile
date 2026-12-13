@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-requires-port'
+version='metadata-only'
+description='npm package requires-port: Check if a protocol requires a certain port number to be added to an URL.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/requires-port'
+source=()
+sha256=()
+depends=()
+catalog_only=1

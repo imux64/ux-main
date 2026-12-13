@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pymc'
+version='metadata-only'
+description='Python distribution pymc: Probabilistic Programming in Python: Bayesian Modeling and Probabilistic Machine Learning with PyTensor. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pymc/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

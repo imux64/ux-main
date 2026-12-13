@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-markupsafe'
+version='metadata-only'
+description='Python distribution MarkupSafe: Safely add untrusted strings to HTML/XML markup.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/MarkupSafe/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

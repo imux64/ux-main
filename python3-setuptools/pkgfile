@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-setuptools'
+version='metadata-only'
+description='Python distribution setuptools: Most extensible Python build backend with support for C/C++ extension modules. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/setuptools/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,8 @@
+# pkgfile for dash
+name=dash
+version=0.5.12
+description="Small POSIX-compliant shell"
+url="http://gondor.apana.org.au/~herbert/dash/"
+source=(http://gondor.apana.org.au/~herbert/dash/files/dash-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()

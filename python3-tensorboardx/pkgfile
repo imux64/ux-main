@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-tensorboardx'
+version='metadata-only'
+description='Python distribution tensorboardX: TensorBoardX lets you watch Tensors Flow without Tensorflow. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/tensorboardX/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

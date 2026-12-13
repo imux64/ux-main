@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-generic-nth'
+version='metadata-only'
+description='TeX Live macro/document component generic/nth; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=nth'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

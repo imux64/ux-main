@@ -1,0 +1,9 @@
+# pkgfile for gsl
+name=gsl
+version=2.7.1
+description="GNU Scientific Library"
+url="https://www.gnu.org/software/gsl/"
+source=(https://ftp.gnu.org/gnu/gsl/gsl-$version.tar.gz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-static)

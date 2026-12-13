@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-_identity'
+version='metadata-only'
+description='npm package _identity: JavaScript package. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/_identity'
+source=()
+sha256=()
+depends=()
+catalog_only=1

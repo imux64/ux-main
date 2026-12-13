@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-pkgjs-parseargs'
+version='metadata-only'
+description='npm package @pkgjs/parseargs: Polyfill of future proposal for `util.parseArgs()`. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@pkgjs/parseargs'
+source=()
+sha256=()
+depends=()
+catalog_only=1

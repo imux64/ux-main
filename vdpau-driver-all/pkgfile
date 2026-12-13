@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='vdpau-driver-all'
+version='metadata-only'
+description='Debian package: Video Decode and Presentation API for Unix (driver metapackage). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=vdpau-driver-all&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

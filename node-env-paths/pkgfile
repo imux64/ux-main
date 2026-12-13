@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-env-paths'
+version='metadata-only'
+description='npm package env-paths: Get paths for storing things like data, config, cache, etc. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/env-paths'
+source=()
+sha256=()
+depends=()
+catalog_only=1

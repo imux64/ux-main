@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='udev'
+version='metadata-only'
+description='Debian package: /dev/ and hotplug management daemon. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=udev&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

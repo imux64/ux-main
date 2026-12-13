@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='fonts-urw-base35'
+version='metadata-only'
+description='Debian package: font set metric-compatible with the 35 PostScript Level 2 Base Fonts. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=fonts-urw-base35&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

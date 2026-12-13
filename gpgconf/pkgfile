@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='gpgconf'
+version='metadata-only'
+description='Debian package: GNU privacy guard - core configuration utilities. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=gpgconf&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

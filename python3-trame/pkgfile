@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-trame'
+version='metadata-only'
+description='Python distribution trame: Trame, a framework to build applications in plain Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/trame/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-brotli'
+version='metadata-only'
+description='Python distribution brotli: Python bindings for the Brotli compression library. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/brotli/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

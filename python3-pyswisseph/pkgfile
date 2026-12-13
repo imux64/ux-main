@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pyswisseph'
+version='metadata-only'
+description='Python distribution pyswisseph: Python extension to the Swiss Ephemeris. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pyswisseph/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

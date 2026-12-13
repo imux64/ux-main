@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-ffmpeg-python'
+version='metadata-only'
+description='Python distribution ffmpeg-python: Python bindings for FFmpeg - with complex filtering support. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/ffmpeg-python/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

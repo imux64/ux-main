@@ -1,0 +1,21 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://www.kernel.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=kmod
+version=34
+description="Linux kernel module management tools and libraries"
+url="https://www.kernel.org/"
+source=(https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-$version.tar.xz)
+depends=(zlib xz zstd)
+build_depends=(autoconf automake libtool make pkgconf)
+# Notes: Optional compression backends are enabled when their development libraries are available.
+build_cwd=auto
+build() {
+    if [ ! -x ./configure ] && [ -f configure.ac ]; then
+        autoreconf -fi
+    fi
+    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --disable-nls
+    make
+    make DESTDIR="$PKG" install
+}

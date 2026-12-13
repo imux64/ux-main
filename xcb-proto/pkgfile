@@ -1,0 +1,8 @@
+# pkgfile for xcb-proto
+name=xcb-proto
+version=1.16.0
+description="XML protocol descriptions for XCB"
+url="https://xcb.freedesktop.org/"
+source=(https://xorg.freedesktop.org/archive/individual/proto/xcb-proto-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=(python)

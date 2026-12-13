@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-kerykeion'
+version='metadata-only'
+description='Python distribution kerykeion: A Python library for astrological calculations, including natal charts, houses, planetary aspects, and SVG chart generation.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/kerykeion/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

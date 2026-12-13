@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libkadm5srv-mit12'
+version='metadata-only'
+description='Debian package: MIT Kerberos runtime libraries - KDC and Admin Server. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libkadm5srv-mit12&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,11 @@
+# Catalog source: curated upstream project catalog
+# Availability: metadata only; not a Pakger build recipe
+name='xfce4-whiskermenu-plugin'
+version='metadata-only'
+description='Alternative application menu plugin for Xfce; catalog metadata only.'
+url='https://docs.xfce.org/panel-plugins/xfce4-whiskermenu-plugin/start'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

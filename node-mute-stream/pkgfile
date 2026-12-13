@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-mute-stream'
+version='metadata-only'
+description='npm package mute-stream: Bytes go in, but they don'\''t come out (when muted).. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/mute-stream'
+source=()
+sha256=()
+depends=()
+catalog_only=1

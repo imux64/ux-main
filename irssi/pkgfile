@@ -1,0 +1,22 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://irssi.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=irssi
+version=1.4.5
+description="Terminal-based IRC client"
+url="https://irssi.org/"
+source=(https://github.com/irssi/irssi/releases/download/1.4.5/irssi-1.4.5.tar.xz)
+depends=(glib)
+build_depends=(autoconf automake libtool make pkgconf meson ninja)
+build_cwd=auto
+build() {
+    if [ -f meson.build ]; then
+        meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+        meson compile -C build
+        DESTDIR="$PKG" meson install -C build
+    else
+        ./configure --prefix=/usr --disable-static --disable-nls
+        make
+        make DESTDIR="$PKG" install
+    fi
+}

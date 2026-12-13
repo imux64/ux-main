@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-call-bound'
+version='metadata-only'
+description='npm package call-bound: Robust call-bound JavaScript intrinsics, using `call-bind` and `get-intrinsic`.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/call-bound'
+source=()
+sha256=()
+depends=()
+catalog_only=1

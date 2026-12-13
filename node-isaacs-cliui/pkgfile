@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-isaacs-cliui'
+version='metadata-only'
+description='npm package @isaacs/cliui: easily create complex multi-column command-line-interfaces. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@isaacs/cliui'
+source=()
+sha256=()
+depends=()
+catalog_only=1

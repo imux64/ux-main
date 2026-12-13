@@ -1,0 +1,9 @@
+# pkgfile for grep
+name=grep
+version=3.11
+description="Searches files for lines matching a pattern"
+url="https://www.gnu.org/software/grep/"
+source=(https://ftp.gnu.org/gnu/grep/grep-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-perl-regexp)

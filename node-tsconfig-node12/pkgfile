@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-tsconfig-node12'
+version='metadata-only'
+description='npm package @tsconfig/node12: A base TSConfig for working with Node 12.. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/@tsconfig/node12'
+source=()
+sha256=()
+depends=()
+catalog_only=1

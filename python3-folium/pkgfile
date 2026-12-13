@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-folium'
+version='metadata-only'
+description='Python distribution folium: Make beautiful maps with Leaflet.js & Python. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/folium/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

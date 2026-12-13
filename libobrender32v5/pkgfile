@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='libobrender32v5'
+version='metadata-only'
+description='Debian package: rendering library for openbox themes. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=libobrender32v5&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

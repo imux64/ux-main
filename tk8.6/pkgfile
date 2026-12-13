@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='tk8.6'
+version='metadata-only'
+description='Debian package: Tk toolkit for Tcl and X11 v8.6 - windowing shell. Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=tk8.6&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='openjdk-21-jre-headless'
+version='metadata-only'
+description='Debian package: OpenJDK Java runtime, using Hotspot JIT (headless). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=openjdk-21-jre-headless&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

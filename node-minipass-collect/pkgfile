@@ -1,0 +1,9 @@
+# Catalog source: npm package metadata
+name='node-minipass-collect'
+version='metadata-only'
+description='npm package minipass-collect: A Minipass stream that collects all the data into a single chunk. External ecosystem catalog only; not installable by Pakger.'
+url='https://www.npmjs.com/package/minipass-collect'
+source=()
+sha256=()
+depends=()
+catalog_only=1

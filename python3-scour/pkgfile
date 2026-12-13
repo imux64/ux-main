@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-scour'
+version='metadata-only'
+description='Python distribution scour: Scour SVG Optimizer. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/scour/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

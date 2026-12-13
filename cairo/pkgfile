@@ -1,0 +1,17 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://cairographics.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=cairo
+version=1.18.6
+description="2D graphics library"
+url="https://cairographics.org/"
+source=(https://cairographics.org/releases/cairo-$version.tar.xz)
+depends=(fontconfig glib freetype pixman libX11 libXext libXrender libxcb)
+build_depends=(meson ninja pkgconf)
+# Notes: Adapted from the CRUX 3.8 opt port; optional backends are controlled by Meson defaults.
+build_cwd=auto
+build() {
+    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

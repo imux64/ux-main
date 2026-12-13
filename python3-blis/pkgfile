@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-blis'
+version='metadata-only'
+description='Python distribution blis: The Blis BLAS-like linear algebra library, as a self-contained C-extension.. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/blis/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

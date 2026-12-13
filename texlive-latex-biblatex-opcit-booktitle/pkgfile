@@ -1,0 +1,11 @@
+# Catalog source: local TeX Live distribution tree
+# Availability: metadata only; not a Pakger build recipe
+name='texlive-latex-biblatex-opcit-booktitle'
+version='metadata-only'
+description='TeX Live macro/document component latex/biblatex-opcit-booktitle; local component metadata only, not an independently installable Pakger recipe.'
+url='https://ctan.org/search?phrase=biblatex-opcit-booktitle'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

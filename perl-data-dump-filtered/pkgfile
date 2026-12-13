@@ -1,0 +1,11 @@
+# Catalog source: local Perl module tree
+# Availability: metadata only; not a Pakger build recipe
+name='perl-data-dump-filtered'
+version='metadata-only'
+description='Perl module Data::Dump::Filtered detected in the local Perl module tree; metadata only, not a native Pakger recipe.'
+url='https://metacpan.org/pod/Data::Dump::Filtered'
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

@@ -1,0 +1,9 @@
+# pkgfile for inetutils
+name=inetutils
+version=2.5
+description="Network utilities: ping, hostname, ftp, telnet, ..."
+url="https://www.gnu.org/software/inetutils/"
+source=(https://ftp.gnu.org/gnu/inetutils/inetutils-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+configure_args=(--disable-servers --disable-logger --disable-whois)

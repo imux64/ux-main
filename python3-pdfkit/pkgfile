@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-pdfkit'
+version='metadata-only'
+description='Python distribution pdfkit: Wkhtmltopdf python wrapper to convert html to pdf using the webkit rendering engine and qt. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/pdfkit/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,19 @@
+# Pakger native recipe. Upstream source recipe adapted for Pakger.
+# Source provenance: https://libzip.org/
+# Review and pin SHA-256 before using this recipe in a production repository.
+name=libzip
+version=1.12.1
+description="C library for reading, creating and modifying ZIP archives"
+url="https://libzip.org/"
+source=(https://libzip.org/download/libzip-$version.tar.xz)
+depends=(zlib)
+build_depends=(cmake ninja)
+build_cwd=auto
+build() {
+    cmake -S . -B build -G Ninja \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${JOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

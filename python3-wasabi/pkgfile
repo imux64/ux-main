@@ -1,0 +1,9 @@
+# Catalog source: PyPI distribution metadata
+name='python3-wasabi'
+version='metadata-only'
+description='Python distribution wasabi: A lightweight console printing and formatting toolkit. External ecosystem catalog only; not installable by Pakger.'
+url='https://pypi.org/project/wasabi/'
+source=()
+sha256=()
+depends=()
+catalog_only=1

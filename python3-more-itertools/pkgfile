@@ -1,0 +1,9 @@
+# Catalog source: Debian package database
+name='python3-more-itertools'
+version='metadata-only'
+description='Debian package: library with routines for operating on iterables, beyond itertools (Python 3). Catalog metadata only; native Pakger recipe not imported.'
+url='https://packages.debian.org/search?keywords=python3-more-itertools&searchon=names&suite=stable&section=all'
+source=()
+sha256=()
+depends=()
+catalog_only=1

@@ -1,0 +1,14 @@
+# pkgfile for perl
+name=perl
+version=5.38.2
+description="The Perl scripting language"
+url="https://www.perl.org/"
+source=(https://www.cpan.org/src/5.0/perl-$version.tar.xz)
+# sha256=(...)   # pin this after the first download, pakger prints the hash
+depends=()
+
+build() {
+  sh Configure -des -Dprefix=/usr -Dvendorprefix=/usr -Duseshrplib
+  make
+  make DESTDIR="$PKG" install
+}
