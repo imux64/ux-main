@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='gcab'
-version='metadata-only'
-description='CRUX contrib port catalog entry (gcab). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/gcab/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=gcab
+version=1.6
+description="GObject library and utility to create cabinet files"
+url="https://gitlab.gnome.org/GNOME/gcab"
+source=(https://download.gnome.org/sources/gcab/1.6/gcab-$version.tar.xz)
+sha256=(2f0c9615577c4126909e251f9de0626c3ee7a152376c15b5544df10fc87e560b)
+depends=(glib)
+build_depends=(meson ninja pkgconf gettext)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dintrospection=disabled -Ddocs=false
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

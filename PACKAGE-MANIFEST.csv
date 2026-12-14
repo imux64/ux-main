@@ -1,4 +1,3 @@
-0ad,metadata-only,12k-index
 acl,native,native-recipes
 acorn,metadata-only,12k-index
 acpi,native,native-recipes
@@ -288,7 +287,7 @@ g++-x86-64-linux-gnu,metadata-only,12k-index
 game-devices-udev,metadata-only,12k-index
 garcon,native,native-recipes
 gawk,native,native-recipes
-gcab,metadata-only,12k-index
+gcab,native,native-recipes
 gcc,native,native-recipes
 gcc-14,metadata-only,12k-index
 gcc-14-base,metadata-only,12k-index
@@ -1214,7 +1213,7 @@ libshout,native,native-recipes
 libshout3,metadata-only,12k-index
 libsidplay1v5,metadata-only,12k-index
 libsidplayfp,native,native-recipes
-libsigc++,metadata-only,12k-index
+libsigc++,native,native-recipes
 libsigsegv,native,native-recipes
 libsixel,native,native-recipes
 libslang2,metadata-only,12k-index
@@ -2195,7 +2194,7 @@ pandoc,metadata-only,12k-index
 pandoc-bin,metadata-only,12k-index
 pandoc-data,metadata-only,12k-index
 pango,native,native-recipes
-pangomm,metadata-only,12k-index
+pangomm,native,native-recipes
 pangomm-gtk3,metadata-only,12k-index
 papirus-folders,native,native-recipes
 papirus-icon-theme,native,native-recipes

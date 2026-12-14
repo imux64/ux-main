@@ -170,3 +170,6 @@ rasqal
 zix
 serd
 tini
+libsigc++
+pangomm
+gcab

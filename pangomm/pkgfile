@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='pangomm'
-version='metadata-only'
-description='CRUX contrib port catalog entry (pangomm). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/pangomm/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=pangomm
+version=2.46.2
+description="C++ bindings for the Pango library"
+url="https://gtkmm.org/"
+source=(https://download.gnome.org/sources/pangomm/2.46/pangomm-$version.tar.xz)
+sha256=(57442ab4dc043877bfe3839915731ab2d693fc6634a71614422fb530c9eaa6f4)
+depends=(glibmm libsigc++ cairomm pango)
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}
