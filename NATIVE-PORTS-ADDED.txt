@@ -146,3 +146,5 @@ ndctl
 neatvnc
 neovim-qt
 netavark
+optipng
+os-prober
