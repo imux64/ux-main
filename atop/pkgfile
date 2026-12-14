@@ -1,0 +1,25 @@
+# Native IMUX source recipe for atop
+name=atop
+version=2.13.0
+description="System and process-level activity monitor"
+url="https://www.atoptool.nl/"
+source=(https://www.atoptool.nl/download/atop-$version.tar.gz)
+sha256=(ea182f84c9f52ca922e5af4f17dff97ff424400a4f2f92393317a6af66e6a874)
+depends=(ncurses zlib glib)
+build_depends=(make pkgconf ncurses zlib glib)
+
+build() {
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" \
+        CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    install -Dm755 atop "$PKG/usr/bin/atop"
+    ln -s atop "$PKG/usr/bin/atopsar"
+    install -Dm755 atopacctd "$PKG/usr/bin/atopacctd"
+    install -Dm755 atopconvert "$PKG/usr/bin/atopconvert"
+    install -Dm755 atopcat "$PKG/usr/bin/atopcat"
+    install -Dm755 atophide "$PKG/usr/bin/atophide"
+    install -Dm644 man/atop.1 "$PKG/usr/share/man/man1/atop.1"
+    install -Dm644 man/atopsar.1 "$PKG/usr/share/man/man1/atopsar.1"
+    install -Dm644 man/atopconvert.1 "$PKG/usr/share/man/man1/atopconvert.1"
+    install -Dm644 man/atopcat.1 "$PKG/usr/share/man/man1/atopcat.1"
+    install -Dm644 man/atophide.1 "$PKG/usr/share/man/man1/atophide.1"
+}
