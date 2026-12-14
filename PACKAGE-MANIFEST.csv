@@ -216,6 +216,7 @@ flatbuffers,metadata-only,12k-index
 flatpak,metadata-only,12k-index
 flex,native,native-recipes
 fltk,metadata-only,12k-index
+fluxbox,native,native-recipes
 font-alias,native,native-recipes
 font-misc-misc,native,native-recipes
 font-util,native,native-recipes
@@ -381,6 +382,7 @@ icons-in-terminal,metadata-only,12k-index
 icu-devtools,metadata-only,12k-index
 iftop,native,native-recipes
 imapfilter,metadata-only,12k-index
+imlib2,native,native-recipes
 indent,native,native-recipes
 inetutils,native,native-recipes
 influxdb,metadata-only,12k-index
