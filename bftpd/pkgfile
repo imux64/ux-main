@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='bftpd'
-version='metadata-only'
-description='CRUX contrib port catalog entry (bftpd). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/bftpd/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX recipe for the lightweight FTP server
+name=bftpd
+version=6.1
+description="Simple FTP server"
+url="https://bftpd.sourceforge.net/"
+source=(https://downloads.sourceforge.net/project/bftpd/bftpd-$version.tar.gz)
+sha256=(9721d0614e1a5d0fe6b80c9a8a04ada8efd42cbdfddd239e95a8059ae283aa6f)
+depends=(zlib)
+build_depends=(autoconf automake libtool make zlib)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --sysconfdir=/etc --enable-libz
+    make -j"${MAKEJOBS:-1}" V=1
+    make DESTDIR="$PKG" install
+}
