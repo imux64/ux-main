@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXv
+name=libXv
+version=1.0.13
+description="Xv extension library"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/lib/libXv-$version.tar.xz)
+sha256=(7d34910958e1c1f8d193d828fea1b7da192297280a35437af0692f003ba03755)
+depends=(libX11 libXext)
+build_depends=(make pkgconf xorgproto libX11 libXext)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-malloc0returnsnull
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
