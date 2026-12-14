@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='raptor'
-version='metadata-only'
-description='CRUX contrib port catalog entry (raptor). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/raptor/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=raptor
+version=2.0.16
+description='Raptor RDF Syntax Librar'
+url='https://librdf.org/rapto'
+source=('https://librdf.org/dist/source/raptor2-2.0.16.tar.g')
+sha256=(089db78d7ac982354bdbf39d973baf09581e6904ac4c92a98c5caadb3de44680)
+depends=(  )
+build_depends=( libxml2 libxslt make )
+configure_args=( '--disable-static' '--with-yajl=n' )
