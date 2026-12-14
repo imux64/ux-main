@@ -1,0 +1,14 @@
+# Native IMUX font port: Inter
+name=font-inter
+version=4.1
+description="Typeface designed for computer screens"
+url="https://rsms.me/inter/"
+source=(https://github.com/rsms/inter/releases/download/v$version/Inter-$version.zip)
+sha256=(9883fdd4a49d4fb66bd8177ba6625ef9a64aa45899767dde3d36aa425756b11e)
+depends=()
+build_depends=(unzip)
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/TTF/inter"
+    install -m644 extras/ttf/*.ttf "$PKG/usr/share/fonts/TTF/inter/"
+}
