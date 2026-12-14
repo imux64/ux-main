@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXres
+name=libXres
+version=1.2.3
+description="X Resource Information Extension library"
+url="https://gitlab.freedesktop.org/xorg/lib/libxres"
+source=(https://www.x.org/releases/individual/lib/libXres-$version.tar.xz)
+sha256=(d2de8f5401d6c86a8992791654547eb8def585dfdc0c08cc16e24ef6aeeb69dc)
+depends=(libX11 libXext)
+build_depends=(make pkgconf xorgproto libXext)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-malloc0returnsnull
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
