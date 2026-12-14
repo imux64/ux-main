@@ -1,0 +1,15 @@
+# Native IMUX source recipe for bash-completion
+name=bash-completion
+version=2.19.0
+description="Programmable completion support for Bash"
+url="https://github.com/scop/bash-completion"
+source=(https://github.com/scop/bash-completion/releases/download/$version/bash-completion-$version.tar.xz)
+sha256=(2cd4103fedb5ab801d5dcee45fecc894a5452a76c9d4986039692b2f8899829f)
+depends=(bash)
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" profiledir=/etc/bash/bashrc.d install
+}
