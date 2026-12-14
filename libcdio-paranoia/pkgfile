@@ -1,9 +1,17 @@
-# Catalog source: CRUX contrib PortDB
-name='libcdio-paranoia'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libcdio-paranoia). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libcdio-paranoia/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for libcdio-paranoia
+name=libcdio-paranoia
+version=10.2+2.0.2
+description="CD digital audio extraction library and utilities"
+url="https://www.gnu.org/software/libcdio/"
+source=(https://ftp.gnu.org/gnu/libcdio/libcdio-paranoia-$version.tar.bz2)
+sha256=(186892539dedd661276014d71318c8c8f97ecb1250a86625256abd4defbf0d0c)
+depends=(libcdio)
+build_depends=(autoconf automake libtool make pkgconf libcdio)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --disable-static \
+        --enable-cpp-progs --disable-example-progs
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
