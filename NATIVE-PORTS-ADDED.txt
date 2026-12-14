@@ -143,3 +143,6 @@ mosh
 mpdris2
 mujs
 ndctl
+neatvnc
+neovim-qt
+netavark

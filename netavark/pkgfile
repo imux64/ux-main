@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='netavark'
-version='metadata-only'
-description='CRUX contrib port catalog entry (netavark). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/netavark/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=netavark
+version=2.1.0
+description='Container network stac'
+url='https://github.com/containers/netavar'
+source=('https://github.com/containers/netavark/archive/refs/tags/v2.1.0.tar.g')
+sha256=(96677048168ddd1abe313e4c2e17f1cace72b60ee1bac8ca12a4bd7dfcadfbbb)
+depends=(  )
+build_depends=( rust )
+build() { cargo build --release --locked; install -d "$PKG/usr/bin"; for bin in target/release/*; do [ -f "$bin" ] && [ -x "$bin" ] && install -m755 "$bin" "$PKG/usr/bin/"; done; }
