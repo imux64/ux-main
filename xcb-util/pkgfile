@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xcb-util
+name=xcb-util
+version=0.4.1
+description="XCB utilities library"
+url="https://gitlab.freedesktop.org/xorg/lib/libxcb-util"
+source=(https://xorg.freedesktop.org/archive/individual/lib/xcb-util-$version.tar.xz)
+sha256=(5abe3bbbd8e54f0fa3ec945291b7e8fa8cfd3cccc43718f8758430f94126e512)
+depends=(libxcb)
+build_depends=(make pkgconf gperf libxcb)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
