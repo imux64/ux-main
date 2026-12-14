@@ -1,8 +1,8 @@
-package
+package,status,source_bundle
 0ad,metadata-only,12k-index
 acl,native,native-recipes
 acorn,metadata-only,12k-index
-acpi,metadata-only,12k-index
+acpi,native,native-recipes
 adduser,metadata-only,12k-index
 adwaita-icon-theme,metadata-only,12k-index
 alacritty,metadata-only,12k-index
@@ -79,7 +79,7 @@ certbot,metadata-only,12k-index
 certbot-nginx,metadata-only,12k-index
 cfortran,metadata-only,12k-index
 cgroupfs-mount,metadata-only,12k-index
-check,metadata-only,12k-index
+check,native,native-recipes
 chmlib,metadata-only,12k-index
 chntpw,metadata-only,12k-index
 chromium,metadata-only,12k-index
@@ -90,7 +90,7 @@ cliphist,metadata-only,12k-index
 clucene,metadata-only,12k-index
 cmake,native,native-recipes
 cmake-data,metadata-only,12k-index
-cmark,metadata-only,12k-index
+cmark,native,native-recipes
 coin-or-cbc,metadata-only,12k-index
 coin-or-cgl,metadata-only,12k-index
 coin-or-clp,metadata-only,12k-index
@@ -103,7 +103,7 @@ coinor-libcoinmp0,metadata-only,12k-index
 coinor-libcoinutils3v5,metadata-only,12k-index
 coinor-libosi1v5,metadata-only,12k-index
 comerr-dev,metadata-only,12k-index
-confuse,metadata-only,12k-index
+confuse,native,native-recipes
 conmon,metadata-only,12k-index
 conntrack-tools,metadata-only,12k-index
 containerd,metadata-only,12k-index
@@ -122,7 +122,7 @@ crun,metadata-only,12k-index
 curl,native,native-recipes
 czkawka,metadata-only,12k-index
 dash,native,native-recipes
-dav1d,metadata-only,12k-index
+dav1d,native,native-recipes
 davfs2,metadata-only,12k-index
 dbus,native,native-recipes
 dbus-bin,metadata-only,12k-index
@@ -151,11 +151,11 @@ diffutils,native,native-recipes
 dirmngr,metadata-only,12k-index
 distrobox,metadata-only,12k-index
 dmenu,native,native-recipes
-dmidecode,metadata-only,12k-index
+dmidecode,native,native-recipes
 dnsmasq,native,native-recipes
 docker,metadata-only,12k-index
 docker-compose,metadata-only,12k-index
-dos2unix,metadata-only,12k-index
+dos2unix,native,native-recipes
 dosfstools,native,native-recipes
 doxygen,native,native-recipes
 dpkg,metadata-only,12k-index
@@ -172,7 +172,7 @@ ebook-tools,metadata-only,12k-index
 efibootmgr,native,native-recipes
 efivar,native,native-recipes
 egl-wayland,metadata-only,12k-index
-eigen,metadata-only,12k-index
+eigen,native,native-recipes
 ell,native,native-recipes
 emacs,native,native-recipes
 emacsen-common,metadata-only,12k-index
@@ -627,6 +627,7 @@ libev4t64,metadata-only,12k-index
 libevdev2,metadata-only,12k-index
 libevent,native,native-recipes
 libevent-2.1-7t64,metadata-only,12k-index
+libexif,native,native-recipes
 libexpat1,metadata-only,12k-index
 libexpat1-dev,metadata-only,12k-index
 libext2fs-dev,metadata-only,12k-index
@@ -1353,7 +1354,7 @@ libXcursor,native,native-recipes
 libxcursor1,metadata-only,12k-index
 libxcvt0,metadata-only,12k-index
 libxdamage1,metadata-only,12k-index
-libxdg-basedir,metadata-only,12k-index
+libxdg-basedir,native,native-recipes
 libXdmcp,native,native-recipes
 libxdmcp-dev,metadata-only,12k-index
 libxdmcp6,metadata-only,12k-index
