@@ -228,3 +228,10 @@ checkbashisms
 dhex
 hexedit
 zopfli
+fzy
+smenu
+mblaze
+ncftp
+exiftool
+abook
+inxi

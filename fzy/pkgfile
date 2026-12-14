@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=fzy
+version=1.1
+description="Fuzzy text selector menu for the terminal"
+url="https://github.com/jhawthorn/fzy"
+source=(https://github.com/jhawthorn/fzy/archive/$version.tar.gz)
+sha256=(93d300d9c6c7063b2c6bda4e08a9704a029ec33f609718cd95443d1a890aff4e)
+depends=()
+build_depends=(make)
+
+build() {
+    sed -i 's/CCFLAGS/LDFLAGS/' Makefile
+    make CC="${CC:-cc}" CFLAGS="-std=c99 ${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/fzy/LICENSE"
+}

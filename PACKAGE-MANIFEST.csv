@@ -1,4 +1,5 @@
 package,status,source_bundle
+abook,native,native-recipes
 acorn,metadata-only,12k-index
 acpi,native,native-recipes
 acpid,native,native-recipes
@@ -206,6 +207,7 @@ ethtool,native,native-recipes
 eudev,native,native-recipes
 evilwm,native,native-recipes
 exfatprogs,native,native-recipes
+exiftool,native,native-recipes
 exo,native,native-recipes
 expat,native,native-recipes
 eza,metadata-only,12k-index
@@ -293,6 +295,7 @@ fuse3,native,native-recipes
 fwupd,metadata-only,12k-index
 fwupd-efi,metadata-only,12k-index
 fzf,metadata-only,12k-index
+fzy,native,native-recipes
 g++,metadata-only,12k-index
 g++-14,metadata-only,12k-index
 g++-14-x86-64-linux-gnu,metadata-only,12k-index
@@ -438,6 +441,7 @@ initramfs-tools-bin,metadata-only,12k-index
 initramfs-tools-core,metadata-only,12k-index
 inkscape,native,native-recipes
 inotify-tools,native,native-recipes
+inxi,native,native-recipes
 iotop-c,native,native-recipes
 ipcalc,native,native-recipes
 iperf3,native,native-recipes
@@ -1585,6 +1589,7 @@ markdownlint,metadata-only,12k-index
 markdownlint-cli,metadata-only,12k-index
 matrix-synapse-ldap3,metadata-only,12k-index
 mawk,metadata-only,12k-index
+mblaze,native,native-recipes
 mc,native,native-recipes
 md4c,native,native-recipes
 mdadm,native,native-recipes
@@ -1624,6 +1629,7 @@ mysql-common,metadata-only,12k-index
 nano,native,native-recipes
 nasm,native,native-recipes
 ncdu,native,native-recipes
+ncftp,native,native-recipes
 ncurses,native,native-recipes
 ncurses-base,metadata-only,12k-index
 ncurses-bin,metadata-only,12k-index
@@ -5268,6 +5274,7 @@ slang,metadata-only,12k-index
 slim-themes,metadata-only,12k-index
 slirp4netns,metadata-only,12k-index
 slurp,metadata-only,12k-index
+smenu,native,native-recipes
 smpeg,metadata-only,12k-index
 sndio,metadata-only,12k-index
 sniffglue,metadata-only,12k-index

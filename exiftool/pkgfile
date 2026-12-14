@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=exiftool
+version=13.68
+description="Reader and writer for EXIF metadata, including camera raw files"
+url="https://exiftool.org/"
+source=(https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-$version.tar.gz)
+sha256=(5924f8d1c12f1ac2327eaa0fc59516506d3ae14fdaf5e691b025a0946c2453ef)
+depends=(perl)
+build_depends=(perl make)
+
+build() {
+    perl Makefile.PL INSTALLDIRS=vendor PREFIX=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

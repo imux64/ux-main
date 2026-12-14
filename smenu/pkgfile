@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=smenu
+version=1.5.0
+description="Create selection menus from words read from standard input"
+url="https://github.com/p-gen/smenu"
+source=(https://github.com/p-gen/smenu/releases/download/v$version/smenu-$version.tar.bz2)
+sha256=(2de2217d322a5e28cb20f9128e60df6c00b4e8e8879381ac8ed8bdcdccc4c5ca)
+depends=(ncurses)
+build_depends=(make)
+
+build() {
+    export LDFLAGS="${LDFLAGS:-} -lncurses"
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
