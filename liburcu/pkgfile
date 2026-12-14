@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Userspace RCU
+name=liburcu
+version=0.15.7
+description="Userspace Read-Copy-Update library"
+url="https://liburcu.org/"
+source=(https://www.lttng.org/files/urcu/userspace-rcu-$version.tar.bz2)
+sha256=(2556b83adc0f9b3ac8024e613e17d014d04c4c49110604ce55fcb14eae32edd3)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

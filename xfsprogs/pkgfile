@@ -1,0 +1,17 @@
+# Native IMUX source recipe for XFS utilities
+name=xfsprogs
+version=6.19.0
+description="Utilities for creating and managing XFS filesystems"
+url="https://xfs.org/"
+source=(https://www.kernel.org/pub/linux/utils/fs/xfs/xfsprogs/xfsprogs-$version.tar.xz)
+sha256=(f3b0d758ed3802b20f838fefc42bbff431e0f0df2fe03cd50d0aa4ad86dcd0fc)
+depends=(util-linux libedit inih liburcu)
+build_depends=(make gettext pkgconf util-linux libedit inih liburcu)
+
+build() {
+    ./configure --prefix=/usr --enable-editline=yes --enable-lib64=no --libdir=/usr/lib
+    make -j"${MAKEJOBS:-1}"
+    make install install-dev DIST_ROOT="$PKG" \
+        PKG_ROOT_SBIN_DIR=/usr/bin PKG_ROOT_LIB_DIR=/usr/lib
+    rm -rf "$PKG/usr/share/doc"
+}

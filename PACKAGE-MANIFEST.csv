@@ -191,6 +191,7 @@ exo,native,native-recipes
 expat,native,native-recipes
 expect,native,native-recipes
 eza,metadata-only,12k-index
+f2fs-tools,native,native-recipes
 faac,metadata-only,12k-index
 fakeroot,metadata-only,12k-index
 fastfetch,native,native-recipes
@@ -383,6 +384,7 @@ imapfilter,metadata-only,12k-index
 indent,native,native-recipes
 inetutils,native,native-recipes
 influxdb,metadata-only,12k-index
+inih,native,native-recipes
 iniparser,metadata-only,12k-index
 init-system-helpers,metadata-only,12k-index
 initramfs-tools,metadata-only,12k-index
@@ -1286,6 +1288,7 @@ libuno-salhelpergcc3-3t64,metadata-only,12k-index
 libunoloader-java,metadata-only,12k-index
 libunwind,native,native-recipes
 libunwind8,metadata-only,12k-index
+liburcu,native,native-recipes
 liburing,metadata-only,12k-index
 liburiparser-dev,metadata-only,12k-index
 liburiparser1,metadata-only,12k-index
@@ -5033,6 +5036,7 @@ readline-common,metadata-only,12k-index
 redis,native,native-recipes
 redland,metadata-only,12k-index
 regtail,metadata-only,12k-index
+reiserfsprogs,native,native-recipes
 remind,metadata-only,12k-index
 rhit,metadata-only,12k-index
 ri,metadata-only,12k-index
@@ -12404,6 +12408,7 @@ xfdesktop,native,native-recipes
 xfonts-encodings,metadata-only,12k-index
 xfonts-utils,metadata-only,12k-index
 xfontsel,native,native-recipes
+xfsprogs,native,native-recipes
 xfwm4,native,native-recipes
 xgamma,native,native-recipes
 xhost,native,native-recipes

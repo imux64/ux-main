@@ -1,0 +1,16 @@
+# Native IMUX source recipe for ReiserFS utilities
+name=reiserfsprogs
+version=3.6.27
+description="Utilities for managing ReiserFS filesystems"
+url="https://www.kernel.org/pub/linux/kernel/people/jeffm/reiserfsprogs/"
+source=(https://www.kernel.org/pub/linux/kernel/people/jeffm/reiserfsprogs/v$version/reiserfsprogs-$version.tar.xz)
+sha256=(0e95b67fa7746a3c2d59145e9b9c2feb4a6be52853e83b497b182eae508e62e3)
+depends=(util-linux e2fsprogs acl)
+build_depends=(make automake libtool pkgconf util-linux e2fsprogs acl)
+
+build() {
+    autoreconf -if
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}" CFLAGS="${CFLAGS:-} -fgnu89-inline"
+    make DESTDIR="$PKG" install
+}
