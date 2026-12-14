@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xbacklight
+name=xbacklight
+version=1.2.4
+description="Adjust display backlight using the X RandR extension"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xbacklight-$version.tar.xz)
+sha256=(d4c30b0e6f18c82f387585a737ee3b72d468c927892b08a898c41bc12248e8ee)
+depends=(libX11 libXrandr xorg-xcb-util)
+build_depends=(make pkgconf libX11 libXrandr xorg-xcb-util)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

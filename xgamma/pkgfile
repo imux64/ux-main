@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xgamma
+name=xgamma
+version=1.0.8
+description="Alter X11 display gamma correction"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xgamma-$version.tar.xz)
+sha256=(98f9f69e53a11c354a6637ea5c3d7699ceb5c5b1f8ad6f0a14d9931e5a10d079)
+depends=(libX11 libXxf86vm)
+build_depends=(make pkgconf libX11 libXxf86vm)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

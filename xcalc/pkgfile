@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xcalc
+name=xcalc
+version=1.1.3
+description="Scientific calculator for X11"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xcalc-$version.tar.xz)
+sha256=(86e157b6174678675a4a912995dccd0ff4e2ce32b01bdd6f91bfe93333324980)
+depends=(libXaw)
+build_depends=(make pkgconf xorg-util-macros libXaw)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

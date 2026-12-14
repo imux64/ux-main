@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xfd
+name=xfd
+version=1.1.5
+description="Display all characters in an X11 font"
+url="https://wiki.freedesktop.org/xorg/"
+source=(https://www.x.org/releases/individual/app/xfd-$version.tar.xz)
+sha256=(9048aafba291e3baaab2e76fc298195ec58d82827649b9ee60af6838a1059475)
+depends=(libXaw freetype libXft libxkbfile)
+build_depends=(make pkgconf gettext libXaw freetype libXft libxkbfile)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

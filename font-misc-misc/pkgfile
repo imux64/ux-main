@@ -1,0 +1,15 @@
+# Native IMUX source recipe for font-misc-misc
+name=font-misc-misc
+version=1.1.3
+description="Standard fixed-width X11 PCF fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-misc-misc-$version.tar.gz)
+sha256=(bece4a9482b3cb6f7fad2164fd3b394d22dfe1ad2f96f60030a703bcff30f5a5)
+depends=(font-util)
+build_depends=(make pkgconf font-util bdftopcf)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

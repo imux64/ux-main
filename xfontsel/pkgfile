@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xfontsel
+name=xfontsel
+version=1.1.2
+description="X11 font selector"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xfontsel-$version.tar.gz)
+sha256=(6f0545b5d123d2b2f5447fb08f2aed98805b6f9ca00b42054c1ec8f83ee08398)
+depends=(libXaw font-misc-misc)
+build_depends=(make pkgconf gettext libXaw font-misc-misc)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

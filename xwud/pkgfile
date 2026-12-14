@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xwud
+name=xwud
+version=1.0.8
+description="Display an image created by xwd"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xwud-$version.tar.gz)
+sha256=(2c67ddea52cd877b28922bf2781c5935f66abeb947c5a15955e4789e06fc4217)
+depends=(libX11)
+build_depends=(make pkgconf libX11)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xman
+name=xman
+version=1.2.0
+description="Manual page viewer for the X Window System"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xman-$version.tar.xz)
+sha256=(f18db80bd72a0c27cf38b2a7b75485ee48cd22aab10f2ff58de54d83e268b406)
+depends=(libXaw)
+build_depends=(make pkgconf libXaw)
+
+build() {
+    ./configure --prefix=/usr --with-manconfig=/etc/man.conf
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
