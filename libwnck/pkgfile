@@ -1,0 +1,19 @@
+# Native IMUX source recipe for libwnck
+name=libwnck
+version=43.2
+description="Library for window navigation and X11 window manager integration"
+url="https://gitlab.gnome.org/GNOME/libwnck/"
+source=(https://download.gnome.org/sources/libwnck/43/libwnck-$version.tar.xz)
+sha256=(55a7444ec1fbb95c086d40967388f231b5c0bbc8cffaa086bf9290ae449e51d5)
+depends=(gtk3 startup-notification libXres gdk-pixbuf glib)
+build_depends=(meson ninja pkgconf gettext gtk3 startup-notification libXres gdk-pixbuf glib)
+
+build() {
+    meson setup build \
+        --prefix=/usr \
+        --libdir=lib \
+        --buildtype=release \
+        -Dintrospection=disabled
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
