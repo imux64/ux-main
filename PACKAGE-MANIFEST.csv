@@ -4386,8 +4386,8 @@ python3-casadi,metadata-only,12k-index
 python3-catalogue,metadata-only,12k-index
 python3-catboost,metadata-only,12k-index
 python3-cattrs,metadata-only,12k-index
-python3-certifi,metadata-only,12k-index
-python3-cffi,metadata-only,12k-index
+python3-certifi,native,native-recipes
+python3-cffi,native,native-recipes
 python3-cffi-backend,metadata-only,12k-index
 python3-chardet,metadata-only,12k-index
 python3-charset-normalizer,metadata-only,12k-index
@@ -4422,7 +4422,7 @@ python3-databricks-sql-connector,metadata-only,12k-index
 python3-datadog,metadata-only,12k-index
 python3-ddtrace,metadata-only,12k-index
 python3-debugpy,metadata-only,12k-index
-python3-decorator,metadata-only,12k-index
+python3-decorator,native,native-recipes
 python3-defusedxml,metadata-only,12k-index
 python3-demucs,metadata-only,12k-index
 python3-dephell-setuptools,metadata-only,12k-index
@@ -4524,7 +4524,7 @@ python3-hypercorn,metadata-only,12k-index
 python3-hyperframe,metadata-only,12k-index
 python3-hyperpyyaml,metadata-only,12k-index
 python3-icalendar,metadata-only,12k-index
-python3-idna,metadata-only,12k-index
+python3-idna,native,native-recipes
 python3-ijson,metadata-only,12k-index
 python3-imageio,metadata-only,12k-index
 python3-imageio-ffmpeg,metadata-only,12k-index
@@ -4558,7 +4558,7 @@ python3-jarowinkler,metadata-only,12k-index
 python3-jax,metadata-only,12k-index
 python3-jaxlib,metadata-only,12k-index
 python3-jedi,metadata-only,12k-index
-python3-jinja2,metadata-only,12k-index
+python3-jinja2,native,native-recipes
 python3-jinxed,metadata-only,12k-index
 python3-jmespath,metadata-only,12k-index
 python3-joblib,metadata-only,12k-index
@@ -4603,7 +4603,7 @@ python3-mako,metadata-only,12k-index
 python3-markdown,metadata-only,12k-index
 python3-markdown-it-py,metadata-only,12k-index
 python3-markdownify,metadata-only,12k-index
-python3-markupsafe,metadata-only,12k-index
+python3-markupsafe,native,native-recipes
 python3-matplotlib,metadata-only,12k-index
 python3-matplotlib-inline,metadata-only,12k-index
 python3-matplotlib-venn,metadata-only,12k-index
@@ -4744,7 +4744,7 @@ python3-pyautogui,metadata-only,12k-index
 python3-pybreaker,metadata-only,12k-index
 python3-pycairo,metadata-only,12k-index
 python3-pycountry,metadata-only,12k-index
-python3-pycparser,metadata-only,12k-index
+python3-pycparser,native,native-recipes
 python3-pycryptodomex,metadata-only,12k-index
 python3-pydantic,metadata-only,12k-index
 python3-pydantic-core,metadata-only,12k-index
@@ -4922,7 +4922,7 @@ python3-tinyhtml5,metadata-only,12k-index
 python3-tk,metadata-only,12k-index
 python3-toml,metadata-only,12k-index
 python3-tomli,native,native-recipes
-python3-tomli-w,metadata-only,12k-index
+python3-tomli-w,native,native-recipes
 python3-tomlkit,metadata-only,12k-index
 python3-toolz,metadata-only,12k-index
 python3-torch,metadata-only,12k-index

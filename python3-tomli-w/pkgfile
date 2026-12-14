@@ -1,9 +1,54 @@
-# Catalog source: CRUX contrib PortDB
-name='python3-tomli-w'
-version='metadata-only'
-description='CRUX contrib port catalog entry (python3-tomli-w). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/python3-tomli-w/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for tomli-w
+name=python3-tomli-w
+version=1.2.0
+description="TOML writer for Python"
+url="https://github.com/hukkin/tomli-w"
+source=(https://github.com/hukkin/tomli-w/archive/refs/tags/$version.tar.gz)
+sha256=(3b423098831faf35be897c5018c93e7c67eabf95d3359e1d5e97e5a4c0265ace)
+depends=(python3)
+build_depends=(python3 python3-flit_core python3-installer)
+_install_python_wheel() {
+    python3 - "$1" "$PKG" <<'PY'
+import pathlib, sys, zipfile
+wheel = pathlib.Path(sys.argv[1])
+root = pathlib.Path(sys.argv[2])
+site = root / "usr/lib/python3.14/site-packages"
+with zipfile.ZipFile(wheel) as archive:
+    for item in archive.infolist():
+        if item.is_dir():
+            continue
+        parts = pathlib.PurePosixPath(item.filename).parts
+        if not parts or ".." in parts:
+            raise SystemExit("unsafe path in wheel: " + item.filename)
+        if len(parts) >= 3 and parts[0].endswith(".data"):
+            category, tail = parts[1], parts[2:]
+            if category in ("purelib", "platlib"):
+                destination = site.joinpath(*tail)
+            elif category == "scripts":
+                destination = root.joinpath("usr/bin", *tail)
+            elif category == "data":
+                destination = root.joinpath("usr", *tail)
+            elif category == "headers":
+                destination = root.joinpath("usr/include/python3.14", *tail)
+            else:
+                continue
+        else:
+            destination = site.joinpath(*parts)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        data = archive.read(item.filename)
+        if len(parts) >= 3 and parts[0].endswith(".data") and parts[1] == "scripts":
+            if data.startswith(b"#!python\n"):
+                data = b"#!/usr/bin/python3\n" + data.split(b"\n", 1)[1]
+        destination.write_bytes(data)
+        mode = (item.external_attr >> 16) & 0o777
+        if mode:
+            destination.chmod(mode)
+        elif destination.parent == root / "usr/bin":
+            destination.chmod(0o755)
+PY
+}
+
+build() {
+    python3 -m flit_core.wheel
+    _install_python_wheel "dist/tomli_w-$version-py3-none-any.whl"
+}

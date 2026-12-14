@@ -1,9 +1,54 @@
-# Catalog source: Debian package database
-name='python3-idna'
-version='metadata-only'
-description='Debian package: Python IDNA2008 (RFC 5891) handling (Python 3). Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=python3-idna&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for idna
+name=python3-idna
+version=3.11
+description="Internationalized Domain Names in Applications for Python"
+url="https://github.com/kjd/idna"
+source=(https://files.pythonhosted.org/packages/source/i/idna/idna-$version.tar.gz)
+sha256=(795dafcc9c04ed0c1fb032c2aa73654d8e8c5023a7df64a53f39190ada629902)
+depends=(python3)
+build_depends=(python3 python3-flit_core python3-installer)
+_install_python_wheel() {
+    python3 - "$1" "$PKG" <<'PY'
+import pathlib, sys, zipfile
+wheel = pathlib.Path(sys.argv[1])
+root = pathlib.Path(sys.argv[2])
+site = root / "usr/lib/python3.14/site-packages"
+with zipfile.ZipFile(wheel) as archive:
+    for item in archive.infolist():
+        if item.is_dir():
+            continue
+        parts = pathlib.PurePosixPath(item.filename).parts
+        if not parts or ".." in parts:
+            raise SystemExit("unsafe path in wheel: " + item.filename)
+        if len(parts) >= 3 and parts[0].endswith(".data"):
+            category, tail = parts[1], parts[2:]
+            if category in ("purelib", "platlib"):
+                destination = site.joinpath(*tail)
+            elif category == "scripts":
+                destination = root.joinpath("usr/bin", *tail)
+            elif category == "data":
+                destination = root.joinpath("usr", *tail)
+            elif category == "headers":
+                destination = root.joinpath("usr/include/python3.14", *tail)
+            else:
+                continue
+        else:
+            destination = site.joinpath(*parts)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        data = archive.read(item.filename)
+        if len(parts) >= 3 and parts[0].endswith(".data") and parts[1] == "scripts":
+            if data.startswith(b"#!python\n"):
+                data = b"#!/usr/bin/python3\n" + data.split(b"\n", 1)[1]
+        destination.write_bytes(data)
+        mode = (item.external_attr >> 16) & 0o777
+        if mode:
+            destination.chmod(mode)
+        elif destination.parent == root / "usr/bin":
+            destination.chmod(0o755)
+PY
+}
+
+build() {
+    python3 -m flit_core.wheel
+    _install_python_wheel "dist/idna-$version-py3-none-any.whl"
+}

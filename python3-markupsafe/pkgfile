@@ -1,9 +1,15 @@
-# Catalog source: PyPI distribution metadata
-name='python3-markupsafe'
-version='metadata-only'
-description='Python distribution MarkupSafe: Safely add untrusted strings to HTML/XML markup.. External ecosystem catalog only; not installable by Pakger.'
-url='https://pypi.org/project/MarkupSafe/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for MarkupSafe
+name=python3-markupsafe
+version=3.0.4
+description="Markup safe string implementation for Python"
+url="https://palletsprojects.com/p/markupsafe/"
+source=(https://files.pythonhosted.org/packages/source/M/MarkupSafe/markupsafe-$version.tar.gz)
+sha256=(2e9ad7dd851bf45fab9f75cbff4cb493fee9979e8d8c7c9c3ee119022518edd6)
+depends=(python3)
+build_depends=(python3 python3-setuptools)
+
+build() {
+    python3 setup.py install --root="$PKG" --prefix=/usr \
+        --single-version-externally-managed \
+        --record="$SRC/markupsafe-installed-files.txt"
+}
