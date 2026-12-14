@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='caligula'
-version='metadata-only'
-description='CRUX contrib port catalog entry (caligula). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/caligula/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=caligula
+version=0.5.0
+description='User-friendly disk imaging TU'
+url='https://github.com/ifd3f/caligul'
+source=('https://github.com/ifd3f/caligula/archive/refs/tags/v0.5.0.tar.g')
+sha256=(f4118f0f4a4c90432ba3b1637dd66b8d7f4abd797d63b527baaa6c2595f1552f)
+depends=(  )
+build_depends=( rust )
+build() { cargo build --release --locked; install -d "$PKG/usr/bin"; for bin in target/release/*; do [ -f "$bin" ] && [ -x "$bin" ] && install -m755 "$bin" "$PKG/usr/bin/"; done; }

@@ -85,3 +85,9 @@ apt
 ayatana-ido
 bandwhich
 bash-language-server
+botan
+brillo
+cairomm
+calf
+caligula
+cbindgen
