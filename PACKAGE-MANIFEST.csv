@@ -197,7 +197,7 @@ exfatprogs,native,native-recipes
 exo,native,native-recipes
 expat,native,native-recipes
 eza,metadata-only,12k-index
-faac,metadata-only,12k-index
+faac,native,native-recipes
 faad2,native,native-recipes
 fakeroot,metadata-only,12k-index
 fastfetch,native,native-recipes
@@ -208,6 +208,7 @@ fdk-aac,metadata-only,12k-index
 fdupes,metadata-only,12k-index
 feh,native,native-recipes
 ffmpeg,native,native-recipes
+fftw,native,native-recipes
 figlet,native,native-recipes
 file,native,native-recipes
 findutils,native,native-recipes
@@ -560,10 +561,10 @@ libcap2,metadata-only,12k-index
 libcap2-bin,metadata-only,12k-index
 libcbor,metadata-only,12k-index
 libcc1-0,metadata-only,12k-index
-libcddb,metadata-only,12k-index
-libcdio,metadata-only,12k-index
+libcddb,native,native-recipes
+libcdio,native,native-recipes
 libcdio-cdda2t64,metadata-only,12k-index
-libcdio-paranoia,metadata-only,12k-index
+libcdio-paranoia,native,native-recipes
 libcdio-paranoia2t64,metadata-only,12k-index
 libcdio19t64,metadata-only,12k-index
 libcdparanoia0,metadata-only,12k-index
@@ -597,6 +598,7 @@ libcrypt1,metadata-only,12k-index
 libctf-nobfd0,metadata-only,12k-index
 libctf0,metadata-only,12k-index
 libcuckoo,metadata-only,12k-index
+libcue,native,native-recipes
 libcups2t64,metadata-only,12k-index
 libcurl3t64-gnutls,metadata-only,12k-index
 libcurl4-openssl-dev,metadata-only,12k-index
@@ -1187,6 +1189,7 @@ libshine3,metadata-only,12k-index
 libshout,metadata-only,12k-index
 libshout3,metadata-only,12k-index
 libsidplay1v5,metadata-only,12k-index
+libsidplayfp,native,native-recipes
 libsigc++,metadata-only,12k-index
 libsigsegv,native,native-recipes
 libsixel,metadata-only,12k-index
@@ -5223,7 +5226,8 @@ socat,native,native-recipes
 sof-bin,metadata-only,12k-index
 solidcraft,metadata-only,12k-index
 sox,metadata-only,12k-index
-speex,metadata-only,12k-index
+speex,native,native-recipes
+speexdsp,native,native-recipes
 sqlite,native,native-recipes
 sqv,metadata-only,12k-index
 sshfs,metadata-only,12k-index
