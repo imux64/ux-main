@@ -12347,9 +12347,13 @@ xev,native,native-recipes
 xfce4,metadata-only,12k-index
 xfce4-appfinder,native,native-recipes
 xfce4-battery-plugin,native,native-recipes
+xfce4-cpufreq-plugin,native,native-recipes
 xfce4-cpugraph-plugin,native,native-recipes
 xfce4-dev-tools,native,native-recipes
 xfce4-dict,native,native-recipes
+xfce4-diskperf-plugin,native,native-recipes
+xfce4-eyes-plugin,native,native-recipes
+xfce4-fsguard-plugin,native,native-recipes
 xfce4-genmon-plugin,native,native-recipes
 xfce4-netload-plugin,native,native-recipes
 xfce4-notifyd,metadata-only,12k-index
@@ -12361,6 +12365,8 @@ xfce4-session,native,native-recipes
 xfce4-settings,native,native-recipes
 xfce4-taskmanager,metadata-only,12k-index
 xfce4-terminal,native,native-recipes
+xfce4-timer-plugin,native,native-recipes
+xfce4-verve-plugin,native,native-recipes
 xfce4-whiskermenu-plugin,native,native-recipes
 xfconf,native,native-recipes
 xfdesktop,native,native-recipes
