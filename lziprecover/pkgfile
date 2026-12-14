@@ -1,0 +1,16 @@
+# Native IMUX source recipe for lziprecover
+name=lziprecover
+version=1.26
+description="Data recovery tool and decompressor for lzip files"
+url="https://www.nongnu.org/lzip/lziprecover.html"
+source=(https://download.savannah.gnu.org/releases/lzip/lziprecover/lziprecover-$version.tar.lz)
+sha256=(a867b41e4caab6906910d95065f32907a3673f52fd56bc912ab26f8acc18753d)
+depends=(lzip)
+build_depends=(make lzip)
+
+build() {
+    ./configure --prefix=/usr CXX="${CXX:-g++}" \
+        CPPFLAGS="${CPPFLAGS:-}" CXXFLAGS="${CXXFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
