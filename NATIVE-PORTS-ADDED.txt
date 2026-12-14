@@ -96,3 +96,4 @@ cliphist
 clucene
 coin-or-cbc
 coin-or-cgl
+python3

@@ -1,9 +1,19 @@
-# Catalog source: Debian package database
-name='python3'
-version='metadata-only'
-description='Debian package: interactive high-level object-oriented language (default python3 version). Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=python3&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe for the Python runtime.
+# Uses the upstream CPython release archive with IMUX system-library paths.
+name=python3
+version=3.14.10
+description="Python programming language runtime"
+url="https://www.python.org/"
+source=(https://www.python.org/ftp/python/$version/Python-$version.tar.xz)
+sha256=(de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032)
+depends=(ca-certificates)
+build_depends=(make libffi readline gdbm openssl sqlite expat bzip2 zlib xz zstd)
+build_cwd=auto
+build() {
+    ./configure --prefix=/usr --enable-shared --enable-ipv6 \
+        --enable-loadable-sqlite-extensions --with-computed-gotos \
+        --with-dbmliborder=gdbm:ndbm --with-system-expat \
+        --with-ensurepip=install ac_cv_working_tzset=yes
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
