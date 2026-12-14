@@ -50,6 +50,7 @@ bash-language-server,metadata-only,12k-index
 basu,metadata-only,12k-index
 bat,metadata-only,12k-index
 bc,native,native-recipes
+bdftopcf,native,native-recipes
 bftpd,metadata-only,12k-index
 biber,metadata-only,12k-index
 bind,metadata-only,12k-index
@@ -189,6 +190,7 @@ eigen,native,native-recipes
 ell,native,native-recipes
 emacs,native,native-recipes
 emacsen-common,metadata-only,12k-index
+encodings,native,native-recipes
 espeak,metadata-only,12k-index
 espeak-data,metadata-only,12k-index
 ethtool,native,native-recipes
@@ -224,6 +226,14 @@ flatbuffers,metadata-only,12k-index
 flatpak,metadata-only,12k-index
 flex,native,native-recipes
 fltk,metadata-only,12k-index
+font-adobe-100dpi,native,native-recipes
+font-adobe-75dpi,native,native-recipes
+font-alias,native,native-recipes
+font-bh-ttf,native,native-recipes
+font-bh-type1,native,native-recipes
+font-cursor-misc,native,native-recipes
+font-misc-misc,native,native-recipes
+font-util,native,native-recipes
 fontconfig,native,native-recipes
 fontconfig-config,metadata-only,12k-index
 fontforge,metadata-only,12k-index
@@ -1559,6 +1569,7 @@ meson,native,native-recipes
 minicom,native,native-recipes
 ministream,metadata-only,12k-index
 mjpegtools,metadata-only,12k-index
+mkfontscale,native,native-recipes
 mksh,native,native-recipes
 mkvtoolnix,metadata-only,12k-index
 monit,metadata-only,12k-index
