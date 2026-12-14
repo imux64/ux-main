@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='kooha'
-version='metadata-only'
-description='CRUX contrib port catalog entry (kooha). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/kooha/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=kooha
+version=2.3.1
+description='Simple screen recorder with a minimal interface'
+url='https://github.com/SeaDve/Kooha'
+source=('https://github.com/SeaDve/Kooha/archive/refs/tags/v2.3.1.tar.gz')
+sha256=(33fa92fdd4f5d315f74d59f12fb30cc38c23238b29eb7cad306e8a9b55dd9155)
+depends=(  )
+build_depends=( desktop-file-utils gettext gtk-update-icon-cache meson ninja pkgconf )
+build() {
+ meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload 
+ meson compile -C build
+ DESTDIR="$PKG" meson install -C build
+}

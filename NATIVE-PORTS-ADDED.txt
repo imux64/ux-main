@@ -4,3 +4,8 @@ fltk
 fontforge
 girara
 glm
+imapfilter
+j4-dmenu-desktop
+kooha
+libcanberra
+libconfig

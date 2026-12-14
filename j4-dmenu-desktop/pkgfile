@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='j4-dmenu-desktop'
-version='metadata-only'
-description='CRUX contrib port catalog entry (j4-dmenu-desktop). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/j4-dmenu-desktop/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=j4-dmenu-desktop
+version=3.2
+description='Fast desktop menu'
+url='https://github.com/enkore/j4-dmenu-desktop'
+source=('https://github.com/enkore/j4-dmenu-desktop/archive/r3.2.tar.gz')
+sha256=(99e2f394570f8fb0b1a2cde2926980fd9685ce60e1500b575057f8424c9ad555)
+depends=(  )
+build_depends=( meson ninja pkgconf )
+build() {
+ meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload '-Denable-tests=false'
+ meson compile -C build
+ DESTDIR="$PKG" meson install -C build
+}

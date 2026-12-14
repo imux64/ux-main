@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libcanberra'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libcanberra). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libcanberra/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libcanberra
+version=0.30
+description='XDG Sound Theme and Name Specification library implementation'
+url='http://0pointer.de/lennart/projects/libcanberra/'
+source=('http://pkgs.fedoraproject.org/repo/pkgs/libcanberra/libcanberra-0.30.tar.xz/34cb7e4430afaf6f447c4ebdb9b42072/libcanberra-0.30.tar.xz')
+sha256=(c2b671e67e0c288a69fc33dc1b6f1b534d07882c2aceed37004bf48c601afa72)
+depends=(  )
+build_depends=( gettext gtk-doc make )
+configure_args=( '--enable-alsa' '--enable-null' '--disable-lynx' '--enable-gstreamer' '--disable-oss' '--with-builtin=dso' )
