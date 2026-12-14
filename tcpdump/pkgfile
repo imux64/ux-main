@@ -1,8 +1,15 @@
-# pkgfile for tcpdump
+# Native IMUX source recipe for tcpdump
 name=tcpdump
-version=4.99.4
-description="Network packet analyzer"
-url="https://www.tcpdump.org/"
+version=4.99.7
+description="Network monitoring and packet capture tool"
+url="https://www.tcpdump.org"
 source=(https://www.tcpdump.org/release/tcpdump-$version.tar.gz)
-# sha256=(...)   # pin this after the first download, pakger prints the hash
-depends=(libpcap)
+sha256=(8be364e28d3b745ef1459b385cd2f4bc0e1ebad7a5d2ebdf70071d6c9b5b9a54)
+depends=(libpcap openssl)
+build_depends=(make libpcap openssl)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
