@@ -151,6 +151,7 @@ default-jre-headless,metadata-only,12k-index
 default-libmysqlclient-dev,metadata-only,12k-index
 dekit,metadata-only,12k-index
 delta,metadata-only,12k-index
+desktop-file-utils,native,native-recipes
 dhcpcd,native,native-recipes
 diagnostic-languageserver,metadata-only,12k-index
 dictionaries-common,metadata-only,12k-index
@@ -357,7 +358,7 @@ hdparm,native,native-recipes
 hedgewars,metadata-only,12k-index
 hello,native,native-recipes
 help2man,metadata-only,12k-index
-hicolor-icon-theme,metadata-only,12k-index
+hicolor-icon-theme,native,native-recipes
 highlight,metadata-only,12k-index
 hiredis,metadata-only,12k-index
 hostname,metadata-only,12k-index
@@ -1330,6 +1331,7 @@ libwebpmux3,metadata-only,12k-index
 libwebrtc-audio-processing-1-3,metadata-only,12k-index
 libwebsocket-api-java,metadata-only,12k-index
 libwildmidi2,metadata-only,12k-index
+libwnck,native,native-recipes
 libwnck-gtk3,metadata-only,12k-index
 libwpd-0.10-10,metadata-only,12k-index
 libwpg,metadata-only,12k-index
@@ -12335,6 +12337,7 @@ xauth,native,native-recipes
 xbitmaps,native,native-recipes
 xcalc,native,native-recipes
 xcb-proto,native,native-recipes
+xcb-util,native,native-recipes
 xclip,native,native-recipes
 xclock,native,native-recipes
 xconsole,native,native-recipes
@@ -12363,7 +12366,7 @@ xfce4-screenshooter,metadata-only,12k-index
 xfce4-sensors-plugin,native,native-recipes
 xfce4-session,native,native-recipes
 xfce4-settings,native,native-recipes
-xfce4-taskmanager,metadata-only,12k-index
+xfce4-taskmanager,native,native-recipes
 xfce4-terminal,native,native-recipes
 xfce4-timer-plugin,native,native-recipes
 xfce4-verve-plugin,native,native-recipes
