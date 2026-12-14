@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='antiword'
-version='metadata-only'
-description='Debian package: Converts MS Word files to text, PS, PDF and XML. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=antiword&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX source recipe for antiword
+name=antiword
+version=0.37
+description="Converts Microsoft Word documents to plain text and PostScript"
+url="http://www.winfield.demon.nl/"
+source=(http://www.winfield.demon.nl/linux/antiword-$version.tar.gz)
+sha256=(8e2c000fcbc6d641b0e6ff95e13c846da3ff31097801e86702124a206888f5ac)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    make CC="${CC:-gcc}" LD="${CC:-gcc}" CFLAGS="${CFLAGS:-} -DNDEBUG" LDFLAGS="${LDFLAGS:-}"
+    make DESTDIR="$PKG" GLOBAL_INSTALL_DIR=/usr/bin global_install
+    install -Dm644 Docs/antiword.1 "$PKG/usr/share/man/man1/antiword.1"
+}
