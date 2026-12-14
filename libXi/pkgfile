@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXi
+name=libXi
+version=1.8.4
+description="X Input extension library"
+url="https://gitlab.freedesktop.org/xorg/lib/libxi"
+source=(https://www.x.org/releases/individual/lib/libXi-$version.tar.xz)
+sha256=(ddd6057b89a91903bc2f884d55c8467440906945e482c36547260dff28661afc)
+depends=(libX11 libXext libXfixes)
+build_depends=(make pkgconf xorgproto libXext libXfixes)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-malloc0returnsnull --without-xmlto
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
