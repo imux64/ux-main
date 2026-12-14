@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=orc
+version=0.4.44
+description="Oil Runtime Compiler"
+url="https://gitlab.freedesktop.org/gstreamer/orc"
+source=(https://gstreamer.freedesktop.org/src/orc/orc-$version.tar.xz)
+sha256=(4aeb97aea2b58224029dc2b23d7d064cfa990cb4fb8c4da440bcbe9c95bc5d2d)
+depends=()
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dexamples=disabled -Dtests=disabled -Dhotdoc=disabled
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    install -Dm644 COPYING "$PKG/usr/share/licenses/orc/COPYING"
+}

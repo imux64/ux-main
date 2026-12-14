@@ -330,6 +330,7 @@ gcc-14-x86-64-linux-gnu,metadata-only,12k-index
 gcc-fortran-ccache-bindings,metadata-only,12k-index
 gcc-fortran-distcc-bindings,metadata-only,12k-index
 gcc-x86-64-linux-gnu,metadata-only,12k-index
+gd,native,native-recipes
 gdal-data,metadata-only,12k-index
 gdal-plugins,metadata-only,12k-index
 gdb,native,native-recipes
@@ -554,6 +555,7 @@ libasound2t64,metadata-only,12k-index
 libass9,metadata-only,12k-index
 libassuan,native,native-recipes
 libassuan9,metadata-only,12k-index
+libasyncns,native,native-recipes
 libasyncns0,metadata-only,12k-index
 libatasmart,native,native-recipes
 libatk-bridge2.0-0t64,metadata-only,12k-index
@@ -820,6 +822,7 @@ libgpg-error,native,native-recipes
 libgpg-error0,metadata-only,12k-index
 libgpgme11t64,metadata-only,12k-index
 libgpgmepp6t64,metadata-only,12k-index
+libgphoto2,native,native-recipes
 libgpm2,metadata-only,12k-index
 libgprofng0,metadata-only,12k-index
 libgraphite2-3,metadata-only,12k-index
@@ -1021,6 +1024,7 @@ libmspack,native,native-recipes
 libmspub-0.1-1,metadata-only,12k-index
 libmtdev1t64,metadata-only,12k-index
 libmtp,native,native-recipes
+libmusicbrainz5,native,native-recipes
 libmwaw,native,native-recipes
 libmwaw-0.3-3,metadata-only,12k-index
 libmypaint,native,native-recipes
@@ -1397,6 +1401,7 @@ liburiparser-dev,metadata-only,12k-index
 liburiparser1,metadata-only,12k-index
 libusb,native,native-recipes
 libusb-1.0-0,metadata-only,12k-index
+libusb-compat,native,native-recipes
 libutempter,native,native-recipes
 libuuid1,metadata-only,12k-index
 libuv,native,native-recipes
@@ -1684,6 +1689,7 @@ ne,native,native-recipes
 neatvnc,native,native-recipes
 neofetch,native,native-recipes
 neomutt,metadata-only,12k-index
+neon,native,native-recipes
 neovim-qt,native,native-recipes
 net-tools,native,native-recipes
 netavark,native,native-recipes
@@ -2165,6 +2171,7 @@ opus,native,native-recipes
 opus-tools,native,native-recipes
 opusfile,native,native-recipes
 orage,metadata-only,12k-index
+orc,native,native-recipes
 os-prober,native,native-recipes
 osinfo-db,metadata-only,12k-index
 ostree,metadata-only,12k-index

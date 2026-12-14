@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=gd
+version=2.3.3
+description="Graphics library for dynamic creation of images"
+url="http://www.libgd.org/"
+source=(https://github.com/libgd/libgd/releases/download/gd-$version/libgd-$version.tar.xz)
+sha256=(3fe822ece20796060af63b7c60acb151e5844204d289da0ce08f8fdf131e5a61)
+depends=(libheif libjpeg-turbo libpng libwebp tiff fontconfig libxpm)
+build_depends=(pkgconf make)
+
+build() {
+    ./configure --prefix=/usr --disable-static --with-xpm
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    install -Dm644 COPYING "$PKG/usr/share/licenses/gd/COPYING"
+}

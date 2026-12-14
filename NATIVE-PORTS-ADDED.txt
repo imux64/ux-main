@@ -297,3 +297,10 @@ libsamplerate
 libdrm
 libva
 libinput
+gd
+libusb-compat
+libgphoto2
+libasyncns
+orc
+neon
+libmusicbrainz5

@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=libusb-compat
+version=0.1.8
+description="libusb 0.1 compatibility library"
+url="http://libusb.sourceforge.net/"
+source=(https://downloads.sourceforge.net/libusb/libusb-compat-$version.tar.bz2)
+sha256=(b692dcf674c070c8c0bee3c8230ce4ee5903f926d77dc8b968a4dd1b70f9b05c)
+depends=(libusb)
+build_depends=(automake libtool pkgconf make)
