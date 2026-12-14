@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libnetfilter_conntrack'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libnetfilter_conntrack). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libnetfilter_conntrack/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libnetfilter_conntrack
+version=1.1.1
+description='Library providing an API to the in-kernel connection tracking tabl'
+url='http://www.netfilter.org/projects/libnetfilter_conntrack/index.htm'
+source=('http://www.netfilter.org/projects/libnetfilter_conntrack/files/libnetfilter_conntrack-1.1.1.tar.x')
+sha256=(769d3eaf57fa4fbdb05dd12873b6cb9a5be7844d8937e222b647381d44284820)
+depends=(  )
+build_depends=( make )

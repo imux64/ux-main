@@ -43,3 +43,17 @@ libexttextcat
 libfreehand
 libfyaml
 libiptcdata
+libjaylink
+liblc3
+libmikmod
+libmpack
+libmspack
+libmwaw
+libmypaint
+libmysofa
+libndp
+libnet
+libnetfilter_conntrack
+libnetfilter_cthelper
+libnetfilter_cttimeout
+libnetfilter_queue

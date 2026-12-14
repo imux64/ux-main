@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libndp'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libndp). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libndp/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libndp
+version=1.9
+description='Library for Neighbor Discovery Protoco'
+url='http://libndp.org'
+source=('http://libndp.org/files/libndp-1.9.tar.g')
+sha256=(a8ab214e01dc3a9b615276905395637f391298c84d77651f0cbf0b1082dd2dd4)
+depends=(  )
+build_depends=( make )

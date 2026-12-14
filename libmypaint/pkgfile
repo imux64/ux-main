@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libmypaint'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmypaint). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmypaint/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libmypaint
+version=1.6.1
+description='MyPaint brush engine librar'
+url='https://github.com/mypaint/libmypain'
+source=('https://github.com/mypaint/libmypaint/releases/download/v1.6.1/libmypaint-1.6.1.tar.x')
+sha256=(741754f293f6b7668f941506da07cd7725629a793108bb31633fb6c3eae5315f)
+depends=(  )
+build_depends=( gettext make )
+configure_args=( '--disable-gegl' 'INTLTOOL_UPDATE=/usr/bin/false' 'INTLTOOL_MERGE=/usr/bin/false' 'INTLTOOL_EXTRACT=/usr/bin/false' 'INTLTOOL_PERL=/usr/bin/true' )

@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libmspack'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmspack). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmspack/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libmspack
+version=0.10.1alpha
+description='Library for Microsoft compression format'
+url='https://www.cabextract.org.uk/libmspac'
+source=('https://cabextract.org.uk/libmspack/libmspack-0.10.1alpha.tar.g')
+sha256=(bac862dee6e0fc10d92c70212441d9f8ad9b0222edc9a708c3ead4adb1b24a8e)
+depends=(  )
+build_depends=( make )

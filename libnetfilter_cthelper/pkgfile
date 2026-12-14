@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libnetfilter_cthelper'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libnetfilter_cthelper). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libnetfilter_cthelper/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libnetfilter_cthelper
+version=1.0.1
+description='Interface to the connection tracking user-space helper infrastructur'
+url='http://www.netfilter.org/projects/libnetfilter_cthelper/index.htm'
+source=('http://www.netfilter.org/projects/libnetfilter_cthelper/files/libnetfilter_cthelper-1.0.1.tar.bz')
+sha256=(14073d5487233897355d3ff04ddc1c8d03cc5ba8d2356236aa88161a9f2dc912)
+depends=(  )
+build_depends=( make )

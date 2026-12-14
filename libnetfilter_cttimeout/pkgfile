@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libnetfilter_cttimeout'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libnetfilter_cttimeout). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libnetfilter_cttimeout/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libnetfilter_cttimeout
+version=1.0.1
+description='Interface to the fine-grain connection tracking timeout infrastructur'
+url='http://www.netfilter.org/projects/libnetfilter_cttimeout/index.htm'
+source=('http://www.netfilter.org/projects/libnetfilter_cttimeout/files/libnetfilter_cttimeout-1.0.1.tar.bz')
+sha256=(0b59da2f3204e1c80cb85d1f6d72285fc07b01a2f5678abf5dccfbbefd650325)
+depends=(  )
+build_depends=( make )
