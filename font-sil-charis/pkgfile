@@ -1,0 +1,14 @@
+# Native IMUX font port: SIL Charis
+name=font-sil-charis
+version=7.000
+description="Unicode serif font based on Bitstream Charter"
+url="https://software.sil.org/charis/"
+source=(https://software.sil.org/downloads/r/charis/Charis-$version.zip)
+sha256=(e3237b1303c5d31af8f59b1d1914886c5e873b77c71390e4742fb3bc1c187666)
+depends=()
+build_depends=(unzip)
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/SIL"
+    find . -maxdepth 2 -type f -name '*.ttf' -exec cp -t "$PKG/usr/share/fonts/SIL" {} +
+}
