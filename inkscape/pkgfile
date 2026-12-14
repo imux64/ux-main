@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='inkscape'
-version='metadata-only'
-description='CRUX contrib port catalog entry (inkscape). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/inkscape/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=inkscape
+version=1.4.3
+description='Vector-based drawing progra'
+url='https://inkscape.org'
+source=('https://media.inkscape.org/dl/resources/file/inkscape-1.4.3.tar.x')
+sha256=(e83a2c3db570b6c5a1ff0fccfe7098837b3f6bd74b133567937c8a91710ed1d1)
+depends=( desktop-file-utils hicolor-icon-theme )
+build_depends=( aspell cairomm gsl harfbuzz hunspell libatomic_ops libcdr libwpg libxslt pango popt readline libxml2 gettext glib libtool which perl cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib ; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

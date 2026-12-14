@@ -117,3 +117,9 @@ gnome-themes-extra
 graphicsmagick
 help2man
 highlight
+hiredis
+icon-naming-utils
+iniparser
+inkscape
+iso-codes
+isync
