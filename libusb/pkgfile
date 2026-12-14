@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libusb
+name=libusb
+version=1.0.30
+description="Userspace access library for USB devices"
+url="https://libusb.info/"
+source=(https://github.com/libusb/libusb/releases/download/v$version/libusb-$version.tar.bz2)
+sha256=(fea36f34f9156400209595e300840767ab1a385ede1dc7ee893015aea9c6dbaf)
+depends=(eudev)
+build_depends=(make pkgconf eudev)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

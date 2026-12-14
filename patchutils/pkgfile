@@ -1,0 +1,15 @@
+# Native IMUX source recipe for patchutils
+name=patchutils
+version=0.4.5
+description="Collection of utilities for working with patch files"
+url="https://cyberelk.net/tim/software/patchutils/"
+source=(https://cyberelk.net/tim/data/patchutils/stable/patchutils-$version.tar.xz)
+sha256=(8386a35a4d2d3cbc28fdcc93c5be007c382c78e3ee079070139f0d822e013325)
+depends=(perl)
+build_depends=(make perl)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

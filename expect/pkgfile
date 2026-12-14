@@ -1,0 +1,18 @@
+# Native IMUX source recipe for Expect
+name=expect
+version=5.45.4
+description="Tool for scripted interaction with interactive programs"
+url="https://core.tcl-lang.org/expect/"
+source=(https://downloads.sourceforge.net/project/expect/Expect/$version/expect$version.tar.gz)
+sha256=(49a7da83b0bdd9f46d04a04deec19c7767bb9a323e40c4781f89caf760b92c34)
+depends=(tcl)
+build_depends=(make autoconf automake libtool tcl)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --with-tcl=/usr/lib \
+        --with-tclinclude=/usr/include expect_cv_wnohang_value=1
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/bin/weather"
+}

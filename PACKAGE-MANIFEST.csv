@@ -149,6 +149,7 @@ dhcpcd,native,native-recipes
 diagnostic-languageserver,metadata-only,12k-index
 dialog,native,native-recipes
 dictionaries-common,metadata-only,12k-index
+diffstat,native,native-recipes
 diffutils,native,native-recipes
 dirmngr,metadata-only,12k-index
 distrobox,metadata-only,12k-index
@@ -186,6 +187,7 @@ eudev,native,native-recipes
 exfatprogs,native,native-recipes
 exo,native,native-recipes
 expat,native,native-recipes
+expect,native,native-recipes
 eza,metadata-only,12k-index
 faac,metadata-only,12k-index
 fakeroot,metadata-only,12k-index
@@ -239,6 +241,7 @@ fonts-urw-base35,metadata-only,12k-index
 foot,metadata-only,12k-index
 foot-terminfo,metadata-only,12k-index
 fortune,metadata-only,12k-index
+fping,native,native-recipes
 freetype,native,native-recipes
 fribidi,native,native-recipes
 fwupd,metadata-only,12k-index
@@ -361,6 +364,7 @@ httpbin,metadata-only,12k-index
 hunspell,native,native-recipes
 hunspell-en-us,metadata-only,12k-index
 hwdata,metadata-only,12k-index
+hwids,native,native-recipes
 hwloc,metadata-only,12k-index
 hyperfine,metadata-only,12k-index
 hyperkitty,metadata-only,12k-index
@@ -380,6 +384,7 @@ initramfs-tools-bin,metadata-only,12k-index
 initramfs-tools-core,metadata-only,12k-index
 inkscape,metadata-only,12k-index
 inotify-tools,metadata-only,12k-index
+ipcalc,native,native-recipes
 iperf3,native,native-recipes
 iproute2,native,native-recipes
 iputils,native,native-recipes
@@ -1270,6 +1275,7 @@ libunwind8,metadata-only,12k-index
 liburing,metadata-only,12k-index
 liburiparser-dev,metadata-only,12k-index
 liburiparser1,metadata-only,12k-index
+libusb,native,native-recipes
 libusb-1.0-0,metadata-only,12k-index
 libutempter,native,native-recipes
 libuuid1,metadata-only,12k-index
@@ -1449,6 +1455,7 @@ linux-kbuild-6.12.107+deb13,metadata-only,12k-index
 linux-libc-dev,metadata-only,12k-index
 linuxconsoletools,metadata-only,12k-index
 llvm,native,native-recipes
+lm_sensors,native,native-recipes
 login,metadata-only,12k-index
 login.defs,metadata-only,12k-index
 logrotate,metadata-only,12k-index
@@ -1487,6 +1494,7 @@ media-session,metadata-only,12k-index
 media-types,metadata-only,12k-index
 mediaelch,metadata-only,12k-index
 mediainfo,metadata-only,12k-index
+memtester,native,native-recipes
 mercurial,metadata-only,12k-index
 mesa-libgallium,metadata-only,12k-index
 mesa-vdpau-drivers,metadata-only,12k-index
@@ -2111,7 +2119,9 @@ passt,metadata-only,12k-index
 passwd,metadata-only,12k-index
 patch,native,native-recipes
 patchelf,native,native-recipes
+patchutils,native,native-recipes
 pavucontrol,metadata-only,12k-index
+pciutils,native,native-recipes
 pcmanfm,metadata-only,12k-index
 pcre2,native,native-recipes
 pekwm,metadata-only,12k-index
@@ -5116,7 +5126,7 @@ rust-wasm,metadata-only,12k-index
 rustscan,metadata-only,12k-index
 rustypaste,metadata-only,12k-index
 sbc,metadata-only,12k-index
-scdoc,metadata-only,12k-index
+scdoc,native,native-recipes
 screen,native,native-recipes
 screenfetch,native,native-recipes
 scrot,metadata-only,12k-index
@@ -5183,7 +5193,7 @@ sysvinit,native,native-recipes
 sysvinit-utils,metadata-only,12k-index
 taglib,native,native-recipes
 tar,native,native-recipes
-tcl,metadata-only,12k-index
+tcl,native,native-recipes
 tcl8.6,metadata-only,12k-index
 tcpdump,native,native-recipes
 telegraf,metadata-only,12k-index
@@ -12244,6 +12254,7 @@ unrtf,metadata-only,12k-index
 unzip,native,native-recipes
 ure,metadata-only,12k-index
 ure-java,metadata-only,12k-index
+usbutils,native,native-recipes
 utf8proc,metadata-only,12k-index
 utfcpp,metadata-only,12k-index
 util-linux,native,native-recipes
@@ -12274,6 +12285,7 @@ websockify,metadata-only,12k-index
 weechat-matrix,metadata-only,12k-index
 wget,native,native-recipes
 which,native,native-recipes
+whois,native,native-recipes
 wire-go,metadata-only,12k-index
 wireguard-tools,metadata-only,12k-index
 wireplumber,metadata-only,12k-index

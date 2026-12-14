@@ -1,0 +1,16 @@
+# Native IMUX source recipe for hardware identification databases
+name=hwids
+version=0.410
+description="PCI, USB and other hardware identification databases"
+url="https://github.com/vcrhonek/hwdata"
+source=(https://github.com/vcrhonek/hwdata/archive/refs/tags/v$version.tar.gz)
+sha256=(2864b061b179b8ad8cb6a7339ca07678240a183d9cedce8677a4950acaf798e0)
+depends=()
+build_depends=()
+
+build() {
+    install -d "$PKG/usr/share/hwdata"
+    for file in *.ids; do
+        [ -f "$file" ] && install -m644 "$file" "$PKG/usr/share/hwdata/"
+    done
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for fping
+name=fping
+version=5.5
+description="High-performance IPv4 and IPv6 ping utility"
+url="https://fping.org/"
+source=(https://fping.org/dist/fping-$version.tar.gz)
+sha256=(15c4e32b6c55ff105bafe03e8c91c7ca1b2eda31bf9a7127326bb87887ee18fe)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --enable-ipv4 --enable-ipv6
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

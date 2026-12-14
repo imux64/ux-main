@@ -1,9 +1,18 @@
-# Catalog source: Debian package database
-name='tcl'
-version='metadata-only'
-description='Debian package: Tool Command Language (default version) - shell. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=tcl&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for Tcl
+name=tcl
+version=8.6.18
+description="Tcl scripting language and runtime"
+url="https://www.tcl.tk/"
+source=(https://downloads.sourceforge.net/project/tcl/tcl$version-src.tar.gz)
+sha256=(14f9af32b1767ff718477a8f974ad03c34341097e6b43f4ce54644ee974e268e)
+depends=(zlib)
+build_depends=(make zlib)
+
+build() {
+    cd unix
+    ./configure --prefix=/usr --enable-threads --without-tzdata \
+        --disable-static --disable-rpath
+    make -j"${MAKEJOBS:-1}"
+    make INSTALL_ROOT="$PKG" install install-private-headers
+    ln -sf tclsh8.6 "$PKG/usr/bin/tclsh"
+}

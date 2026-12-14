@@ -1,0 +1,18 @@
+# Native IMUX source recipe for usbutils
+name=usbutils
+version=019
+description="Linux USB utilities including lsusb and usbreset"
+url="https://github.com/gregkh/usbutils"
+source=(https://www.kernel.org/pub/linux/utils/usb/usbutils/usbutils-$version.tar.xz)
+sha256=(659f40c440e31ba865c52c818a33d3ba6a97349e3353f8b1985179cb2aa71ec5)
+depends=(hwids eudev libusb)
+build_depends=(meson ninja pkgconf eudev libusb)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+    if [ -x build/usbreset ]; then
+        install -Dm755 build/usbreset "$PKG/usr/bin/usbreset"
+    fi
+}

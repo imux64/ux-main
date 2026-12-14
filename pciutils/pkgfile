@@ -1,0 +1,19 @@
+# Native IMUX source recipe for pciutils
+name=pciutils
+version=3.14.0
+description="Utilities for inspecting and configuring PCI devices"
+url="https://mj.ucw.cz/sw/pciutils/"
+source=(https://mj.ucw.cz/download/linux/pci/pciutils-$version.tar.gz)
+sha256=(e31c79722dbbe9d2906b92996ce295268e54d4342fefe3ff476caa613e51be2a)
+depends=(hwids zlib kmod)
+build_depends=(make pkgconf zlib kmod)
+
+build() {
+    make -j"${MAKEJOBS:-1}" OPT="${CFLAGS:-}" SHARED=yes \
+        AR="${AR:-ar}" RANLIB="${RANLIB:-ranlib}" \
+        PREFIX=/usr CC="${CC:-gcc}" HOST=x86_64-linux ZLIB=yes \
+        SHAREDIR=/usr/share/hwdata MANDIR=/usr/share/man all
+    make DESTDIR="$PKG" SHARED=yes PREFIX=/usr \
+        SHAREDIR=/usr/share/hwdata MANDIR=/usr/share/man \
+        SBINDIR=/usr/bin STRIP= install install-lib
+}
