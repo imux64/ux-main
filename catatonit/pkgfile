@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='catatonit'
-version='metadata-only'
-description='CRUX contrib port catalog entry (catatonit). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/catatonit/'
-source=()
-sha256=()
+# Native IMUX recipe for the small container init
+name=catatonit
+version=0.1.7
+description="Small container init and child reaper"
+url="https://github.com/openSUSE/catatonit"
+source=(https://github.com/openSUSE/catatonit/releases/download/v$version/catatonit.tar.xz)
+sha256=(6ea6cb8c7feeca2cf101e7f794dab6eeb192cde177ecc7714d2939655d3d8997)
 depends=()
-catalog_only=1
+build_depends=(autoconf automake libtool make)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    install -Dm755 catatonit "$PKG/usr/libexec/catatonit/catatonit"
+}
