@@ -1,0 +1,16 @@
+# Native IMUX source recipe for Imlib2
+name=imlib2
+version=1.13.0
+description="Image manipulation library"
+url="https://sourceforge.net/projects/enlightenment/"
+source=(https://downloads.sourceforge.net/project/enlightenment/imlib2-src/imlib2-$version.tar.xz)
+sha256=(97d06c64f576de8a28b7e1ed78de0f7d11ec24db1823f1a0398b349515ff7216)
+depends=(freetype libjpeg-turbo libpng libwebp tiff libXext libSM)
+build_depends=(make pkgconf freetype libjpeg-turbo libpng libwebp tiff libXext libSM)
+
+build() {
+    ./configure --prefix=/usr --disable-static \
+        --sysconfdir=/etc/imlib2 --enable-visibility-hiding
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
