@@ -1,0 +1,15 @@
+# Native IMUX source recipe for GNU parallel
+name=parallel
+version=20261122
+description="Shell tool for executing jobs in parallel"
+url="https://www.gnu.org/software/parallel/"
+source=(https://ftp.gnu.org/gnu/parallel/parallel-$version.tar.bz2)
+sha256=(95d3f68a482561c68fbc1a136b7e10098b7068493451b53380b322388403aa6f)
+depends=(perl)
+build_depends=(make perl)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
