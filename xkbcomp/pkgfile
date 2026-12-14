@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xkbcomp
+name=xkbcomp
+version=1.5.0
+description="XKB keymap compiler"
+url="https://gitlab.freedesktop.org/xorg/app/xkbcomp"
+source=(https://www.x.org/releases/individual/app/xkbcomp-$version.tar.xz)
+sha256=(2ac31f26600776db6d9cd79b3fcd272263faebac7eb85fb2f33c7141b8486060)
+depends=(libX11 libxkbfile)
+build_depends=(meson ninja pkgconf bison libX11 libxkbfile)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

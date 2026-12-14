@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xrandr
+name=xrandr
+version=1.5.4
+description="Command-line interface to the X Resize, Rotate and Reflect extension"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xrandr-$version.tar.xz)
+sha256=(2cafccb2aaf2491a4068676117a0d4f90ab307724b96fffc54cd1da953779400)
+depends=(libXrandr)
+build_depends=(meson ninja pkgconf libXrandr)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

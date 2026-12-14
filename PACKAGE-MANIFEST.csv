@@ -1410,6 +1410,7 @@ libxfont2,metadata-only,12k-index
 libXfont2,native,native-recipes
 libXft,native,native-recipes
 libxft2,metadata-only,12k-index
+libXi,native,native-recipes
 libxi6,metadata-only,12k-index
 libXinerama,native,native-recipes
 libxinerama1,metadata-only,12k-index
@@ -5195,6 +5196,7 @@ sed,native,native-recipes
 sensible-utils,metadata-only,12k-index
 serd,metadata-only,12k-index
 setconf,metadata-only,12k-index
+setxkbmap,native,native-recipes
 shared-mime-info,metadata-only,12k-index
 shikane,metadata-only,12k-index
 sip,metadata-only,12k-index
@@ -12421,7 +12423,10 @@ xfwm4,native,native-recipes
 xgamma,native,native-recipes
 xhost,native,native-recipes
 xinit,native,native-recipes
+xinput,native,native-recipes
 xkb-data,metadata-only,12k-index
+xkbcomp,native,native-recipes
+xkeyboard-config,native,native-recipes
 xkill,native,native-recipes
 xlogo,native,native-recipes
 xlsfonts,native,native-recipes
@@ -12455,6 +12460,7 @@ xorg-xrandr,native,native-recipes
 xorgproto,native,native-recipes
 xpr,native,native-recipes
 xprop,native,native-recipes
+xrandr,native,native-recipes
 xrdb,native,native-recipes
 xrefresh,native,native-recipes
 xsel,native,native-recipes
