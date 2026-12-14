@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='dmidecode'
-version='metadata-only'
-description='CRUX contrib port catalog entry (dmidecode). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/dmidecode/'
-source=()
-sha256=()
+# Native IMUX source recipe for dmidecode
+name=dmidecode
+version=3.7
+description="Utilities for reading Desktop Management Interface tables"
+url="https://www.nongnu.org/dmidecode/"
+source=(https://download-mirror.savannah.gnu.org/releases/dmidecode/dmidecode-$version.tar.xz)
+sha256=(2c3aed12c85a1e6a9410d406d5e417c455466dc1bc7c89278bb32cf7cad91e8a)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    make -j"${MAKEJOBS:-1}" prefix=/usr sbindir=/usr/bin
+    make DESTDIR="$PKG" prefix=/usr sbindir=/usr/bin install
+}
