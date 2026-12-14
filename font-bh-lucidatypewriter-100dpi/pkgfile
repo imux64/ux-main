@@ -1,0 +1,17 @@
+# Native IMUX source recipe for font-bh-lucidatypewriter-100dpi
+name=font-bh-lucidatypewriter-100dpi
+version=1.0.4
+description="100dpi Bigelow and Holmes Lucida Typewriter PCF fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-bh-lucidatypewriter-100dpi-$version.tar.gz)
+sha256=(28dbf07022e608ecca198dfee9455a33bf1efa1323936a853b894515fbb4992a)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/100dpi/fonts.dir" \
+        "$PKG/usr/share/fonts/X11/100dpi/fonts.scale"
+}

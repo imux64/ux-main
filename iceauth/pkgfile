@@ -1,0 +1,15 @@
+# Native IMUX source recipe for iceauth
+name=iceauth
+version=1.0.11
+description="ICE protocol utility"
+url="https://gitlab.freedesktop.org/xorg/app/iceauth"
+source=(https://www.x.org/releases/individual/app/iceauth-$version.tar.xz)
+sha256=(9d633cf0d4d1d98e3ef02d18660372958b60a67016e8a72cd04093a8d8f8d4e9)
+depends=(libICE)
+build_depends=(make pkgconf xorgproto libICE)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

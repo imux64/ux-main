@@ -1,0 +1,17 @@
+# Native IMUX source recipe for font-bh-type1
+name=font-bh-type1
+version=1.0.4
+description="Standard Bigelow and Holmes Type1 fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-bh-type1-$version.tar.gz)
+sha256=(2ec07192aa73197958d65900c7048e8abd8fd00b187ea3d4871121a5c76aee99)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/Type1/fonts.dir" \
+        "$PKG/usr/share/fonts/X11/Type1/fonts.scale"
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for fonttosfnt
+name=fonttosfnt
+version=1.2.5
+description="Wrap bitmap fonts in an OpenType sfnt container"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/fonttosfnt-$version.tar.xz)
+sha256=(2e251e66e8753c08aa280b26fd4a10d0d88e7d9bba5c8aac3d3fb36705e5918e)
+depends=(libfontenc freetype)
+build_depends=(make pkgconf xorg-util-macros libfontenc freetype)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

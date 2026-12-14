@@ -1,0 +1,17 @@
+# Native IMUX source recipe for font-bh-75dpi
+name=font-bh-75dpi
+version=1.0.4
+description="Standard 75dpi Bigelow and Holmes PCF fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-bh-75dpi-$version.tar.gz)
+sha256=(1d1be5cfe1a929d440acc6132fd50312d982815ba284cd6504d8cf457ef853b6)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/75dpi/fonts.dir" \
+        "$PKG/usr/share/fonts/X11/75dpi/fonts.scale"
+}

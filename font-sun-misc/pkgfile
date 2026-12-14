@@ -1,0 +1,17 @@
+# Native IMUX source recipe for font-sun-misc
+name=font-sun-misc
+version=1.0.4
+description="X.Org Sun fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-sun-misc-$version.tar.gz)
+sha256=(dd84dd116d927affa4fa0fa29727b3ecfc0f064238817c0a1e552a0ac384db9f)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/misc/fonts.dir" \
+        "$PKG/usr/share/fonts/X11/misc/fonts.scale"
+}

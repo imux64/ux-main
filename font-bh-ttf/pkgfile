@@ -1,0 +1,17 @@
+# Native IMUX source recipe for font-bh-ttf
+name=font-bh-ttf
+version=1.0.4
+description="Standard Bigelow and Holmes TrueType fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-bh-ttf-$version.tar.gz)
+sha256=(bf662d20107d60a964ade831b8ad575a58510e0f2fb9f67e8f064bbbeaae45b4)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/TTF/fonts.dir" \
+        "$PKG/usr/share/fonts/X11/TTF/fonts.scale"
+}

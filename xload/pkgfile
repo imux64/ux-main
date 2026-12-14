@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xload
+name=xload
+version=1.2.2
+description="System load average display for X11"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xload-$version.tar.xz)
+sha256=(112a75e481783b52a20d37367f57983d60919f78059f0e107458dde236804131)
+depends=(libXaw)
+build_depends=(make pkgconf gettext xorg-util-macros libXaw)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
