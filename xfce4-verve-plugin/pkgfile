@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce Verve command-entry plugin
+name=xfce4-verve-plugin
+version=2.1.0
+description="Command-line entry plugin for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-verve-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-verve-plugin/2.1/xfce4-verve-plugin-$version.tar.xz)
+sha256=(237e0da802cdc02e0ec0c3cdefecb6fa2992ade9f59ce2999779cc30d59c9f24)
+depends=(xfce4-panel pcre2 glib gtk3 libxfce4ui libxfce4util)
+build_depends=(meson ninja pkgconf gettext xfce4-panel pcre2 glib gtk3 libxfce4ui libxfce4util)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

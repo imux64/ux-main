@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce filesystem guard plugin
+name=xfce4-fsguard-plugin
+version=1.2.0
+description="Filesystem usage monitor for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-fsguard-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-fsguard-plugin/1.2/xfce4-fsguard-plugin-$version.tar.xz)
+sha256=(9e40cf3ce7b34e1c27d6b442f3a067886c35154b5d0c4d644a239038611da64f)
+depends=(xfce4-panel)
+build_depends=(meson ninja pkgconf gettext xfce4-panel)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

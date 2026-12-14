@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce time-out panel plugin
+name=xfce4-time-out-plugin
+version=1.2.0
+description="Break reminder and screen time-out plugin for Xfce"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-time-out-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-time-out-plugin/1.2/xfce4-time-out-plugin-$version.tar.xz)
+sha256=(e344d9f82a8acd23d44e7cf9b2efe9599ffff856d9ba1a9be0e67b022c0d2eb2)
+depends=(xfce4-panel gtk3 libxfce4ui libxfce4util libX11)
+build_depends=(meson ninja pkgconf gettext xfce4-panel gtk3 libxfce4ui libxfce4util libX11)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

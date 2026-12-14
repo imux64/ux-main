@@ -1,0 +1,23 @@
+# Native IMUX source recipe for the Xfce date and time panel plugin
+name=xfce4-datetime-plugin
+version=0.8.3
+description="Date and time display plugin for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-datetime-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-datetime-plugin/0.8/xfce4-datetime-plugin-$version.tar.bz2)
+sha256=(6b2eeb79fb586868737426cbd2a4cd43c7f8c58507d8a2f578e0150187cc00b0)
+depends=(xfce4-panel)
+build_depends=(make pkgconf gettext xfce4-panel)
+
+build() {
+    sed -i 's/^_//' panel-plugin/datetime.desktop.in
+    printf '%s\n' po/*.po | sed 's!po/!!;s/[.]po//' > po/LINGUAS
+    ./configure --prefix=/usr --with-locales-dir=/usr/share/locale \
+        ac_cv_path_INTLTOOL_UPDATE=/usr/bin/false \
+        ac_cv_path_INTLTOOL_MERGE=/usr/bin/false \
+        ac_cv_path_INTLTOOL_EXTRACT=/usr/bin/false \
+        ac_cv_path_INTLTOOL_PERL=/usr/bin/true
+    msgfmt --desktop --template panel-plugin/datetime.desktop.in \
+        -d po -o panel-plugin/datetime.desktop
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

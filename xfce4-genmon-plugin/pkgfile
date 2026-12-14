@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce generic monitor plugin
+name=xfce4-genmon-plugin
+version=4.2.1
+description="Generic command-output monitor plugin for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-genmon-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-genmon-plugin/4.2/xfce4-genmon-plugin-$version.tar.bz2)
+sha256=(de540562e1ea58f35a9c815e20736d26af541a0a9372011148cb75b5f0b65951)
+depends=(xfce4-panel)
+build_depends=(make pkgconf gettext xfce4-panel)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

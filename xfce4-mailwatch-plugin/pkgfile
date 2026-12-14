@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce mailwatch panel plugin
+name=xfce4-mailwatch-plugin
+version=1.4.0
+description="Mail account status monitor for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-mailwatch-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-mailwatch-plugin/1.4/xfce4-mailwatch-plugin-$version.tar.xz)
+sha256=(5c211025db1096663fa6b8cc41213464a6d71f24e76326499d857ff81ea3861f)
+depends=(xfce4-panel glib exo libxfce4ui libxfce4util gnutls libgcrypt)
+build_depends=(meson ninja pkgconf gettext xfce4-panel glib exo libxfce4ui libxfce4util gnutls libgcrypt)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

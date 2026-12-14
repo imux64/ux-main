@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce eyes panel plugin
+name=xfce4-eyes-plugin
+version=4.7.0
+description="Animated eyes that follow the cursor in the Xfce panel"
+url="https://gitlab.xfce.org/panel-plugins/xfce4-eyes-plugin"
+source=(https://gitlab.xfce.org/panel-plugins/xfce4-eyes-plugin/-/archive/xfce4-eyes-plugin-$version/xfce4-eyes-plugin-xfce4-eyes-plugin-$version.tar.gz)
+sha256=(96a4e5c4c434deb91b0919ed68cb1b0ca0c6171a167c27f0eb390bff027cb021)
+depends=(xfce4-panel gtk3)
+build_depends=(meson ninja pkgconf gettext xfce4-panel gtk3)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce WaveLAN panel plugin
+name=xfce4-wavelan-plugin
+version=0.7.0
+description="Wireless network signal monitor for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-wavelan-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-wavelan-plugin/0.7/xfce4-wavelan-plugin-$version.tar.xz)
+sha256=(5fdce1e1b0d29d0a258dca86bab9d4edcbc12098134b92e00ea1502086a49116)
+depends=(xfce4-panel)
+build_depends=(meson ninja pkgconf gettext xfce4-panel)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
