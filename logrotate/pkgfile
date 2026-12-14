@@ -1,15 +1,9 @@
-# Native IMUX source recipe for logrotate
+# Native IMUX Pakger recipe.
 name=logrotate
 version=3.22.0
-description="Log file rotation and periodic maintenance"
-url="https://github.com/logrotate/logrotate"
-source=(https://github.com/logrotate/logrotate/releases/download/$version/logrotate-$version.tar.xz)
+description='Log file rotation and periodic maintenanc'
+url='https://github.com/logrotate/logrotat'
+source=('https://github.com/logrotate/logrotat/releases/download/3.22.0/logrotate-3.22.0.tar.x')
 sha256=(42b4080ee99c9fb6a7d12d8e787637d057a635194e25971997eebbe8d5e57618)
-depends=(acl popt)
-build_depends=(make pkgconf acl popt)
-
-build() {
-    ./configure --prefix=/usr --with-state-file-path=/var/lib/logrotate.status
-    make -j"${MAKEJOBS:-1}"
-    make DESTDIR="$PKG" install
-}
+depends=(  )
+build_depends=( acl make )

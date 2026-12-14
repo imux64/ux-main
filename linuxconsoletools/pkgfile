@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='linuxconsoletools'
-version='metadata-only'
-description='CRUX contrib port catalog entry (linuxconsoletools). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/linuxconsoletools/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=linuxconsoletools
+version=1.8.1
+description='Set of utilities to test and configure joystick'
+url='https://sourceforge.net/projects/linuxconsole'
+source=('https://downloads.sourceforge.net/project/linuxconsole/linuxconsoletools-1.8.1.tar.bz')
+sha256=(4da29745c782b7db18f5f37c49e77bf163121dd3761e2fc7636fa0cbf35c2456)
+depends=(  )
+build_depends=( make )
+build() { make -j"${MAKEJOBS:-1}"; make DESTDIR="$PKG" prefix=/usr install; }

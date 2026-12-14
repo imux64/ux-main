@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='mdds'
-version='metadata-only'
-description='CRUX contrib port catalog entry (mdds). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/mdds/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=mdds
+version=3.1.0
+description='Collection of multi-dimensional data structures and indexing algorithm'
+url='https://gitlab.com/mdds/mdd'
+source=('http://kohei.us/files/mdds/src/mdds-3.1.0.tar.bz')
+sha256=(f19a1426ced40167faac97af366dc60d2b456ccf1d3ab56457a55749a57eecce)
+depends=(  )
+build_depends=( make )
+configure_args=( '--enable-release-test' )

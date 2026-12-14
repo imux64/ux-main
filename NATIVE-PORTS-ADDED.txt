@@ -129,3 +129,10 @@ keychain
 kicad
 lensfun
 leptonica
+linuxconsoletools
+logrotate
+lpsolve
+lsp-plugins
+lv2
+mdds
+mediainfo
