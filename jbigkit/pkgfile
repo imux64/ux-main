@@ -1,0 +1,19 @@
+# Native IMUX source recipe for jbigkit
+name=jbigkit
+version=2.2
+description="Data compression library and utilities for bi-level images"
+url="https://www.cl.cam.ac.uk/~mgk25/jbigkit/"
+source=(https://github.com/void-linux/jbigkit-shared/archive/v$version.tar.gz)
+sha256=(5cccbfb3bd7daf224a244ce0578dbcf706e4f39962426ceede873262b29b9931)
+depends=()
+build_depends=(automake libtool make pkgconf)
+
+build() {
+    ./bootstrap.sh
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    install -Dm644 jbigkit.pc "$PKG/usr/lib/pkgconfig/jbigkit.pc"
+    install -Dm644 jbigkit85.pc "$PKG/usr/lib/pkgconfig/jbigkit85.pc"
+    rm -f "$PKG/usr/lib/"*.la
+}
