@@ -1,9 +1,14 @@
-# Catalog source: Debian package database
-name='fonts-liberation-sans-narrow'
-version='metadata-only'
-description='Debian package: Sans-serif Narrow fonts to replace commonly used Arial Narrow. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fonts-liberation-sans-narrow&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX font port: Liberation Sans Narrow
+name=fonts-liberation-sans-narrow
+version=1.07.6
+description="Narrow sans-serif fonts metric-compatible with Arial Narrow"
+url="https://github.com/liberationfonts/liberation-sans-narrow"
+source=(https://github.com/liberationfonts/liberation-sans-narrow/files/2579431/liberation-narrow-fonts-ttf-$version.tar.gz)
+sha256=(8879d89b5ff7b506c9fc28efc31a5c0b954bbe9333e66e5283d27d20a8519ea3)
 depends=()
-catalog_only=1
+build_depends=()
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/TTF/liberation"
+    install -m644 ./*.ttf "$PKG/usr/share/fonts/TTF/liberation/"
+}

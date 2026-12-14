@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='fonts-dejavu'
-version='metadata-only'
-description='Debian package: metapackage to pull in fonts-dejavu-core, -mono and -extra. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fonts-dejavu&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX font port: DejaVu family
+name=fonts-dejavu
+version=2.37
+description="DejaVu family of TrueType fonts"
+url="https://dejavu-fonts.github.io/"
+source=(https://downloads.sourceforge.net/project/dejavu/dejavu/2.37/dejavu-fonts-ttf-$version.tar.bz2)
+sha256=(fa9ca4d13871dd122f61258a80d01751d603b4d3ee14095d65453b4e846e17d7)
 depends=()
-catalog_only=1
+build_depends=()
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/TTF"
+    install -m644 ttf/*.ttf "$PKG/usr/share/fonts/TTF/"
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/fonts-dejavu/LICENSE"
+}

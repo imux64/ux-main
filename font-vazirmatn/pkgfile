@@ -1,0 +1,17 @@
+# Native IMUX font port: Vazirmatn
+name=font-vazirmatn
+version=33.003
+description="Persian and Arabic sans-serif font family"
+url="https://github.com/rastikerdar/vazirmatn"
+source=(https://github.com/rastikerdar/vazirmatn/releases/download/v$version/vazirmatn-v$version.zip)
+sha256=(0a9afd41967e6f57096a56a181a23f81a2b999b62f1f2a4e4b26736580854fdb)
+depends=()
+build_depends=(unzip)
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/vazirmatn"
+    find . -type f -name '*.ttf' -exec cp -t "$PKG/usr/share/fonts/vazirmatn" {} +
+    if [ -f OFL.txt ]; then
+        install -Dm644 OFL.txt "$PKG/usr/share/licenses/font-vazirmatn/OFL.txt"
+    fi
+}

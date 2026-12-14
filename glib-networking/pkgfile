@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='glib-networking'
-version='metadata-only'
-description='Debian package: network-related giomodules for GLib. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=glib-networking&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX recipe for GLib TLS/networking modules
+name=glib-networking
+version=2.80.1
+description="Network-related GIO modules for GLib"
+url="https://gitlab.gnome.org/GNOME/glib-networking"
+source=(https://download.gnome.org/sources/glib-networking/2.80/glib-networking-$version.tar.xz)
+sha256=(b80e2874157cd55071f1b6710fa0b911d5ac5de106a9ee2a4c9c7bee61782f8e)
+depends=(glib gnutls gsettings-desktop-schemas ca-certificates)
+build_depends=(gettext glib gnutls meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr -Dinstalled_tests=false -Dgnutls=enabled -Dlibproxy=disabled -Dgnome_proxy=disabled
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

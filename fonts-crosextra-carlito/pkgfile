@@ -1,9 +1,14 @@
-# Catalog source: Debian package database
-name='fonts-crosextra-carlito'
-version='metadata-only'
-description='Debian package: Sans-serif font metric-compatible with Calibri font. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fonts-crosextra-carlito&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX font port: Carlito
+name=fonts-crosextra-carlito
+version=20220224
+description="Sans-serif font metric-compatible with Calibri"
+url="https://github.com/googlefonts/carlito"
+source=(https://deb.debian.org/debian/pool/main/f/fonts-crosextra-carlito/fonts-crosextra-carlito_$version.orig.tar.gz)
+sha256=(0bb25eef0edd914abacc84ffd6d803ddbaa5db5de01e6850312074662ea6c305)
 depends=()
-catalog_only=1
+build_depends=()
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/TTF/crosextra"
+    install -m644 fonts/ttf/*.ttf "$PKG/usr/share/fonts/TTF/crosextra/"
+}

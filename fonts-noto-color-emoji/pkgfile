@@ -1,9 +1,14 @@
-# Catalog source: Debian package database
-name='fonts-noto-color-emoji'
-version='metadata-only'
-description='Debian package: color emoji font from Google. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fonts-noto-color-emoji&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX font port: Noto Color Emoji
+name=fonts-noto-color-emoji
+version=2.051
+description="Google Noto Color Emoji font"
+url="https://github.com/googlefonts/noto-emoji"
+source=(https://github.com/googlefonts/noto-emoji/archive/refs/tags/v$version.tar.gz)
+sha256=(04f3d1e5605edebebac00a7a0becb390a4a3ead015066905b27935b30c18e745)
 depends=()
-catalog_only=1
+build_depends=()
+
+build() {
+    install -Dm644 fonts/NotoColorEmoji.ttf "$PKG/usr/share/fonts/noto-emoji/NotoColorEmoji.ttf"
+    install -Dm644 fonts/LICENSE "$PKG/usr/share/licenses/fonts-noto-color-emoji/LICENSE"
+}

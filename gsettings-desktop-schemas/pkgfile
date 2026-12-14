@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='gsettings-desktop-schemas'
-version='metadata-only'
-description='Debian package: GSettings desktop-wide schemas. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=gsettings-desktop-schemas&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX recipe for desktop-wide GSettings schemas
+name=gsettings-desktop-schemas
+version=48.0
+description="Collection of desktop-wide GSettings schemas"
+url="https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas"
+source=(https://download.gnome.org/sources/gsettings-desktop-schemas/48/gsettings-desktop-schemas-$version.tar.xz)
+sha256=(e68f155813bf18f865a8b2c8e9d473588b6ccadcafbb666ab788857c6c2d1bd3)
+depends=(glib)
+build_depends=(gettext glib meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr -Dintrospection=disabled
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

@@ -1,0 +1,14 @@
+# Native IMUX font port: IBM Plex TrueType
+name=font-ibm-plex-ttf
+version=6.4.0
+description="IBM Plex typeface family in TrueType format"
+url="https://github.com/IBM/plex"
+source=(https://github.com/IBM/plex/archive/refs/tags/v$version.tar.gz)
+sha256=(af624686c1290c3d7dadd517851a744dda2c001ae0a49c46dc4f84974d1928e9)
+depends=()
+build_depends=()
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/TTF/IBM-Plex"
+    find . -type f -path '*/fonts/complete/ttf/*.ttf' -exec cp -t "$PKG/usr/share/fonts/TTF/IBM-Plex" {} +
+}

@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='chmlib'
-version='metadata-only'
-description='CRUX contrib port catalog entry (chmlib). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/chmlib/'
-source=()
-sha256=()
+# Native IMUX recipe for CHM format tools and library
+name=chmlib
+version=0.40
+description="Library and utilities for Microsoft ITSS/CHM files"
+url="https://www.jedrea.com/chmlib/"
+source=(https://www.jedrea.com/chmlib/chmlib-$version.tar.bz2)
+sha256=(3449d64b0cf71578b2c7e3ddc048d4af3661f44a83941ea074a7813f3a59ffa3)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    CFLAGS="${CFLAGS:-} -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64" \
+        ./configure --prefix=/usr --enable-examples --disable-io64
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

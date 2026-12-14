@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='fdk-aac'
-version='metadata-only'
-description='CRUX contrib port catalog entry (fdk-aac). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/fdk-aac/'
-source=()
-sha256=()
+# Native IMUX recipe for the Fraunhofer FDK AAC codec
+name=fdk-aac
+version=2.0.3
+description="Fraunhofer FDK AAC codec library"
+url="https://sourceforge.net/projects/opencore-amr/"
+source=(https://downloads.sourceforge.net/project/opencore-amr/fdk-aac-$version.tar.gz)
+sha256=(829b6b89eef382409cda6857fd82af84fabb63417b08ede9ea7a553f811cb79e)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-shared
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

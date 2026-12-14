@@ -1,9 +1,14 @@
-# Catalog source: Debian package database
-name='fonts-noto-core'
-version='metadata-only'
-description='Debian package: "No Tofu" font families with large Unicode coverage (core). Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fonts-noto-core&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX font port: Noto core TrueType families
+name=fonts-noto-core
+version=2026.12.01
+description="Google Noto TrueType fonts with broad Unicode coverage"
+url="https://notofonts.github.io/"
+source=(https://github.com/notofonts/notofonts.github.io/archive/refs/tags/noto-monthly-release-$version.tar.gz)
+sha256=(d3b489b0caf5d94c3321946c927ad116275a64a018a82809491f23a2b4c5c43f)
 depends=()
-catalog_only=1
+build_depends=()
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/noto"
+    find fonts -type f -path '*/hinted/ttf/*.ttf' -exec cp -t "$PKG/usr/share/fonts/noto" {} +
+}
