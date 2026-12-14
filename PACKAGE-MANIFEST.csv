@@ -60,7 +60,6 @@ bpftool,metadata-only,12k-index
 brillo,metadata-only,12k-index
 brotli,native,native-recipes
 bsdutils,metadata-only,12k-index
-btop,native,native-recipes
 build-essential,metadata-only,12k-index
 busybox,native,native-recipes
 bzip2,native,native-recipes
@@ -260,6 +259,7 @@ gdal-plugins,metadata-only,12k-index
 gdb,native,native-recipes
 gdbm,native,native-recipes
 gdk-pixbuf,native,native-recipes
+geany,native,native-recipes
 gettext,native,native-recipes
 gettext-base,metadata-only,12k-index
 gfortran,metadata-only,12k-index
@@ -373,6 +373,7 @@ initramfs-tools-bin,metadata-only,12k-index
 initramfs-tools-core,metadata-only,12k-index
 inkscape,metadata-only,12k-index
 inotify-tools,metadata-only,12k-index
+iperf3,native,native-recipes
 iproute2,native,native-recipes
 iputils,native,native-recipes
 iputils-ping,metadata-only,12k-index
@@ -1261,7 +1262,6 @@ liburing,metadata-only,12k-index
 liburiparser-dev,metadata-only,12k-index
 liburiparser1,metadata-only,12k-index
 libusb-1.0-0,metadata-only,12k-index
-libutempter,native,native-recipes
 libuuid1,metadata-only,12k-index
 libuv,native,native-recipes
 libuv1t64,metadata-only,12k-index
@@ -1448,7 +1448,6 @@ lxpanel,metadata-only,12k-index
 lxsession,metadata-only,12k-index
 lynx,native,native-recipes
 lz4,native,native-recipes
-lzip,native,native-recipes
 lzo,native,native-recipes
 m4,native,native-recipes
 mailman,metadata-only,12k-index
@@ -1463,6 +1462,7 @@ markdownlint,metadata-only,12k-index
 markdownlint-cli,metadata-only,12k-index
 matrix-synapse-ldap3,metadata-only,12k-index
 mawk,metadata-only,12k-index
+mc,native,native-recipes
 mdds,metadata-only,12k-index
 media-session,metadata-only,12k-index
 media-types,metadata-only,12k-index
@@ -1515,6 +1515,7 @@ nginx,native,native-recipes
 nginx-common,metadata-only,12k-index
 ninja,native,native-recipes
 ninja-build,metadata-only,12k-index
+nload,native,native-recipes
 nlohmann-json,metadata-only,12k-index
 nmap,native,native-recipes
 nnn,metadata-only,12k-index
@@ -12178,7 +12179,6 @@ thunar-archive-plugin,native,native-recipes
 thunar-media-tags-plugin,native,native-recipes
 thunar-volman,native,native-recipes
 tidy,metadata-only,12k-index
-tig,native,native-recipes
 time,native,native-recipes
 timgm6mb-soundfont,metadata-only,12k-index
 tini,metadata-only,12k-index
@@ -12270,7 +12270,6 @@ x264,metadata-only,12k-index
 x265,metadata-only,12k-index
 xa,metadata-only,12k-index
 xapian-core,metadata-only,12k-index
-xarchiver,native,native-recipes
 xauth,metadata-only,12k-index
 xcb-proto,native,native-recipes
 xdg-dbus-proxy,metadata-only,12k-index
@@ -12289,7 +12288,7 @@ xfce4-session,native,native-recipes
 xfce4-settings,native,native-recipes
 xfce4-taskmanager,metadata-only,12k-index
 xfce4-terminal,native,native-recipes
-xfce4-whiskermenu-plugin,native,native-recipes
+xfce4-whiskermenu-plugin,metadata-only,12k-index
 xfconf,native,native-recipes
 xfdesktop,native,native-recipes
 xfonts-encodings,metadata-only,12k-index
