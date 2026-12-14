@@ -1,10 +1,10 @@
-# Native IMUX Pakger recipe.
+# Catalog entry only: no complete native Pakger build recipe yet.
 name=qutebrowser
-version=3.7.0
-description='Keyboard-focused browser with a minimal GU'
-url='https://qutebrowser.org'
-source=('https://github.com/qutebrowser/qutebrowser/releases/download/v3.7.0/qutebrowser-3.7.0.tar.g')
-sha256=(c7f95884ea5e6675e584025bea55cff950c47d749aff7f415f68da03fcce0f92)
-depends=(  )
-build_depends=( python3 )
-build() { python3 -m pip install --no-deps --no-build-isolation --root "$PKG" --prefix /usr .; }
+version=metadata-only
+description="Keyboard-focused browser with a minimal GUI"
+url="https://qutebrowser.org/"
+source=()
+sha256=()
+depends=()
+build_depends=()
+catalog_only=1

@@ -163,9 +163,7 @@ procs
 pugixml
 qownnotes
 qrencode
-qutebrowser
 rapidfuzz-cpp
 rapidjson
 raptor
 rasqal
-rav1e
