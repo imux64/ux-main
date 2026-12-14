@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='fonts-crosextra-caladea'
-version='metadata-only'
-description='Debian package: Serif font metric-compatible with the Cambria font. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fonts-crosextra-caladea&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX font port: Caladea
+name=fonts-crosextra-caladea
+version=20200211
+description="Serif font metric-compatible with Cambria"
+url="https://github.com/huertatipografica/Caladea"
+source=(https://deb.debian.org/debian/pool/main/f/fonts-crosextra-caladea/fonts-crosextra-caladea_$version.orig.tar.gz)
+sha256=(2737242dbeb1e7fc728a9e3ef5509af3513666a826f4d40205c2e5ce3a7768ea)
 depends=()
-catalog_only=1
+build_depends=()
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/TTF/crosextra" "$PKG/usr/share/fonts/OTF/crosextra"
+    install -m644 fonts/ttf/*.ttf "$PKG/usr/share/fonts/TTF/crosextra/"
+    install -m644 fonts/otf/*.otf "$PKG/usr/share/fonts/OTF/crosextra/"
+}
