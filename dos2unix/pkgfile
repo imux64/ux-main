@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='dos2unix'
-version='metadata-only'
-description='CRUX contrib port catalog entry (dos2unix). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/dos2unix/'
-source=()
-sha256=()
+# Native IMUX source recipe for dos2unix
+name=dos2unix
+version=7.5.5
+description="Text file format converter for DOS, Unix and Mac line endings"
+url="https://waterlan.home.xs4all.nl/dos2unix.html"
+source=(https://waterlan.home.xs4all.nl/dos2unix/dos2unix-$version.tar.gz)
+sha256=(75f692b8484c8c24579a2ffd87df16b9c9428ed95497e3393a21d1ba0697ac33)
 depends=()
-catalog_only=1
+build_depends=(make gettext)
+
+build() {
+    make -j"${MAKEJOBS:-1}" prefix=/usr
+    make BASEDIR="$PKG" prefix=/usr install
+}
