@@ -3,6 +3,7 @@ package,status,source_bundle
 acl,native,native-recipes
 acorn,metadata-only,12k-index
 acpi,native,native-recipes
+acpid,native,native-recipes
 adduser,metadata-only,12k-index
 adwaita-icon-theme,metadata-only,12k-index
 alacritty,metadata-only,12k-index
@@ -117,6 +118,7 @@ cpp-14,metadata-only,12k-index
 cpp-14-x86-64-linux-gnu,metadata-only,12k-index
 cpp-x86-64-linux-gnu,metadata-only,12k-index
 cpptoml,metadata-only,12k-index
+cpufrequtils,native,native-recipes
 cracklib,metadata-only,12k-index
 criu,metadata-only,12k-index
 crossguid,metadata-only,12k-index
@@ -348,6 +350,7 @@ handlr,metadata-only,12k-index
 harfbuzz,native,native-recipes
 hck,metadata-only,12k-index
 hdf5-helpers,metadata-only,12k-index
+hdparm,native,native-recipes
 hedgewars,metadata-only,12k-index
 hello,native,native-recipes
 help2man,metadata-only,12k-index
@@ -361,6 +364,7 @@ httpbin,metadata-only,12k-index
 hunspell,native,native-recipes
 hunspell-en-us,metadata-only,12k-index
 hwdata,metadata-only,12k-index
+hwids,native,native-recipes
 hwloc,metadata-only,12k-index
 hyperfine,metadata-only,12k-index
 hyperkitty,metadata-only,12k-index
@@ -1276,6 +1280,7 @@ libunwind8,metadata-only,12k-index
 liburing,metadata-only,12k-index
 liburiparser-dev,metadata-only,12k-index
 liburiparser1,metadata-only,12k-index
+libusb,native,native-recipes
 libusb-1.0-0,metadata-only,12k-index
 libutempter,native,native-recipes
 libuuid1,metadata-only,12k-index
@@ -1475,6 +1480,7 @@ logsave,metadata-only,12k-index
 lpsolve,metadata-only,12k-index
 lsof,native,native-recipes
 lsp-plugins,metadata-only,12k-index
+lsscsi,native,native-recipes
 lua,native,native-recipes
 luanti,metadata-only,12k-index
 luarocks,metadata-only,12k-index
@@ -1506,6 +1512,7 @@ media-session,metadata-only,12k-index
 media-types,metadata-only,12k-index
 mediaelch,metadata-only,12k-index
 mediainfo,metadata-only,12k-index
+memtester,native,native-recipes
 mercurial,metadata-only,12k-index
 mesa-libgallium,metadata-only,12k-index
 mesa-vdpau-drivers,metadata-only,12k-index
@@ -12263,6 +12270,7 @@ unrtf,metadata-only,12k-index
 unzip,native,native-recipes
 ure,metadata-only,12k-index
 ure-java,metadata-only,12k-index
+usbutils,native,native-recipes
 utf8proc,metadata-only,12k-index
 utfcpp,metadata-only,12k-index
 util-linux,native,native-recipes
