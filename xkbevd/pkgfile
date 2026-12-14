@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=xkbevd
+version=1.1.6
+description="X Keyboard Extension event daemon"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xkbevd-$version.tar.xz)
+sha256=(d9b401f84cf8568342ff63b1ffc6aecd3877579256d89fe6408645e2741b073e)
+depends=(libx11 libxkbfile)
+build_depends=(pkgconf make)

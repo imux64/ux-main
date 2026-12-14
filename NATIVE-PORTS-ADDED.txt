@@ -198,3 +198,13 @@ wmname
 xmlstarlet
 xmessage
 wmctrl
+setxkbmap
+xkbevd
+xkbutils
+xedit
+xfd
+xlogo
+xlsatoms
+xlsclients
+xman
+xmore

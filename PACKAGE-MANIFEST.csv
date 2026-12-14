@@ -5248,6 +5248,7 @@ sed,native,native-recipes
 sensible-utils,metadata-only,12k-index
 serd,native,native-recipes
 setconf,metadata-only,12k-index
+setxkbmap,native,native-recipes
 shared-mime-info,metadata-only,12k-index
 shikane,metadata-only,12k-index
 sip,metadata-only,12k-index
@@ -12437,6 +12438,7 @@ xdg-desktop-portal-gtk,metadata-only,12k-index
 xdg-user-dirs,metadata-only,12k-index
 xdg-utils,native,native-recipes
 xdpyinfo,native,native-recipes
+xedit,native,native-recipes
 xev,native,native-recipes
 xeyes,native,native-recipes
 xfce4,metadata-only,12k-index
@@ -12464,6 +12466,7 @@ xfce4-timer-plugin,native,native-recipes
 xfce4-verve-plugin,native,native-recipes
 xfce4-whiskermenu-plugin,native,native-recipes
 xfconf,native,native-recipes
+xfd,native,native-recipes
 xfdesktop,native,native-recipes
 xfonts-encodings,metadata-only,12k-index
 xfonts-utils,metadata-only,12k-index
@@ -12474,16 +12477,23 @@ xinit,native,native-recipes
 xinput,native,native-recipes
 xkb-data,metadata-only,12k-index
 xkbcomp,native,native-recipes
+xkbevd,native,native-recipes
+xkbutils,native,native-recipes
 xkeyboard-config,native,native-recipes
 xkill,native,native-recipes
 xload,native,native-recipes
+xlogo,native,native-recipes
+xlsatoms,native,native-recipes
+xlsclients,native,native-recipes
 xlsfonts,native,native-recipes
 xmag,native,native-recipes
+xman,native,native-recipes
 xmessage,native,native-recipes
 xmlsec,metadata-only,12k-index
 xmlstarlet,native,native-recipes
 xmlto,metadata-only,12k-index
 xmodmap,native,native-recipes
+xmore,native,native-recipes
 xorg-libice,native,native-recipes
 xorg-libsm,native,native-recipes
 xorg-libxcursor,native,native-recipes

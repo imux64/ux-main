@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=xfd
+version=1.1.5
+description="Display all characters contained in an X font"
+url="https://wiki.freedesktop.org/xorg/"
+source=(https://www.x.org/releases/individual/app/xfd-$version.tar.xz)
+sha256=(9048aafba291e3baaab2e76fc298195ec58d82827649b9ee60af6838a1059475)
+depends=(libxaw freetype libxft libxkbfile)
+build_depends=(gettext pkgconf make)
