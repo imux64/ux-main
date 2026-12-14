@@ -1,9 +1,17 @@
-# Catalog source: PyPI distribution metadata
-name='python3-setuptools'
-version='metadata-only'
-description='Python distribution setuptools: Most extensible Python build backend with support for C/C++ extension modules. External ecosystem catalog only; not installable by Pakger.'
-url='https://pypi.org/project/setuptools/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for setuptools
+name=python3-setuptools
+version=80.10.2
+description="Python package build and distribution tools"
+url="https://github.com/pypa/setuptools"
+source=(https://files.pythonhosted.org/packages/source/s/setuptools/setuptools-$version.tar.gz)
+sha256=(8b0e9d10c784bf7d262c4e5ec5d4ec94127ce206e8738f29a437945fbc219b70)
+depends=(python3)
+build_depends=(python3)
+
+build() {
+    export SETUPTOOLS_INSTALL_WINDOWS_SPECIFIC_FILES=0
+    export SETUPTOOLS_DISABLE_VERSIONED_EASY_INSTALL_SCRIPT=1
+    python3 setup.py install --root="$PKG" --prefix=/usr \
+        --single-version-externally-managed \
+        --record="$SRC/setuptools-installed-files.txt"
+}

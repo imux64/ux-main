@@ -147,6 +147,7 @@ default-jre-headless,metadata-only,12k-index
 default-libmysqlclient-dev,metadata-only,12k-index
 dekit,metadata-only,12k-index
 delta,metadata-only,12k-index
+desktop-file-utils,native,native-recipes
 dhcpcd,native,native-recipes
 diagnostic-languageserver,metadata-only,12k-index
 dialog,native,native-recipes
@@ -362,7 +363,7 @@ hdparm,native,native-recipes
 hedgewars,metadata-only,12k-index
 hello,native,native-recipes
 help2man,metadata-only,12k-index
-hicolor-icon-theme,metadata-only,12k-index
+hicolor-icon-theme,native,native-recipes
 highlight,metadata-only,12k-index
 hiredis,metadata-only,12k-index
 hostname,metadata-only,12k-index
@@ -4475,6 +4476,7 @@ python3-findpython,metadata-only,12k-index
 python3-fiona,metadata-only,12k-index
 python3-flask,metadata-only,12k-index
 python3-flit,metadata-only,12k-index
+python3-flit_core,native,native-recipes
 python3-flufl-bounce,metadata-only,12k-index
 python3-folium,metadata-only,12k-index
 python3-fonttools,metadata-only,12k-index
@@ -4537,6 +4539,7 @@ python3-importlib_resources,metadata-only,12k-index
 python3-incremental,metadata-only,12k-index
 python3-inflect,metadata-only,12k-index
 python3-iniconfig,metadata-only,12k-index
+python3-installer,native,native-recipes
 python3-ipykernel,metadata-only,12k-index
 python3-ipython,metadata-only,12k-index
 python3-ipython-genutils,metadata-only,12k-index
@@ -4676,7 +4679,7 @@ python3-optree,metadata-only,12k-index
 python3-optuna,metadata-only,12k-index
 python3-orjson,metadata-only,12k-index
 python3-overrides,metadata-only,12k-index
-python3-packaging,metadata-only,12k-index
+python3-packaging,native,native-recipes
 python3-pandas,metadata-only,12k-index
 python3-pandocfilters,metadata-only,12k-index
 python3-paramiko,metadata-only,12k-index
@@ -4696,7 +4699,7 @@ python3-pedalboard,metadata-only,12k-index
 python3-peewee,metadata-only,12k-index
 python3-pexpect,metadata-only,12k-index
 python3-pillow,metadata-only,12k-index
-python3-pip,metadata-only,12k-index
+python3-pip,native,native-recipes
 python3-pip-whl,metadata-only,12k-index
 python3-pipx,metadata-only,12k-index
 python3-pkg-resources,metadata-only,12k-index
@@ -4769,7 +4772,7 @@ python3-pyogrio,metadata-only,12k-index
 python3-pyopengl,metadata-only,12k-index
 python3-pyopenssl,metadata-only,12k-index
 python3-pypandoc,metadata-only,12k-index
-python3-pyparsing,metadata-only,12k-index
+python3-pyparsing,native,native-recipes
 python3-pypdf,metadata-only,12k-index
 python3-pypdfium2,metadata-only,12k-index
 python3-pypeg2,metadata-only,12k-index
@@ -4863,7 +4866,7 @@ python3-semver,metadata-only,12k-index
 python3-send2trash,metadata-only,12k-index
 python3-sentencepiece,metadata-only,12k-index
 python3-sentry-sdk,metadata-only,12k-index
-python3-setuptools,metadata-only,12k-index
+python3-setuptools,native,native-recipes
 python3-setuptools-rust,metadata-only,12k-index
 python3-setuptools-whl,metadata-only,12k-index
 python3-shap,metadata-only,12k-index
@@ -4873,7 +4876,7 @@ python3-shippinglabel,metadata-only,12k-index
 python3-shtab,metadata-only,12k-index
 python3-signedjson,metadata-only,12k-index
 python3-simple-ascii-tables,metadata-only,12k-index
-python3-six,metadata-only,12k-index
+python3-six,native,native-recipes
 python3-sklearn-compat,metadata-only,12k-index
 python3-slicer,metadata-only,12k-index
 python3-smart-open,metadata-only,12k-index
@@ -4918,7 +4921,7 @@ python3-tinycss2,metadata-only,12k-index
 python3-tinyhtml5,metadata-only,12k-index
 python3-tk,metadata-only,12k-index
 python3-toml,metadata-only,12k-index
-python3-tomli,metadata-only,12k-index
+python3-tomli,native,native-recipes
 python3-tomli-w,metadata-only,12k-index
 python3-tomlkit,metadata-only,12k-index
 python3-toolz,metadata-only,12k-index
@@ -4984,7 +4987,7 @@ python3-websocket-client,metadata-only,12k-index
 python3-websockets,metadata-only,12k-index
 python3-websockify,metadata-only,12k-index
 python3-werkzeug,metadata-only,12k-index
-python3-wheel,metadata-only,12k-index
+python3-wheel,native,native-recipes
 python3-whey,metadata-only,12k-index
 python3-wordcloud,metadata-only,12k-index
 python3-wrapt,metadata-only,12k-index

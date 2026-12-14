@@ -1,0 +1,16 @@
+# Native IMUX source recipe for the Flit Core PEP 517 backend
+name=python3-flit_core
+version=4.1.0
+description="PEP 517 build backend for pure Python packages"
+url="https://flit.pypa.io/"
+source=(https://files.pythonhosted.org/packages/source/f/flit_core/flit_core-$version.tar.gz)
+sha256=(62e12b63ead8335b37f59fabb977c7167fe476dafb5e41785dfa8c9aff843bc6)
+depends=(python3)
+build_depends=(python3)
+
+build() {
+    PYTHONPATH="$PWD" python3 -m flit_core.wheel
+    python3 bootstrap_install.py --install-root "$PKG" \
+        --installdir /usr/lib/python3.14/site-packages \
+        "dist/flit_core-$version-py3-none-any.whl"
+}
