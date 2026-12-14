@@ -32,6 +32,7 @@ assimp,metadata-only,12k-index
 at-spi2-common,metadata-only,12k-index
 at-spi2-core,native,native-recipes
 atk,native,native-recipes
+atop,native,native-recipes
 attr,native,native-recipes
 authelia,metadata-only,12k-index
 autoconf,native,native-recipes
@@ -392,6 +393,7 @@ initramfs-tools-bin,metadata-only,12k-index
 initramfs-tools-core,metadata-only,12k-index
 inkscape,metadata-only,12k-index
 inotify-tools,native,native-recipes
+iotop-c,native,native-recipes
 ipcalc,native,native-recipes
 iperf3,native,native-recipes
 iproute2,native,native-recipes
@@ -1491,6 +1493,7 @@ login.defs,metadata-only,12k-index
 logrotate,metadata-only,12k-index
 logsave,metadata-only,12k-index
 lpsolve,metadata-only,12k-index
+lrzip,native,native-recipes
 lsof,native,native-recipes
 lsp-plugins,metadata-only,12k-index
 lsscsi,native,native-recipes
@@ -1506,7 +1509,9 @@ lxsession,metadata-only,12k-index
 lynx,native,native-recipes
 lz4,native,native-recipes
 lzip,native,native-recipes
+lziprecover,native,native-recipes
 lzo,native,native-recipes
+lzop,native,native-recipes
 m4,native,native-recipes
 mailman,metadata-only,12k-index
 mailman-hyperkitty,metadata-only,12k-index
@@ -1581,7 +1586,7 @@ ninja-build,metadata-only,12k-index
 nload,native,native-recipes
 nlohmann-json,metadata-only,12k-index
 nmap,native,native-recipes
-nnn,metadata-only,12k-index
+nnn,native,native-recipes
 node-_apply_decorated_descriptor,metadata-only,12k-index
 node-_apply_decs_2203_r,metadata-only,12k-index
 node-_array_like_to_array,metadata-only,12k-index
@@ -2156,6 +2161,7 @@ passwd,metadata-only,12k-index
 patch,native,native-recipes
 patchelf,native,native-recipes
 pavucontrol,metadata-only,12k-index
+pbzip2,native,native-recipes
 pciutils,native,native-recipes
 pcmanfm,metadata-only,12k-index
 pcre2,native,native-recipes
