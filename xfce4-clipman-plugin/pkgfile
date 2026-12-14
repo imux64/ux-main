@@ -1,0 +1,20 @@
+# Native IMUX source recipe for X11-only Xfce Clipman
+name=xfce4-clipman-plugin
+version=1.7.0
+description="Clipboard manager panel plugin for Xfce (X11 backend)"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-clipman-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-clipman-plugin/1.7/xfce4-clipman-plugin-$version.tar.xz)
+sha256=(903302c3070a951d44ee17a84fa3cf21d36c6787678af8fbfc79e469fd00cb46)
+depends=(xfce4-panel glib gtk3 libxfce4ui libxfce4util xfconf libX11 xorgproto libXtst qrencode)
+build_depends=(meson ninja pkgconf gettext xfce4-panel glib gtk3 libxfce4ui libxfce4util xfconf libX11 xorgproto libXtst qrencode)
+
+build() {
+    meson setup build --prefix=/usr \
+        -Dx11=enabled \
+        -Dwayland=disabled \
+        -Dqrencode=enabled \
+        -Dxtst=enabled \
+        -Dtests=false
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

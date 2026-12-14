@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce Smart Bookmark panel plugin
+name=xfce4-smartbookmark-plugin
+version=0.6.0
+description="Send search requests from the Xfce panel to a browser"
+url="https://docs.xfce.org/panel-plugins/xfce4-smartbookmark-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-smartbookmark-plugin/0.6/xfce4-smartbookmark-plugin-$version.tar.xz)
+sha256=(d8a619dcad703071f7fcda538cc34154f9952cf4ec0816df23a56e98e3cc05d8)
+depends=(xfce4-panel)
+build_depends=(meson ninja pkgconf gettext xfce4-panel)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
