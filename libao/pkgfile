@@ -1,0 +1,17 @@
+# Native IMUX source recipe for libao (ALSA backend only)
+name=libao
+version=1.2.2
+description="Cross-platform audio output library"
+url="https://xiph.org/ao/"
+source=(https://github.com/xiph/libao/archive/$version.tar.gz)
+sha256=(df8a6d0e238feeccb26a783e778716fb41a801536fe7b6fce068e313c0e2bf4d)
+depends=(alsa-lib)
+build_depends=(autoconf automake libtool make pkgconf alsa-lib)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --enable-alsa-mmap \
+        --disable-pulse --disable-sndio --disable-arts
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
