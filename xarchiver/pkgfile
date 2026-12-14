@@ -1,0 +1,23 @@
+# Native IMUX source recipe for Xarchiver
+name=xarchiver
+version=0.5.4.27
+description="Lightweight desktop-independent archive manager"
+url="https://github.com/ib/xarchiver"
+source=(https://github.com/ib/xarchiver/archive/refs/tags/$version.tar.gz)
+sha256=(a52db2697f433621346dc4af59952728192878471e29f46b4b4221b7d5623a86)
+depends=(gtk3)
+build_depends=(gettext pkgconf)
+
+build() {
+    ac_cv_path_INTLTOOL_UPDATE=/usr/bin/false \
+    ac_cv_path_INTLTOOL_MERGE=/usr/bin/false \
+    ac_cv_path_INTLTOOL_EXTRACT=/usr/bin/false \
+    ac_cv_path_INTLTOOL_PERL=/usr/bin/true \
+        ./configure --prefix=/usr --disable-doc --enable-gtk2=no
+    if [ -f xarchiver.desktop.in ]; then
+        sed -i 's/^_//' xarchiver.desktop.in
+        msgfmt --desktop --template xarchiver.desktop.in -d po -o xarchiver.desktop
+    fi
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
