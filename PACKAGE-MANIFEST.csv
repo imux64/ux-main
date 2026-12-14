@@ -397,6 +397,7 @@ irssi,native,native-recipes
 iso-codes,metadata-only,12k-index
 isync,metadata-only,12k-index
 iucode-tool,metadata-only,12k-index
+iw,native,native-recipes
 iwd,native,native-recipes
 j4-dmenu-desktop,metadata-only,12k-index
 jansson,native,native-recipes
@@ -951,6 +952,7 @@ libngtcp2-crypto-gnutls8,metadata-only,12k-index
 libnice,metadata-only,12k-index
 libnice10,metadata-only,12k-index
 libnl,native,native-recipes
+libnl3,native,native-recipes
 libnorm1t64,metadata-only,12k-index
 libnotify,native,native-recipes
 libnpth0t64,metadata-only,12k-index
@@ -12315,6 +12317,7 @@ which,native,native-recipes
 whois,native,native-recipes
 wire-go,metadata-only,12k-index
 wireguard-tools,metadata-only,12k-index
+wireless-regdb,native,native-recipes
 wireplumber,metadata-only,12k-index
 wireshark,metadata-only,12k-index
 wl-clipboard,metadata-only,12k-index
@@ -12322,6 +12325,7 @@ wlroots,metadata-only,12k-index
 wlsunset,metadata-only,12k-index
 wmctrl,metadata-only,12k-index
 wofi,metadata-only,12k-index
+wpa_supplicant,native,native-recipes
 wpebackend-fdo,metadata-only,12k-index
 x11-common,metadata-only,12k-index
 x11-utils,metadata-only,12k-index
