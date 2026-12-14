@@ -1,0 +1,14 @@
+# Native IMUX source recipe for libutempter
+name=libutempter
+version=1.2.1
+description="Library for recording terminal login sessions"
+url="https://www.freedesktop.org/wiki/Software/utempter/"
+source=(http://ftp.altlinux.org/pub/people/ldv/utempter/libutempter-$version.tar.gz)
+sha256=(967fef372f391de501843ad87570c6cf5dabd9651f00f1783090fbc12b2a34cb)
+depends=()
+build_depends=(make)
+
+build() {
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

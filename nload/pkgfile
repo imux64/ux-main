@@ -1,0 +1,15 @@
+# Native IMUX source recipe for nload
+name=nload
+version=0.7.4
+description="Command-line network traffic monitor"
+url="https://www.roland-riegel.de/nload/"
+source=(https://downloads.sourceforge.net/project/nload/nload/$version/nload-$version.tar.gz)
+sha256=(c1c051e7155e26243d569be5d99c744d8620e65fa8a7e05efcf84d01d9d469e5)
+depends=(ncurses)
+build_depends=(make ncurses)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

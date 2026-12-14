@@ -1,0 +1,19 @@
+# Native IMUX source recipe for tig
+name=tig
+version=2.6.1
+description="Text-mode interface for Git"
+url="https://jonas.github.io/tig/"
+source=(https://github.com/jonas/tig/archive/tig-$version.tar.gz)
+sha256=(686967750b9b6331b9f8dedff73ca2e3a5eba3545f77a5af24e42ce6f0527a4c)
+depends=(git ncurses pcre2)
+build_depends=(autoconf automake make pkgconf)
+
+build() {
+    NOCONFIGURE=1 ./autogen.sh
+    ./configure --prefix=/usr --sysconfdir=/etc
+    make -j"${MAKEJOBS:-1}"
+    install -Dm755 tig "$PKG/usr/bin/tig"
+    if [ -f contrib/tig-completion.bash ]; then
+        install -Dm644 contrib/tig-completion.bash "$PKG/usr/share/bash-completion/completions/tig"
+    fi
+}

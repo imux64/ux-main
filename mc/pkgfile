@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Midnight Commander
+name=mc
+version=4.8.33
+description="User-friendly file manager and visual shell"
+url="https://midnight-commander.org/"
+source=(https://ftp.osuosl.org/pub/midnightcommander/mc-$version.tar.xz)
+sha256=(cae149d42f844e5185d8c81d7db3913a8fa214c65f852200a9d896b468af164c)
+depends=(glib libssh2 ncurses)
+build_depends=(make perl pkgconf e2fsprogs glib libssh2 ncurses)
+
+build() {
+    ./configure --prefix=/usr --with-screen=ncurses --without-x
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Geany
+name=geany
+version=2.1
+description="Fast and lightweight GTK-based IDE"
+url="https://www.geany.org/"
+source=(https://download.geany.org/geany-$version.tar.bz2)
+sha256=(6b96a8844463300c10b9692a0a5edad8236eec9e84342f575f83d4fc89331228)
+depends=(gtk3)
+build_depends=(make pkgconf libtool gettext gtk3)
+
+build() {
+    ./configure --prefix=/usr --enable-gtk3
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

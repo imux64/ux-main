@@ -1,0 +1,19 @@
+# Native IMUX source recipe for mtr (console build)
+name=mtr
+version=0.96
+description="Network diagnostic tool combining ping and traceroute"
+url="https://www.bitwizard.nl/mtr/"
+source=(https://github.com/traviscross/mtr/archive/v$version.tar.gz)
+sha256=(73e6aef3fb6c8b482acb5b5e2b8fa7794045c4f2420276f035ce76c5beae632d)
+depends=(ncurses libcap jansson)
+build_depends=(autoconf automake make pkgconf ncurses libcap jansson)
+
+build() {
+    printf '%s\n' "$version" > .tarball-version
+    ./bootstrap.sh
+    mkdir -p build
+    cd build
+    ../configure --prefix=/usr --without-gtk
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
