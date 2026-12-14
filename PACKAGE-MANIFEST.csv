@@ -1,4 +1,4 @@
-package,status,source_bundle
+package
 0ad,metadata-only,12k-index
 acl,native,native-recipes
 acorn,metadata-only,12k-index
@@ -762,6 +762,7 @@ libhunspell-1.7-0,metadata-only,12k-index
 libhwasan0,metadata-only,12k-index
 libhwy1t64,metadata-only,12k-index
 libhyphen0,metadata-only,12k-index
+libICE,native,native-recipes
 libice-dev,metadata-only,12k-index
 libice6,metadata-only,12k-index
 libiconv,native,native-recipes
@@ -1348,6 +1349,7 @@ libxcb-xkb1,metadata-only,12k-index
 libxcb1,metadata-only,12k-index
 libxcb1-dev,metadata-only,12k-index
 libxcomposite1,metadata-only,12k-index
+libXcursor,native,native-recipes
 libxcursor1,metadata-only,12k-index
 libxcvt0,metadata-only,12k-index
 libxdamage1,metadata-only,12k-index
@@ -1363,10 +1365,13 @@ libxext6,metadata-only,12k-index
 libxfce4ui,native,native-recipes
 libxfce4util,native,native-recipes
 libxfce4windowing,native,native-recipes
+libXfixes,native,native-recipes
 libxfixes3,metadata-only,12k-index
 libxfont2,metadata-only,12k-index
+libXft,native,native-recipes
 libxft2,metadata-only,12k-index
 libxi6,metadata-only,12k-index
+libXinerama,native,native-recipes
 libxinerama1,metadata-only,12k-index
 libxkbcommon,native,native-recipes
 libxkbcommon-x11-0,metadata-only,12k-index
@@ -1385,9 +1390,12 @@ libxmuu1,metadata-only,12k-index
 libxnnpack0.20241108,metadata-only,12k-index
 libxnvctrl0,metadata-only,12k-index
 libxpm4,metadata-only,12k-index
+libXrandr,native,native-recipes
 libxrandr2,metadata-only,12k-index
 libXrender,native,native-recipes
 libxrender1,metadata-only,12k-index
+libXres,native,native-recipes
+libXScrnSaver,native,native-recipes
 libxshmfence1,metadata-only,12k-index
 libxslt,native,native-recipes
 libxslt1-dev,metadata-only,12k-index
@@ -1397,6 +1405,7 @@ libxt-dev,metadata-only,12k-index
 libxt6t64,metadata-only,12k-index
 libxtables12,metadata-only,12k-index
 libxtst6,metadata-only,12k-index
+libXv,native,native-recipes
 libxv1,metadata-only,12k-index
 libxvidcore4,metadata-only,12k-index
 libxxf86dga1,metadata-only,12k-index
@@ -12315,6 +12324,7 @@ xorg-libxi,native,native-recipes
 xorg-libxinerama,native,native-recipes
 xorg-libxrandr,native,native-recipes
 xorg-sgml-doctools,metadata-only,12k-index
+xorg-util-macros,native,native-recipes
 xorg-xcb-util,native,native-recipes
 xorg-xcb-util-cursor,native,native-recipes
 xorg-xcb-util-image,native,native-recipes
