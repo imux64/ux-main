@@ -154,3 +154,7 @@ papirus-folders
 papirus-icon-theme
 pcmanfm
 pekwm
+php8.4
+pistol
+podman-compose
+podman-tui

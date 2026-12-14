@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='pistol'
-version='metadata-only'
-description='CRUX contrib port catalog entry (pistol). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/pistol/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=pistol
+version=0.5.3
+description='File previewer for command line file manager'
+url='https://github.com/doronbehar/pisto'
+source=('https://github.com/doronbehar/pistol/archive/v0.5.3.tar.g')
+sha256=(4a0bd18e5eb7489497a7af9d182abe5e4ec3a93064060b03d6702bc69adde146)
+depends=(  )
+build_depends=( go )
+build() { export CGO_ENABLED=1; install -d "$PKG/usr/bin"; for p in $(go list ./...); do if [ "$(go list -f '{{.Name}}' "$p")" = main ]; then n=${p##*/}; go build -trimpath -ldflags='-s -w' -o "$PKG/usr/bin/$n" "$p"; fi; done; }
