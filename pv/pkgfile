@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='pv'
-version='metadata-only'
-description='CRUX contrib port catalog entry (pv). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/pv/'
-source=()
-sha256=()
+# Native IMUX source recipe for pv
+name=pv
+version=1.12.7
+description="Monitor the progress of data through a pipeline"
+url="https://www.ivarch.com/programs/pv.shtml"
+source=(https://www.ivarch.com/programs/sources/pv-$version.tar.gz)
+sha256=(5326ed7ee95ef18039390c0b17891ac28985ac7c7a4235070fab767c1fe37bd8)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

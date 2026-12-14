@@ -1,0 +1,16 @@
+# Native IMUX source recipe for dialog
+name=dialog
+version=1.3.20260107
+description="TUI dialog boxes for shell scripts"
+url="https://invisible-island.net/dialog/"
+source=(https://invisible-mirror.net/archives/dialog/dialog-1.3-20260107.tgz)
+sha256=(78b3dd18d95e50f0be8f9b9c1e7cffe28c9bf1cdf20d5b3ef17279c4da35c5b5)
+depends=(ncurses)
+build_depends=(make ncurses)
+
+build() {
+    ./configure --prefix=/usr --with-ncursesw --disable-nls
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -rf "$PKG/usr/lib"
+}

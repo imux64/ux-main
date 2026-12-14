@@ -1,0 +1,14 @@
+# Native IMUX source recipe for hdparm
+name=hdparm
+version=9.65
+description="Utility for querying and setting ATA and IDE device parameters"
+url="https://sourceforge.net/projects/hdparm/"
+source=(https://downloads.sourceforge.net/project/hdparm/hdparm-$version.tar.gz)
+sha256=(d14929f910d060932e717e9382425d47c2e7144235a53713d55a94f7de535a4b)
+depends=()
+build_depends=(make)
+
+build() {
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" exec_prefix=/usr sbindir=/usr/bin install
+}

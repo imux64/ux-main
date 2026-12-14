@@ -1,0 +1,15 @@
+# Native IMUX source recipe for acpid
+name=acpid
+version=2.0.34
+description="ACPI event daemon with Netlink support"
+url="https://sourceforge.net/projects/acpid2/"
+source=(https://downloads.sourceforge.net/project/acpid2/acpid-$version.tar.xz)
+sha256=(2d095c8cfcbc847caec746d62cdc8d0bff1ec1bc72ef7c674c721e04da6ab333)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --sbindir=/usr/sbin --sysconfdir=/etc
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

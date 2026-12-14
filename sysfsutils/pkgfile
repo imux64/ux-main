@@ -1,0 +1,15 @@
+# Native IMUX source recipe for sysfsutils
+name=sysfsutils
+version=2.1.0
+description="System utilities and library for querying sysfs"
+url="https://sourceforge.net/projects/linux-diag/"
+source=(https://downloads.sourceforge.net/project/linux-diag/sysfsutils-$version.tar.gz)
+sha256=(e865de2c1f559fff0d3fc936e660c0efaf7afe662064f2fb97ccad1ec28d208a)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

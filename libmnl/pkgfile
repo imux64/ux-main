@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libmnl
+name=libmnl
+version=1.0.5
+description="Minimalistic user-space Netlink library"
+url="http://www.netfilter.org/projects/libmnl/"
+source=(https://www.netfilter.org/projects/libmnl/files/libmnl-$version.tar.bz2)
+sha256=(274b9b919ef3152bfb3da3a13c950dd60d6e2bcd54230ffeca298d03b40d0525)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

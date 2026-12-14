@@ -1,0 +1,15 @@
+# Native IMUX source recipe for GNU ed
+name=ed
+version=1.22.4
+description="GNU line-oriented text editor"
+url="https://www.gnu.org/software/ed/"
+source=(https://ftp.gnu.org/gnu/ed/ed-$version.tar.lz)
+sha256=(987a1ebbbad3fcf63a1ffa9e29b3fa7de065150d16319d0a49dd8b57f81d3e9c)
+depends=()
+build_depends=(lzip make)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make DESTDIR="$PKG" install
+}
