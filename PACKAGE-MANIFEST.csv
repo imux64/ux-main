@@ -198,6 +198,7 @@ exo,native,native-recipes
 expat,native,native-recipes
 eza,metadata-only,12k-index
 faac,metadata-only,12k-index
+faad2,native,native-recipes
 fakeroot,metadata-only,12k-index
 fastfetch,native,native-recipes
 faudio,metadata-only,12k-index
@@ -440,6 +441,7 @@ leptonica,metadata-only,12k-index
 less,native,native-recipes
 lftp,native,native-recipes
 lib3mf1t64,metadata-only,12k-index
+liba52,native,native-recipes
 liba52-0.7.4,metadata-only,12k-index
 libaa1,metadata-only,12k-index
 libaacs,metadata-only,12k-index
@@ -608,6 +610,7 @@ libdbus-1-3,metadata-only,12k-index
 libdbusmenu-glib,metadata-only,12k-index
 libdbusmenu-gtk2,metadata-only,12k-index
 libdc1394-25,metadata-only,12k-index
+libdca,native,native-recipes
 libdca0,metadata-only,12k-index
 libdconf1,metadata-only,12k-index
 libde265,metadata-only,12k-index
@@ -628,7 +631,9 @@ libdrm2,metadata-only,12k-index
 libduktape207,metadata-only,12k-index
 libdv,metadata-only,12k-index
 libdv4t64,metadata-only,12k-index
+libdvdnav,native,native-recipes
 libdvdnav4,metadata-only,12k-index
+libdvdread,native,native-recipes
 libdvdread8t64,metadata-only,12k-index
 libdw1t64,metadata-only,12k-index
 libe-book,metadata-only,12k-index
@@ -897,7 +902,7 @@ liblzf,metadata-only,12k-index
 liblzma-dev,metadata-only,12k-index
 liblzma5,metadata-only,12k-index
 liblzo2-2,metadata-only,12k-index
-libmad,metadata-only,12k-index
+libmad,native,native-recipes
 libmad0,metadata-only,12k-index
 libmagic-mgc,metadata-only,12k-index
 libmagic1t64,metadata-only,12k-index
@@ -925,6 +930,7 @@ libmount1,metadata-only,12k-index
 libmp3lame0,metadata-only,12k-index
 libmpack,metadata-only,12k-index
 libmpc3,metadata-only,12k-index
+libmpcdec,native,native-recipes
 libmpcdec6,metadata-only,12k-index
 libmpdclient,metadata-only,12k-index
 libmpeg2-4,metadata-only,12k-index
