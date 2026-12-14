@@ -9,6 +9,6 @@ depends=()
 build_depends=(make)
 
 build() {
-    make -j"${MAKEJOBS:-1}" btop
-    install -Dm755 bin/btop "$PKG/usr/bin/btop"
+    make -j"${MAKEJOBS:-1}" PREFIX=/usr
+    make PREFIX=/usr DESTDIR="$PKG" install
 }
