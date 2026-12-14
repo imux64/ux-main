@@ -1,0 +1,23 @@
+# Native IMUX source recipe for pciutils
+name=pciutils
+version=3.14.0
+description="PCI bus inspection utilities and libpci"
+url="https://mj.ucw.cz/sw/pciutils/"
+source=(https://mj.ucw.cz/download/linux/pci/pciutils-$version.tar.gz)
+sha256=(e31c79722dbbe9d2906b92996ce295268e54d4342fefe3ff476caa613e51be2a)
+depends=(hwids zlib)
+build_depends=(make pkgconf zlib)
+
+build() {
+    make -j"${MAKEJOBS:-1}" \
+        OPT="${CFLAGS:-}" SHARED=yes ZLIB=yes LIBKMOD=no HWDB=no \
+        PREFIX=/usr BINDIR=/usr/bin SBINDIR=/usr/bin \
+        SHAREDIR=/usr/share/hwdata MANDIR=/usr/share/man
+    make DESTDIR="$PKG" \
+        SHARED=yes ZLIB=yes LIBKMOD=no HWDB=no \
+        PREFIX=/usr BINDIR=/usr/bin SBINDIR=/usr/bin \
+        SHAREDIR=/usr/share/hwdata IDSDIR= MANDIR=/usr/share/man \
+        STRIP= install install-lib
+    rm -f "$PKG/usr/bin/update-pciids" "$PKG/usr/share/man/man8/update-pciids.8"
+    rm -f "$PKG/usr/share/hwdata/pci.ids" "$PKG/usr/share/hwdata/pci.ids.gz"
+}
