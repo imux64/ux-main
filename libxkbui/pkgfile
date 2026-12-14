@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libxkbui
+name=libxkbui
+version=1.0.2
+description="X keyboard user interface library"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/lib/libxkbui-$version.tar.bz2)
+sha256=(20c23101d63234ee5f6d696dfa069b29c6c58e39eff433bcd7705b50b3ffa214)
+depends=(xorgproto libXt libxkbfile)
+build_depends=(make pkgconf xorgproto libXt libxkbfile)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

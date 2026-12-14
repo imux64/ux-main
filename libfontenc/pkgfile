@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libfontenc
+name=libfontenc
+version=1.1.10
+description="X.org font encoding library"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/lib/libfontenc-$version.tar.xz)
+sha256=(daa186a49e3cc2b6fc585ca09971351e6f010f618abc6a164eda82e42e4aa4d6)
+depends=(xorgproto zlib)
+build_depends=(make pkgconf xorgproto zlib)
+
+build() {
+    ./configure --prefix=/usr --with-fontrootdir=/usr/share/fonts/X11 --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

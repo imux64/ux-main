@@ -1,0 +1,15 @@
+# Native IMUX source recipe for bdftopcf
+name=bdftopcf
+version=1.1
+description="Convert BDF bitmap fonts to PCF format"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/bdftopcf-$version.tar.bz2)
+sha256=(4b4df05fc53f1e98993638d6f7e178d95b31745c4568cee407e167491fd311a2)
+depends=(xorgproto)
+build_depends=(make pkgconf xorgproto)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

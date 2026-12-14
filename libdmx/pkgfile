@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libdmx
+name=libdmx
+version=1.1.5
+description="X11 Distributed Multihead X extension library"
+url="https://wiki.freedesktop.org/xorg/"
+source=(https://www.x.org/releases/individual/lib/libdmx-$version.tar.xz)
+sha256=(35a4e26a8b0b2b4fe36441dca463645c3fa52d282ac3520501a38ea942cbf74f)
+depends=(libXext)
+build_depends=(make pkgconf libXext)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-malloc0returnsnull
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

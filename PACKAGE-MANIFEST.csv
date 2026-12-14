@@ -46,6 +46,7 @@ bash-language-server,metadata-only,12k-index
 basu,metadata-only,12k-index
 bat,metadata-only,12k-index
 bc,native,native-recipes
+bdftopcf,native,native-recipes
 bftpd,metadata-only,12k-index
 biber,metadata-only,12k-index
 bind,metadata-only,12k-index
@@ -213,6 +214,8 @@ flatbuffers,metadata-only,12k-index
 flatpak,metadata-only,12k-index
 flex,native,native-recipes
 fltk,metadata-only,12k-index
+font-alias,native,native-recipes
+font-util,native,native-recipes
 fontconfig,native,native-recipes
 fontconfig-config,metadata-only,12k-index
 fontforge,metadata-only,12k-index
@@ -599,9 +602,11 @@ libdeflate-dev,metadata-only,12k-index
 libdeflate0,metadata-only,12k-index
 libdiscid,metadata-only,12k-index
 libdisplay-info,metadata-only,12k-index
+libdmx,native,native-recipes
 libdnnl3.6,metadata-only,12k-index
 libdouble-conversion3,metadata-only,12k-index
 libdpkg-perl,metadata-only,12k-index
+libdrm,native,native-recipes
 libdrm-amdgpu1,metadata-only,12k-index
 libdrm-common,metadata-only,12k-index
 libdrm-intel1,metadata-only,12k-index
@@ -658,6 +663,7 @@ libflite1,metadata-only,12k-index
 libfluidsynth3,metadata-only,12k-index
 libflute-java,metadata-only,12k-index
 libfontconfig1,metadata-only,12k-index
+libfontenc,native,native-recipes
 libfontenc1,metadata-only,12k-index
 libfonts-java,metadata-only,12k-index
 libformula-java,metadata-only,12k-index
@@ -1003,6 +1009,7 @@ libpaper2,metadata-only,12k-index
 libpathplan4,metadata-only,12k-index
 libpathrs,metadata-only,12k-index
 libpcap,native,native-recipes
+libpciaccess,native,native-recipes
 libpciaccess0,metadata-only,12k-index
 libpcre2-16-0,metadata-only,12k-index
 libpcre2-32-0,metadata-only,12k-index
@@ -1241,6 +1248,7 @@ libtiff6,metadata-only,12k-index
 libtiffxx6,metadata-only,12k-index
 libtimidity,metadata-only,12k-index
 libtinfo6,metadata-only,12k-index
+libtirpc,native,native-recipes
 libtirpc-common,metadata-only,12k-index
 libtirpc-dev,metadata-only,12k-index
 libtirpc3t64,metadata-only,12k-index
@@ -1364,6 +1372,7 @@ libxcb1-dev,metadata-only,12k-index
 libxcomposite1,metadata-only,12k-index
 libXcursor,native,native-recipes
 libxcursor1,metadata-only,12k-index
+libxcvt,native,native-recipes
 libxcvt0,metadata-only,12k-index
 libxdamage1,metadata-only,12k-index
 libxdg-basedir,metadata-only,12k-index
@@ -1381,6 +1390,7 @@ libxfce4windowing,native,native-recipes
 libXfixes,native,native-recipes
 libxfixes3,metadata-only,12k-index
 libxfont2,metadata-only,12k-index
+libXfont2,native,native-recipes
 libXft,native,native-recipes
 libxft2,metadata-only,12k-index
 libxi6,metadata-only,12k-index
@@ -1391,6 +1401,7 @@ libxkbcommon-x11-0,metadata-only,12k-index
 libxkbcommon0,metadata-only,12k-index
 libxkbfile,native,native-recipes
 libxkbfile1,metadata-only,12k-index
+libxkbui,native,native-recipes
 libxml-commons-external-java,metadata-only,12k-index
 libxml-java,metadata-only,12k-index
 libxml2,native,native-recipes
@@ -1412,6 +1423,7 @@ libXrender,native,native-recipes
 libxrender1,metadata-only,12k-index
 libXres,native,native-recipes
 libXScrnSaver,native,native-recipes
+libxshmfence,native,native-recipes
 libxshmfence1,metadata-only,12k-index
 libxslt,native,native-recipes
 libxslt1-dev,metadata-only,12k-index
@@ -1421,10 +1433,12 @@ libXt,native,native-recipes
 libxt-dev,metadata-only,12k-index
 libxt6t64,metadata-only,12k-index
 libxtables12,metadata-only,12k-index
+libXtst,native,native-recipes
 libxtst6,metadata-only,12k-index
 libXv,native,native-recipes
 libxv1,metadata-only,12k-index
 libxvidcore4,metadata-only,12k-index
+libXxf86dga,native,native-recipes
 libxxf86dga1,metadata-only,12k-index
 libxxf86vm1,metadata-only,12k-index
 libxxhash-dev,metadata-only,12k-index
@@ -1507,6 +1521,7 @@ meson,native,native-recipes
 minicom,native,native-recipes
 ministream,metadata-only,12k-index
 mjpegtools,metadata-only,12k-index
+mkfontscale,native,native-recipes
 mkvtoolnix,metadata-only,12k-index
 monit,metadata-only,12k-index
 mono,metadata-only,12k-index
@@ -12311,7 +12326,7 @@ x265,metadata-only,12k-index
 xa,metadata-only,12k-index
 xapian-core,metadata-only,12k-index
 xarchiver,native,native-recipes
-xauth,metadata-only,12k-index
+xauth,native,native-recipes
 xbitmaps,native,native-recipes
 xcb-proto,native,native-recipes
 xdg-dbus-proxy,metadata-only,12k-index
@@ -12338,6 +12353,7 @@ xfonts-encodings,metadata-only,12k-index
 xfonts-utils,metadata-only,12k-index
 xfwm4,native,native-recipes
 xhost,native,native-recipes
+xinit,native,native-recipes
 xkb-data,metadata-only,12k-index
 xkill,native,native-recipes
 xmessage,metadata-only,12k-index

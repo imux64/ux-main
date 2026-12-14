@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xinit
+name=xinit
+version=1.4.4
+description="X11 session initialization program"
+url="https://gitlab.freedesktop.org/xorg/app/xinit"
+source=(https://www.x.org/releases/individual/app/xinit-$version.tar.xz)
+sha256=(40a47c7a164c7f981ce3787b4b37f7e411fb43231dcde543d70094075dacfef9)
+depends=(libX11)
+build_depends=(make pkgconf libX11)
+
+build() {
+    ./configure --prefix=/usr --with-xinitdir=/etc/X11/xinit
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

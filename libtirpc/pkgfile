@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libtirpc
+name=libtirpc
+version=1.3.8
+description="Transport-independent SunRPC library"
+url="https://sourceforge.net/projects/libtirpc/"
+source=(https://downloads.sourceforge.net/project/libtirpc/libtirpc-$version.tar.bz2)
+sha256=(8839959bfcc7a0f4c609d8e4f53f1c67ae33de23775ec35beb39ff15adf11920)
+depends=()
+build_depends=(make autoconf automake libtool pkgconf)
+
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc --enable-rpcdb --disable-gssapi
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

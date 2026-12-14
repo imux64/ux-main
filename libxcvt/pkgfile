@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libxcvt
+name=libxcvt
+version=0.1.3
+description="VESA CVT modeline generation library and utility"
+url="https://gitlab.freedesktop.org/xorg/lib/libxcvt/"
+source=(https://www.x.org/releases/individual/lib/libxcvt-$version.tar.xz)
+sha256=(a929998a8767de7dfa36d6da4751cdbeef34ed630714f2f4a767b351f2442e01)
+depends=()
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
