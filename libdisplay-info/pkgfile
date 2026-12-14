@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libdisplay-info'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libdisplay-info). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libdisplay-info/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libdisplay-info
+version=0.3.0
+description='EDID and DisplayID librar'
+url='https://gitlab.freedesktop.org/emersion/libdisplay-info'
+source=('https://gitlab.freedesktop.org/emersion/libdisplay-info/-/archive/0.3.0/libdisplay-info-0.3.0.tar.g')
+sha256=(2b467e3336aec63819d6aca28d7310d3dc7415b2b3a3c3a5aec9d3727053c078)
+depends=(  )
+build_depends=( meson ninja pkgconf )
+build() {
+ meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload 
+ meson compile -C build
+ DESTDIR="$PKG" meson install -C build
+}

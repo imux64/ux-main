@@ -9,3 +9,10 @@ j4-dmenu-desktop
 kooha
 libcanberra
 libconfig
+libdaemon
+libdisplay-info
+libheif
+libmatroska
+luanti
+lxpanel
+lxsession
