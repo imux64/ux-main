@@ -127,6 +127,7 @@ davfs2,metadata-only,12k-index
 dbus,native,native-recipes
 dbus-bin,metadata-only,12k-index
 dbus-daemon,metadata-only,12k-index
+dbus-glib,native,native-recipes
 dbus-session-bus-common,metadata-only,12k-index
 dbus-system-bus-common,metadata-only,12k-index
 dbus-user-session,metadata-only,12k-index
@@ -461,6 +462,7 @@ libatk-wrapper-java,metadata-only,12k-index
 libatk-wrapper-java-jni,metadata-only,12k-index
 libatk1.0-0t64,metadata-only,12k-index
 libatomic1,metadata-only,12k-index
+libatomic_ops,native,native-recipes
 libatspi2.0-0t64,metadata-only,12k-index
 libattr1,metadata-only,12k-index
 libattr1-dev,metadata-only,12k-index
@@ -1149,6 +1151,7 @@ libshout,metadata-only,12k-index
 libshout3,metadata-only,12k-index
 libsidplay1v5,metadata-only,12k-index
 libsigc++,metadata-only,12k-index
+libsigsegv,native,native-recipes
 libsixel,metadata-only,12k-index
 libslang2,metadata-only,12k-index
 libSM,native,native-recipes
@@ -1387,10 +1390,12 @@ libxmlb,metadata-only,12k-index
 libxmlgraphics-commons-java,metadata-only,12k-index
 libxmlsec1t64,metadata-only,12k-index
 libxmlsec1t64-nss,metadata-only,12k-index
+libXmu,native,native-recipes
 libxmu6,metadata-only,12k-index
 libxmuu1,metadata-only,12k-index
 libxnnpack0.20241108,metadata-only,12k-index
 libxnvctrl0,metadata-only,12k-index
+libXpm,native,native-recipes
 libxpm4,metadata-only,12k-index
 libXrandr,native,native-recipes
 libxrandr2,metadata-only,12k-index
