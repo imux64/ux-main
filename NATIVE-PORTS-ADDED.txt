@@ -24,3 +24,10 @@ tint2
 wireshark
 x11vnc
 xdg-utils
+zathura
+libxfont2
+lxc
+libaacs
+libatasmart
+libayatana-indicator
+libbs2b

@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libayatana-indicator'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libayatana-indicator). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libayatana-indicator/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libayatana-indicator
+version=0.9.5
+description='Ayatana Indicators Shared Librar'
+url='https://ayatanaindicators.github.io'
+source=('https://github.com/AyatanaIndicators/libayatana-indicator/archive/0.9.5.tar.g')
+sha256=(73d71c908b803f12e4a5ecd8392511b58afbdd0c82ad7909611a17bb7847c5c8)
+depends=(  )
+build_depends=( glib python cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DENABLE_TESTS=O'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}
