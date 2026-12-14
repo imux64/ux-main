@@ -31,3 +31,15 @@ libaacs
 libatasmart
 libayatana-indicator
 libbs2b
+libcbor
+libcdr
+libde265
+libdiscid
+libe-book
+libebur128
+libepubgen
+libetonyek
+libexttextcat
+libfreehand
+libfyaml
+libiptcdata

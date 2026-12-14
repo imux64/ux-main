@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libdiscid'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libdiscid). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libdiscid/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libdiscid
+version=0.7.0
+description='Library for creating MusicBrainz DiscID'
+url='https://musicbrainz.org/doc/libdisci'
+source=('https://data.metabrainz.org/pub/musicbrainz/libdiscid/libdiscid-0.7.0.tar.g')
+sha256=(c230ed462c5ed7d7403ceb6984c57c8d05de42386d796bcd893636c0b0ba222f)
+depends=(  )
+build_depends=( make )
+configure_args=( '--disable-stati' )

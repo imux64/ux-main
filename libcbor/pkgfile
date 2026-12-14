@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libcbor'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libcbor). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libcbor/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libcbor
+version=0.14.0
+description='Library for parsing and generating CBOR, a binary data forma'
+url='https://github.com/PJK/libcbo'
+source=('https://github.com/PJK/libcbor/archive/v0.14.0.tar.g')
+sha256=(a8c1516e741562cf95aa4479c64916c3d4d2623e24fdc35e414e2320e7300aae)
+depends=(  )
+build_depends=( cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DBUILD_SHARED_LIBS=O'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}
