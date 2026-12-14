@@ -205,7 +205,7 @@ fcft,metadata-only,12k-index
 fd,metadata-only,12k-index
 fdk-aac,metadata-only,12k-index
 fdupes,metadata-only,12k-index
-feh,metadata-only,12k-index
+feh,native,native-recipes
 ffmpeg,native,native-recipes
 figlet,native,native-recipes
 file,native,native-recipes
@@ -284,6 +284,7 @@ gfortran,metadata-only,12k-index
 gfortran-14,metadata-only,12k-index
 gfortran-14-x86-64-linux-gnu,metadata-only,12k-index
 gfortran-x86-64-linux-gnu,metadata-only,12k-index
+giblib,native,native-recipes
 gigolo,native,native-recipes
 girara,metadata-only,12k-index
 git,native,native-recipes
@@ -386,6 +387,7 @@ icons-in-terminal,metadata-only,12k-index
 icu-devtools,metadata-only,12k-index
 iftop,native,native-recipes
 imapfilter,metadata-only,12k-index
+imlib2,native,native-recipes
 indent,native,native-recipes
 inetutils,native,native-recipes
 influxdb,metadata-only,12k-index
@@ -432,6 +434,7 @@ kooha,metadata-only,12k-index
 krb5-multidev,metadata-only,12k-index
 kubectl,metadata-only,12k-index
 lame,native,native-recipes
+lcms2,native,native-recipes
 lensfun,metadata-only,12k-index
 leptonica,metadata-only,12k-index
 less,native,native-recipes
