@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xcursorgen
+name=xcursorgen
+version=1.0.9
+description="Create X cursor files from PNG source images"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xcursorgen-$version.tar.gz)
+sha256=(21082be975472e469dd79d46166cee3720fda80a54382dc8d03fa7a4cd39837a)
+depends=(libX11 libXcursor libXrender libXfixes libpng)
+build_depends=(make pkgconf libX11 libXcursor libXrender libXfixes libpng)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
