@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='glpk'
-version='metadata-only'
-description='CRUX contrib port catalog entry (glpk). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/glpk/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=glpk
+version=5.0
+description='GNU Linear Programming Kit to solve LP, MIP and other problem'
+url='http://www.gnu.org/software/glpk/glpk.htm'
+source=('https://ftp.gnu.org/gnu/glpk/glpk-5.0.tar.g')
+sha256=(4a1013eebb50f728fc601bdd833b0b2870333c3b3e5a816eeba921d95bec6f15)
+depends=(  )
+build_depends=( make )
+configure_args=( '--with-gm' )

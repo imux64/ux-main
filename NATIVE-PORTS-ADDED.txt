@@ -112,3 +112,5 @@ ebook-tools
 fakeroot
 fio
 flatbuffers
+glpk
+gnome-themes-extra
