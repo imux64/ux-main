@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=axel
+version=2.17.14
+description="Download accelerator for FTP and HTTP"
+url="https://github.com/axel-download-accelerator/axel"
+source=(https://github.com/axel-download-accelerator/axel/releases/download/v$version/axel-$version.tar.xz)
+sha256=(938ee7c8c478bf6fcc82359bbf9576f298033e8b13908e53e3ea9c45c1443693)
+depends=(openssl)
+build_depends=(gettext pkgconf make)
+
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    install -Dm644 doc/axelrc.example "$PKG/etc/axelrc"
+}

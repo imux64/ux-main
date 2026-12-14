@@ -40,6 +40,7 @@ autoconf,native,native-recipes
 automake,native,native-recipes
 automake-114,metadata-only,12k-index
 autotools-dev,metadata-only,12k-index
+axel,native,native-recipes
 ayatana-ido,native,native-recipes
 bandwhich,native,native-recipes
 base-files,metadata-only,12k-index
@@ -106,6 +107,7 @@ clucene,native,native-recipes
 cmake,native,native-recipes
 cmake-data,metadata-only,12k-index
 cmark,native,native-recipes
+cmark-gfm,native,native-recipes
 coin-or-cbc,native,native-recipes
 coin-or-cgl,native,native-recipes
 coin-or-clp,metadata-only,12k-index
@@ -172,6 +174,7 @@ diagnostic-languageserver,metadata-only,12k-index
 dictionaries-common,metadata-only,12k-index
 diffutils,native,native-recipes
 dirmngr,metadata-only,12k-index
+discount,native,native-recipes
 distrobox,metadata-only,12k-index
 dmenu,native,native-recipes
 dmidecode,native,native-recipes
@@ -197,6 +200,7 @@ dzen2,native,native-recipes
 e2fsprogs,native,native-recipes
 easyeffects,native,native-recipes
 ebook-tools,native,native-recipes
+ed,native,native-recipes
 efibootmgr,native,native-recipes
 efivar,native,native-recipes
 egl-wayland,metadata-only,12k-index
@@ -205,6 +209,7 @@ ell,native,native-recipes
 emacs,native,native-recipes
 emacsen-common,metadata-only,12k-index
 encodings,native,native-recipes
+entr,native,native-recipes
 espeak,metadata-only,12k-index
 espeak-data,metadata-only,12k-index
 ethtool,native,native-recipes
@@ -340,6 +345,7 @@ giblib,native,native-recipes
 gigolo,native,native-recipes
 girara,native,native-recipes
 git,native,native-recipes
+git-filter-repo,native,native-recipes
 git-man,metadata-only,12k-index
 gitea,metadata-only,12k-index
 gitea-runner,metadata-only,12k-index
@@ -1681,6 +1687,7 @@ networkmanager,metadata-only,12k-index
 nghttp2,native,native-recipes
 nginx,native,native-recipes
 nginx-common,metadata-only,12k-index
+ngrep,native,native-recipes
 ninja,native,native-recipes
 ninja-build,metadata-only,12k-index
 nload,native,native-recipes
@@ -2264,6 +2271,7 @@ passt,metadata-only,12k-index
 passwd,metadata-only,12k-index
 patch,native,native-recipes
 patchelf,native,native-recipes
+patchutils,native,native-recipes
 pavucontrol,native,native-recipes
 pbzip2,native,native-recipes
 pciutils,native,native-recipes
@@ -5129,6 +5137,7 @@ qt5-gtk-platformtheme,metadata-only,12k-index
 qttranslations5-l10n,metadata-only,12k-index
 qtwayland5,metadata-only,12k-index
 quazip6,metadata-only,12k-index
+quilt,native,native-recipes
 qutebrowser,metadata-only,12k-index
 r,metadata-only,12k-index
 rake,metadata-only,12k-index
@@ -5275,7 +5284,7 @@ rustscan,metadata-only,12k-index
 rustypaste,metadata-only,12k-index
 rxvt-unicode,native,native-recipes
 sbc,metadata-only,12k-index
-scdoc,metadata-only,12k-index
+scdoc,native,native-recipes
 screen,native,native-recipes
 screenfetch,native,native-recipes
 scrot,native,native-recipes
@@ -12398,6 +12407,7 @@ twm,native,native-recipes
 tzdata,metadata-only,12k-index
 u-boot-tools,metadata-only,12k-index
 ucf,metadata-only,12k-index
+uchardet,native,native-recipes
 udev,metadata-only,12k-index
 udisks2,metadata-only,12k-index
 unclutter,native,native-recipes
@@ -12437,6 +12447,7 @@ vte,native,native-recipes
 wasi-libc,metadata-only,12k-index
 wasm-bindgen,metadata-only,12k-index
 wasm-component-ld,metadata-only,12k-index
+wavemon,native,native-recipes
 wavpack,native,native-recipes
 wayland,metadata-only,12k-index
 wayland-protocols,metadata-only,12k-index

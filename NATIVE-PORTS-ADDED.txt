@@ -274,3 +274,15 @@ libsoup3
 libkeybinder3
 xfce4-mailwatch-plugin
 xfce4-datetime-plugin
+wavemon
+ngrep
+axel
+entr
+uchardet
+discount
+cmark-gfm
+git-filter-repo
+patchutils
+quilt
+ed
+scdoc

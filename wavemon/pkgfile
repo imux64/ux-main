@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=wavemon
+version=0.9.7
+description="Ncurses wireless network monitor"
+url="https://github.com/uoaerg/wavemon"
+source=(https://github.com/uoaerg/wavemon/archive/v$version.tar.gz)
+sha256=(768d7c580fcc592efcacac924dcfd2ebe131608f5c8ac67d36e35731e1ac683a)
+depends=(ncurses libnl3)
+build_depends=(pkgconf make)
+
+build() {
+    sed -i 's/\?=/=/g' Makefile.in
+    CFLAGS="${CFLAGS:-} -D_XOPEN_SOURCE_EXTENDED" ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
