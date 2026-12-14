@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libICE
+name=libICE
+version=1.1.2
+description="Inter Client Exchange protocol library for X"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/lib/libICE-$version.tar.xz)
+sha256=(974e4ed414225eb3c716985df9709f4da8d22a67a2890066bc6dfc89ad298625)
+depends=()
+build_depends=(make automake libtool pkgconf xorg-util-macros xtrans xorgproto)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
