@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=unclutter
+version=8
+description="Small program for hiding the mouse cursor"
+url="https://packages.debian.org/source/sid/unclutter"
+source=(https://deb.debian.org/debian/pool/main/u/unclutter/unclutter_$version.orig.tar.gz)
+sha256=(dfc0e4f22dd2398f91206e82c2a193a635a7fa5c1e03910db476cb2a8cf4f084)
+depends=(libx11)
+build_depends=(make)
+
+build() {
+    "${CC:-cc}" ${CFLAGS:-} -o unclutter unclutter.c ${LDFLAGS:-} -lX11
+    install -Dm755 unclutter "$PKG/usr/bin/unclutter"
+    install -Dm644 unclutter.man "$PKG/usr/share/man/man1/unclutter.1"
+}

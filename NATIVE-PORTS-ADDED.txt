@@ -215,3 +215,10 @@ ctwm
 evilwm
 spectrwm
 dwm
+xcape
+numlockx
+unclutter
+dzen2
+lemonbar
+xdo
+xdotool

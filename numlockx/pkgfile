@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=numlockx
+version=1.2
+description="Activate NumLock at startup"
+url="http://www.mike-devlin.com/linux/README-numlockx.htm"
+source=(https://deb.debian.org/debian/pool/main/n/numlockx/numlockx_$version.orig.tar.gz)
+sha256=(e468eb9121c94c9089dc6a287eeb347e900ce04a14be37da29d7696cbce772e4)
+depends=(libx11 libsm libxext libxtst)
+build_depends=(pkgconf make)

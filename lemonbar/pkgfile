@@ -1,0 +1,17 @@
+# Native IMUX Pakger recipe.
+name=lemonbar
+version=1.5
+description="Lightweight XCB-based status bar"
+url="https://github.com/LemonBoy/bar"
+source=(https://github.com/LemonBoy/bar/archive/v$version.tar.gz)
+sha256=(bc8defe0ce6e4c1b16fd6ba3080a08e4502d6cf9d09440186044eae6b2d7460d)
+depends=(libxcb)
+build_depends=(perl make)
+
+build() {
+    sed -i 's/^\(CFLAGS *+=\)/override \1/' Makefile
+    sed -i 's/^\(LDFLAGS *+=\)/override \1/' Makefile
+    make CC="${CC:-cc}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/lemonbar/LICENSE"
+}

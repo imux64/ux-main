@@ -186,6 +186,7 @@ dunst,native,native-recipes
 dust,metadata-only,12k-index
 dwm,native,native-recipes
 dysk,metadata-only,12k-index
+dzen2,native,native-recipes
 e2fsprogs,native,native-recipes
 easyeffects,native,native-recipes
 ebook-tools,native,native-recipes
@@ -471,6 +472,7 @@ krb5-multidev,metadata-only,12k-index
 kubectl,metadata-only,12k-index
 lame,native,native-recipes
 lcms2,native,native-recipes
+lemonbar,native,native-recipes
 lensfun,native,native-recipes
 leptonica,native,native-recipes
 less,native,native-recipes
@@ -2075,6 +2077,7 @@ notmuch,metadata-only,12k-index
 npm,metadata-only,12k-index
 npth,native,native-recipes
 numactl,native,native-recipes
+numlockx,native,native-recipes
 obconf,metadata-only,12k-index
 objfw,metadata-only,12k-index
 ocl-icd-libopencl1,metadata-only,12k-index
@@ -12353,6 +12356,7 @@ u-boot-tools,metadata-only,12k-index
 ucf,metadata-only,12k-index
 udev,metadata-only,12k-index
 udisks2,metadata-only,12k-index
+unclutter,native,native-recipes
 unibilium,metadata-only,12k-index
 unicode-character-database,metadata-only,12k-index
 unicode-cldr,metadata-only,12k-index
@@ -12427,6 +12431,7 @@ xbacklight,native,native-recipes
 xbitmaps,native,native-recipes
 xcalc,native,native-recipes
 xcalib,native,native-recipes
+xcape,native,native-recipes
 xcb-proto,native,native-recipes
 xcb-util,native,native-recipes
 xcb-util-cursor,native,native-recipes
@@ -12444,6 +12449,8 @@ xdg-dbus-proxy,metadata-only,12k-index
 xdg-desktop-portal-gtk,metadata-only,12k-index
 xdg-user-dirs,metadata-only,12k-index
 xdg-utils,native,native-recipes
+xdo,native,native-recipes
+xdotool,native,native-recipes
 xdpyinfo,native,native-recipes
 xedit,native,native-recipes
 xev,native,native-recipes

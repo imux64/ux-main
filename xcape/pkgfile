@@ -1,0 +1,14 @@
+# Native IMUX Pakger recipe.
+name=xcape
+version=1.2
+description="Map a single modifier-key press to another key"
+url="https://github.com/alols/xcape"
+source=(https://github.com/alols/xcape/archive/v$version.tar.gz)
+sha256=(a27ed884fd94f03058af65a39edfe3af3f2f8fbb76ba9920002a76be07fb2821)
+depends=(libxtst libxi)
+build_depends=(make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr MANDIR=/usr/share/man/man1 DESTDIR="$PKG" install
+}

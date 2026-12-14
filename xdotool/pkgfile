@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=xdotool
+version=4.20260303.1
+description="Command-line X11 automation tool"
+url="https://github.com/jordansissel/xdotool"
+source=(https://github.com/jordansissel/xdotool/archive/refs/tags/v$version/xdotool-$version.tar.gz)
+sha256=(c1f971a384da588eb99ca0755fc4300316d49c1e612537e3f1de52215e104fa3)
+depends=(libxtst libxinerama libxkbcommon)
+build_depends=(perl pkgconf make)
+
+build() {
+    make all CC="${CC:-cc}"
+    make PREFIX=/usr INSTALLMAN=/usr/share/man DESTDIR="$PKG" install
+    install -Dm644 COPYRIGHT "$PKG/usr/share/licenses/xdotool/COPYRIGHT"
+}
