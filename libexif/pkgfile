@@ -1,0 +1,16 @@
+# Native IMUX source recipe for libexif
+name=libexif
+version=0.6.26
+description="EXIF metadata library"
+url="https://github.com/libexif/libexif"
+source=(https://github.com/libexif/libexif/archive/libexif-0_6_26-release.tar.gz)
+sha256=(974329442c4b0515814aa700073abbac592a29d1c2c14e4ec2bf0209764dabe9)
+depends=()
+build_depends=(make automake libtool gettext glib)
+
+build() {
+    autoreconf -if
+    ./configure --prefix=/usr --disable-static ac_cv_path_DOXYGEN=false
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

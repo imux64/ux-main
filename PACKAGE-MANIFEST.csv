@@ -202,7 +202,7 @@ fcft,metadata-only,12k-index
 fd,metadata-only,12k-index
 fdk-aac,metadata-only,12k-index
 fdupes,metadata-only,12k-index
-feh,metadata-only,12k-index
+feh,native,native-recipes
 ffmpeg,native,native-recipes
 file,native,native-recipes
 findutils,native,native-recipes
@@ -219,7 +219,10 @@ flatpak,metadata-only,12k-index
 flex,native,native-recipes
 fltk,metadata-only,12k-index
 fluxbox,native,native-recipes
+font-adobe-100dpi,native,native-recipes
+font-adobe-75dpi,native,native-recipes
 font-alias,native,native-recipes
+font-cursor-misc,native,native-recipes
 font-misc-misc,native,native-recipes
 font-util,native,native-recipes
 fontconfig,native,native-recipes
@@ -283,6 +286,8 @@ gfortran,metadata-only,12k-index
 gfortran-14,metadata-only,12k-index
 gfortran-14-x86-64-linux-gnu,metadata-only,12k-index
 gfortran-x86-64-linux-gnu,metadata-only,12k-index
+giblib,native,native-recipes
+giflib,native,native-recipes
 gigolo,native,native-recipes
 girara,metadata-only,12k-index
 git,native,native-recipes
@@ -654,6 +659,7 @@ libev4t64,metadata-only,12k-index
 libevdev2,metadata-only,12k-index
 libevent,native,native-recipes
 libevent-2.1-7t64,metadata-only,12k-index
+libexif,native,native-recipes
 libexpat1,metadata-only,12k-index
 libexpat1-dev,metadata-only,12k-index
 libext2fs-dev,metadata-only,12k-index
@@ -1500,6 +1506,7 @@ login.defs,metadata-only,12k-index
 logrotate,metadata-only,12k-index
 logsave,metadata-only,12k-index
 lpsolve,metadata-only,12k-index
+lrzsz,native,native-recipes
 lsof,native,native-recipes
 lsp-plugins,metadata-only,12k-index
 lua,native,native-recipes
@@ -2020,6 +2027,7 @@ normalize,metadata-only,12k-index
 notmuch,metadata-only,12k-index
 npm,metadata-only,12k-index
 npth,native,native-recipes
+nsxiv,native,native-recipes
 obconf,metadata-only,12k-index
 objfw,metadata-only,12k-index
 ocl-icd-libopencl1,metadata-only,12k-index
@@ -5237,6 +5245,7 @@ swaylock,metadata-only,12k-index
 swayr,metadata-only,12k-index
 swig,metadata-only,12k-index
 sysfsutils,native,native-recipes
+sysstat,native,native-recipes
 systemd,metadata-only,12k-index
 systemd-sysv,metadata-only,12k-index
 sysvinit,native,native-recipes

@@ -1,0 +1,14 @@
+# Native IMUX source recipe for giflib
+name=giflib
+version=6.1.3
+description="Library for handling GIF images"
+url="https://sourceforge.net/projects/giflib/"
+source=(https://downloads.sourceforge.net/project/giflib/giflib-$version.tar.gz)
+sha256=(b65b66b99f0424b93525f987386f22fc5efb9da2bfc92ad4a532249aaffbab0e)
+depends=()
+build_depends=(make)
+
+build() {
+    make -j"${MAKEJOBS:-1}" CFLAGS="${CFLAGS:-} -fPIC"
+    make PREFIX=/usr DESTDIR="$PKG" install
+}

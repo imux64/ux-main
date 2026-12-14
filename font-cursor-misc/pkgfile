@@ -1,0 +1,16 @@
+# Native IMUX source recipe for standard X11 cursor fonts
+name=font-cursor-misc
+version=1.0.4
+description="Standard X11 cursors in PCF format"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-cursor-misc-$version.tar.gz)
+sha256=(37ef2363b3cfa6f5e20b65feab736db77fad484127c267b78de95d55fa39f61d)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/misc/fonts.dir" "$PKG/usr/share/fonts/X11/misc/fonts.scale"
+}

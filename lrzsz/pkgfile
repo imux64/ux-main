@@ -1,0 +1,15 @@
+# Native IMUX source recipe for lrzsz
+name=lrzsz
+version=0.12.20
+description="XMODEM, YMODEM and ZMODEM file transfer utilities"
+url="https://ohse.de/uwe/software/lrzsz.html"
+source=(https://ohse.de/uwe/releases/lrzsz-$version.tar.gz)
+sha256=(c28b36b14bddb014d9e9c97c52459852f97bd405f89113f30bee45ed92728ff1)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --program-transform-name=s/l//
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

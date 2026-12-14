@@ -1,0 +1,17 @@
+# Native IMUX source recipe for giblib
+name=giblib
+version=1.2.4
+description="Small programming utility library for image applications"
+url="https://packages.debian.org/source/sid/giblib"
+source=(https://deb.debian.org/debian/pool/main/g/giblib/giblib_$version.orig.tar.gz)
+sha256=(e437756ce3ded019946fb3d979991cda7604bc345dbb1338b17655caff65a3d3)
+depends=(imlib2 freetype libX11 libXext)
+build_depends=(make pkgconf imlib2 freetype libX11 libXext)
+
+build() {
+    sed -i 's,imlib2-config --libs,pkg-config --libs imlib2,g' configure
+    sed -i 's,imlib2-config --cflags,pkg-config --cflags imlib2,g' configure
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
