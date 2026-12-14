@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Xfce disk performance plugin
+name=xfce4-diskperf-plugin
+version=2.8.0
+description="Disk and partition performance monitor for the Xfce panel"
+url="https://docs.xfce.org/panel-plugins/xfce4-diskperf-plugin/start"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-diskperf-plugin/2.8/xfce4-diskperf-plugin-$version.tar.xz)
+sha256=(3833920a3a4a81b3c676c4fab6dd178f4a222d66f316a0783a9149a0153b7fb6)
+depends=(xfce4-panel)
+build_depends=(meson ninja pkgconf gettext xfce4-panel)
+
+build() {
+    meson setup build --prefix=/usr --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
