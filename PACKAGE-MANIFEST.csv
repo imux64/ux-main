@@ -363,6 +363,7 @@ i3,native,native-recipes
 icon-naming-utils,metadata-only,12k-index
 icons-in-terminal,metadata-only,12k-index
 icu-devtools,metadata-only,12k-index
+iftop,native,native-recipes
 imapfilter,metadata-only,12k-index
 indent,native,native-recipes
 inetutils,native,native-recipes
@@ -1491,6 +1492,7 @@ mpg123,native,native-recipes
 mpv,metadata-only,12k-index
 msgpack-c,metadata-only,12k-index
 mtools,native,native-recipes
+mtr,native,native-recipes
 mujs,metadata-only,12k-index
 musepack,metadata-only,12k-index
 mutt,native,native-recipes
