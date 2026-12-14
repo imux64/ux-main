@@ -17,7 +17,7 @@ ansible-language-server,metadata-only,12k-index
 ansible-lint,metadata-only,12k-index
 ant,metadata-only,12k-index
 ant-optional,metadata-only,12k-index
-antiword,metadata-only,12k-index
+antiword,native,native-recipes
 aom,metadata-only,12k-index
 apache2,metadata-only,12k-index
 apache2-bin,metadata-only,12k-index
@@ -26,6 +26,7 @@ apache2-utils,metadata-only,12k-index
 apparmor,metadata-only,12k-index
 appstream,metadata-only,12k-index
 apt,metadata-only,12k-index
+aria2,native,native-recipes
 arp-scan,native,native-recipes
 aspell,native,native-recipes
 assimp,metadata-only,12k-index
@@ -44,6 +45,7 @@ bandwhich,metadata-only,12k-index
 base-files,metadata-only,12k-index
 base-passwd,metadata-only,12k-index
 bash,native,native-recipes
+bash-completion,native,native-recipes
 bash-language-server,metadata-only,12k-index
 basu,metadata-only,12k-index
 bat,metadata-only,12k-index
@@ -69,6 +71,7 @@ build-essential,metadata-only,12k-index
 busybox,native,native-recipes
 bzip2,native,native-recipes
 bzip2-doc,metadata-only,12k-index
+c-ares,native,native-recipes
 ca-certificates,metadata-only,12k-index
 ca-certificates-java,metadata-only,12k-index
 cairo,native,native-recipes
@@ -1540,6 +1543,7 @@ meson,native,native-recipes
 minicom,native,native-recipes
 ministream,metadata-only,12k-index
 mjpegtools,metadata-only,12k-index
+mksh,native,native-recipes
 mkvtoolnix,metadata-only,12k-index
 monit,metadata-only,12k-index
 mono,metadata-only,12k-index
@@ -5239,6 +5243,7 @@ tar,native,native-recipes
 tcl,metadata-only,12k-index
 tcl8.6,metadata-only,12k-index
 tcpdump,native,native-recipes
+tcsh,native,native-recipes
 telegraf,metadata-only,12k-index
 tesseract-ocr,metadata-only,12k-index
 tesseract-ocr-afr,metadata-only,12k-index
