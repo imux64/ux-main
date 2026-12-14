@@ -16,3 +16,11 @@ libmatroska
 luanti
 lxpanel
 lxsession
+pavucontrol
+picom
+scrot
+sox
+tint2
+wireshark
+x11vnc
+xdg-utils

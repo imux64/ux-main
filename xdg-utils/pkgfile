@@ -1,9 +1,9 @@
-# Catalog source: Debian package database
-name='xdg-utils'
-version='metadata-only'
-description='Debian package: desktop integration utilities from freedesktop.org. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=xdg-utils&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=xdg-utils
+version=1.2.1
+description='Tools to assist applications with various desktop integration task'
+url='https://www.freedesktop.org/wiki/Software/xdg-utils'
+source=('https://gitlab.freedesktop.org/xdg/xdg-utils/-/archive/v1.2.1/xdg-utils-v1.2.1.tar.bz')
+sha256=(93d510dccf328378f012fe195b4574c2fac1cd65a74d0852d6eaa72e5a2065a7)
+depends=(  )
+build_depends=( make )

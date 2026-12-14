@@ -1,9 +1,14 @@
-# Catalog source: Debian package database
-name='picom'
-version='metadata-only'
-description='Debian package: lightweight compositor for X11. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=picom&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=picom
+version=13
+description='Lightweight compositor for X11 (previously a compton fork'
+url='https://github.com/yshui/picom'
+source=('https://github.com/yshui/picom/archive/v13.tar.g')
+sha256=(db9791a54255742c924ef82a6a882042636d61de0fa61bc14c5e56279cf5791c)
+depends=(  )
+build_depends=( dbus libconfig libepoxy libev pcre2 pixman meson ninja pkgconf )
+build() {
+ meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload '-Dwith_docs=tru'
+ meson compile -C build
+ DESTDIR="$PKG" meson install -C build
+}

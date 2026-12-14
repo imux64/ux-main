@@ -1,11 +1,14 @@
-# Catalog source: curated upstream project catalog
-# Availability: metadata only; not a Pakger build recipe
-name='tint2'
-version='metadata-only'
-description='Lightweight panel for X11 desktops; catalog metadata only.'
-url='https://gitlab.com/o9000/tint2'
-source=()
-sha256=()
-depends=()
-build_depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=tint2
+version=17.0.2
+description='Simple panel/taskbar made for modern X window manager'
+url='https://gitlab.com/o9000/tint'
+source=('https://gitlab.com/o9000/tint2/-/archive/v17.0.2/tint2-v17.0.2.tar.bz')
+sha256=(329de800a82faa92b3d4c3afb76351e41b22de29fbcdae8a9eb3984a38eba65c)
+depends=(  )
+build_depends=( imlib2 libxcomposite libxdamage libxinerama libxrandr startup-notification cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DCMAKE_BUILD_TYPE=Non'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}
