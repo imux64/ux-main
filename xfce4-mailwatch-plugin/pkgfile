@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=xfce4-mailwatch-plugin
+version=1.4.0
+description="Mail watcher plugin for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-mailwatch-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-mailwatch-plugin/1.4/xfce4-mailwatch-plugin-$version.tar.xz)
+sha256=(5c211025db1096663fa6b8cc41213464a6d71f24e76326499d857ff81ea3861f)
+depends=(glib exo libxfce4ui libxfce4util xfce4-panel gnutls libgcrypt)
+build_depends=(meson ninja pkgconf gettext)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

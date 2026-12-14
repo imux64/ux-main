@@ -267,3 +267,10 @@ font-adobe-utopia-type1
 font-bh-lucidatypewriter-75dpi
 font-adobe-utopia-75dpi
 font-adobe-utopia-100dpi
+public-suffix
+libpsl
+json-c
+libsoup3
+libkeybinder3
+xfce4-mailwatch-plugin
+xfce4-datetime-plugin

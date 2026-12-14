@@ -1,0 +1,10 @@
+# Native IMUX Pakger recipe.
+name=libpsl
+version=0.23.3
+description="Public Suffix List library functions"
+url="https://rockdaboot.github.io/libpsl/"
+source=(https://github.com/rockdaboot/libpsl/releases/download/$version/libpsl-$version.tar.lz)
+sha256=(9e60f70c9806f5e3f36581e9c05e9d817767953da3428c08e0ed9b9ad321d444)
+depends=(public-suffix libidn2 libunistring)
+build_depends=(pkgconf python3 make)
+configure_args=(--enable-runtime=libidn2 --with-psl-distfile=/usr/share/publicsuffix/public_suffix_list.dafsa --with-psl-file=/usr/share/publicsuffix/public_suffix_list.dat)

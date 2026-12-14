@@ -477,6 +477,7 @@ jbigkit,native,native-recipes
 jo,native,native-recipes
 jpegoptim,native,native-recipes
 jq,native,native-recipes
+json-c,native,native-recipes
 kbd,native,native-recipes
 keyboard-configuration,metadata-only,12k-index
 keychain,native,native-recipes
@@ -916,6 +917,7 @@ libk5crypto3,metadata-only,12k-index
 libkadm5clnt-mit12,metadata-only,12k-index
 libkadm5srv-mit12,metadata-only,12k-index
 libkdb5-10t64,metadata-only,12k-index
+libkeybinder3,native,native-recipes
 libkeyutils1,metadata-only,12k-index
 libklibc,metadata-only,12k-index
 libkml-dev,metadata-only,12k-index
@@ -1133,6 +1135,7 @@ libproj-dev,metadata-only,12k-index
 libproj25,metadata-only,12k-index
 libprotobuf32t64,metadata-only,12k-index
 libproxy1v5,metadata-only,12k-index
+libpsl,native,native-recipes
 libpsl-dev,metadata-only,12k-index
 libpsl5t64,metadata-only,12k-index
 libpthread-stubs,native,native-recipes
@@ -1274,6 +1277,7 @@ libsord-0-0,metadata-only,12k-index
 libsoundtouch1,metadata-only,12k-index
 libsoup-3.0-0,metadata-only,12k-index
 libsoup-3.0-common,metadata-only,12k-index
+libsoup3,native,native-recipes
 libsox-fmt-alsa,metadata-only,12k-index
 libsox-fmt-base,metadata-only,12k-index
 libsox-fmt-mp3,metadata-only,12k-index
@@ -4402,6 +4406,7 @@ proj-data,metadata-only,12k-index
 prometheus-node-exporter,metadata-only,12k-index
 psmisc,native,native-recipes
 psutils,metadata-only,12k-index
+public-suffix,native,native-recipes
 pugixml,native,native-recipes
 pv,native,native-recipes
 pwgen,native,native-recipes
@@ -12500,12 +12505,14 @@ xfce4-appfinder,native,native-recipes
 xfce4-battery-plugin,native,native-recipes
 xfce4-cpufreq-plugin,native,native-recipes
 xfce4-cpugraph-plugin,native,native-recipes
+xfce4-datetime-plugin,native,native-recipes
 xfce4-dev-tools,native,native-recipes
 xfce4-dict,native,native-recipes
 xfce4-diskperf-plugin,native,native-recipes
 xfce4-eyes-plugin,native,native-recipes
 xfce4-fsguard-plugin,native,native-recipes
 xfce4-genmon-plugin,native,native-recipes
+xfce4-mailwatch-plugin,native,native-recipes
 xfce4-netload-plugin,native,native-recipes
 xfce4-notifyd,metadata-only,12k-index
 xfce4-panel,native,native-recipes
