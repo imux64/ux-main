@@ -114,3 +114,6 @@ fio
 flatbuffers
 glpk
 gnome-themes-extra
+graphicsmagick
+help2man
+highlight
