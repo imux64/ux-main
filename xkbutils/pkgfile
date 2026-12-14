@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xkbutils
+name=xkbutils
+version=1.0.7
+description="XKB diagnostic utilities"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xkbutils-$version.tar.xz)
+sha256=(5f37be0ee31ada114415780c562638a1b4f03b385e56449927bf0d5665787a26)
+depends=(libX11 libXaw xorgproto)
+build_depends=(make pkgconf libX11 libXaw xorgproto)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
