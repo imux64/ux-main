@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='logrotate'
-version='metadata-only'
-description='Debian package: Log rotation utility. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=logrotate&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for logrotate
+name=logrotate
+version=3.22.0
+description="Log file rotation and periodic maintenance"
+url="https://github.com/logrotate/logrotate"
+source=(https://github.com/logrotate/logrotate/releases/download/$version/logrotate-$version.tar.xz)
+sha256=(42b4080ee99c9fb6a7d12d8e787637d057a635194e25971997eebbe8d5e57618)
+depends=(acl popt)
+build_depends=(make pkgconf acl popt)
+
+build() {
+    ./configure --prefix=/usr --with-state-file-path=/var/lib/logrotate.status
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
