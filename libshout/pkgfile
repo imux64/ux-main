@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='libshout'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libshout). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libshout/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for libshout
+name=libshout
+version=2.4.5
+description="Icecast client library"
+url="https://www.icecast.org/"
+source=(http://downloads.xiph.org/releases/libshout/libshout-$version.tar.gz)
+sha256=(d9e568668a673994ebe3f1eb5f2bee06e3236a5db92b8d0c487e1c0f886a6890)
+depends=(libtheora libvorbis speex)
+build_depends=(make pkgconf libtheora libvorbis speex)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
