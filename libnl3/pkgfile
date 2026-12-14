@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libnl3
+name=libnl3
+version=3.12.0
+description="Netlink Protocol Library Suite"
+url="https://github.com/thom311/libnl"
+source=(https://github.com/thom311/libnl/releases/download/libnl3_12_0/libnl-$version.tar.gz)
+sha256=(fc51ca7196f1a3f5fdf6ffd3864b50f4f9c02333be28be4eeca057e103c0dd18)
+depends=()
+build_depends=(make flex pkgconf)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
