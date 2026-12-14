@@ -78,3 +78,6 @@ libuninameslist
 libvirt
 libwpg
 libzmf
+amdgpu_top
+aml
+ansible-language-server
