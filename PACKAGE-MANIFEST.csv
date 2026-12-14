@@ -105,6 +105,7 @@ coinor-libclp1,metadata-only,12k-index
 coinor-libcoinmp0,metadata-only,12k-index
 coinor-libcoinutils3v5,metadata-only,12k-index
 coinor-libosi1v5,metadata-only,12k-index
+colordiff,native,native-recipes
 comerr-dev,metadata-only,12k-index
 confuse,native,native-recipes
 conmon,metadata-only,12k-index
@@ -112,6 +113,7 @@ conntrack-tools,metadata-only,12k-index
 containerd,metadata-only,12k-index
 coreutils,native,native-recipes
 coturn,metadata-only,12k-index
+cowsay,native,native-recipes
 cpio,native,native-recipes
 cpp,metadata-only,12k-index
 cpp-14,metadata-only,12k-index
@@ -199,6 +201,7 @@ fdk-aac,metadata-only,12k-index
 fdupes,metadata-only,12k-index
 feh,metadata-only,12k-index
 ffmpeg,native,native-recipes
+figlet,native,native-recipes
 file,native,native-recipes
 findutils,native,native-recipes
 fio,metadata-only,12k-index
@@ -1044,6 +1047,7 @@ libpsl-dev,metadata-only,12k-index
 libpsl5t64,metadata-only,12k-index
 libpthread-stubs,native,native-recipes
 libpthreadpool0,metadata-only,12k-index
+libptytty,native,native-recipes
 libpulse0,metadata-only,12k-index
 libpwquality,metadata-only,12k-index
 libpython3-dev,metadata-only,12k-index
@@ -5023,6 +5027,7 @@ rhit,metadata-only,12k-index
 ri,metadata-only,12k-index
 ripgrep,metadata-only,12k-index
 ristretto,native,native-recipes
+rlwrap,native,native-recipes
 rnnoise,metadata-only,12k-index
 rofi,metadata-only,12k-index
 rpcsvc-proto,metadata-only,12k-index
@@ -5145,6 +5150,7 @@ rust-bin,metadata-only,12k-index
 rust-wasm,metadata-only,12k-index
 rustscan,metadata-only,12k-index
 rustypaste,metadata-only,12k-index
+rxvt-unicode,native,native-recipes
 sbc,metadata-only,12k-index
 scdoc,metadata-only,12k-index
 screen,native,native-recipes
