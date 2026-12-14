@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xmag
+name=xmag
+version=1.0.9
+description="Magnify parts of an X11 screen"
+url="https://gitlab.freedesktop.org/xorg/app/xmag"
+source=(https://www.x.org/releases/individual/app/xmag-$version.tar.xz)
+sha256=(87d82c0c08c04ef1a9988705a3506295650777b26deae97ada96a1720982c024)
+depends=(libXau libXext libXmu libXaw)
+build_depends=(make pkgconf libXau libXext libXmu libXaw)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
