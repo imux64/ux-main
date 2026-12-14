@@ -1,11 +1,9 @@
-# Catalog source: curated upstream project catalog
-# Availability: metadata only; not a Pakger build recipe
-name='mosh'
-version='metadata-only'
-description='Remote terminal application; catalog metadata only.'
-url='https://mosh.org/'
-source=()
-sha256=()
-depends=()
-build_depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=mosh
+version=1.4.0
+description='Mobile shell, remote terminal application that allows roamin'
+url='https://mosh.org'
+source=('https://github.com/mobile-shell/mosh/releases/download/mosh-1.4.0/mosh-1.4.0.tar.g')
+sha256=(872e4b134e5df29c8933dff12350785054d2fd2839b5ae6b5587b14db1465ddd)
+depends=(  )
+build_depends=( ncurses libutempter perl autoconf make )

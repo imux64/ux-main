@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='pekwm'
-version='metadata-only'
-description='CRUX contrib port catalog entry (pekwm). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/pekwm/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=pekwm
+version=0.4.4
+description='Window manager based on aewm+'
+url='https://www.pekwm.se'
+source=('https://www.pekwm.se/pekwm/uv/pekwm-0.4.4.tar.g')
+sha256=(8e794f094151fac9b85df2aaccf27add8cce5980f7eaf05b1caa8ab17b751aed)
+depends=(  )
+build_depends=( libjpeg-turbo libpng libxpm libxft fontconfig libxinerama libxrandr pango cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib ; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

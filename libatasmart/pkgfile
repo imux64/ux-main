@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libatasmart'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libatasmart). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libatasmart/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libatasmart
+version=0.19
+description='ATA S.M.A.R.T. Reading and Parsing Librar'
+url='http://0pointer.de/blog/projects/being-smart.htm'
+source=('http://0pointer.de/public/libatasmart-0.19.tar.x')
+sha256=(61f0ea345f63d28ab2ff0dc352c22271661b66bf09642db3a4049ac9dbdb0f8d)
+depends=(  )
+build_depends=( automake libtool make )
+configure_args=( '--sbindir=/usr/bin' '--disable-stati' )

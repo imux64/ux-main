@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='chntpw'
-version='metadata-only'
-description='CRUX contrib port catalog entry (chntpw). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/chntpw/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=chntpw
+version=140201
+description='Offline Windows Password and Registry Edito'
+url='http://pogostick.net/~pnh/ntpasswd'
+source=('http://pogostick.net/~pnh/ntpasswd/chntpw-source-140201.zi')
+sha256=(96e20905443e24cba2f21e51162df71dd993a1c02bfa12b1be2d0801a4ee2ccc)
+depends=(  )
+build_depends=( make )
+build() { make -j"${MAKEJOBS:-1}"; make DESTDIR="$PKG" prefix=/usr install; }

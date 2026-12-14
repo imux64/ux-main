@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='qownnotes'
-version='metadata-only'
-description='CRUX contrib port catalog entry (qownnotes). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/qownnotes/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=qownnotes
+version=26.10.5
+description='Plain-text file notepad and todo-list manager with markdown suppor'
+url='https://www.qownnotes.or'
+source=('https://github.com/pbek/QOwnNotes/releases/download/v26.10.5/qownnotes-26.10.5.tar.x')
+sha256=(c1214862254ae9661c8c0b120a5a5b370ad8f1030ec2b54fce29e556892652a2)
+depends=(  )
+build_depends=( botan libgit2 cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DQON_QT6_BUILD=ON' '-DBUILD_WITH_LIBGIT2=1' '-DBUILD_WITH_SYSTEM_BOTAN='; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

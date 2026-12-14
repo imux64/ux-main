@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='papirus-folders'
-version='metadata-only'
-description='CRUX contrib port catalog entry (papirus-folders). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/papirus-folders/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=papirus-folders
+version=1.14.0
+description='Allows to change the color of folder'
+url='https://github.com/PapirusDevelopmentTeam/papirus-folder'
+source=('https://github.com/PapirusDevelopmentTeam/papirus-folders/archive/v1.14.0.tar.g')
+sha256=(658723db46638ad988ef91ed7d28e9941b528418f7c83d51fe17cdf4985e6dd2)
+depends=(  )
+build_depends=( make )
+build() { make -j"${MAKEJOBS:-1}"; make DESTDIR="$PKG" prefix=/usr install; }

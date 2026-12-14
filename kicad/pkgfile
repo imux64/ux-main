@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='kicad'
-version='metadata-only'
-description='CRUX contrib port catalog entry (kicad). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/kicad/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=kicad
+version=10.0.8
+description='Electronic schematic and PCB design softwar'
+url='http://kicad.or'
+source=('https://gitlab.com/kicad/code/kicad/-/archive/10.0.8/kicad-10.0.8.tar.g')
+sha256=(0723fedd82522fcd33cb9d8ad53979a35f6e4d3ec627c4e2e2708dfcba360574)
+depends=(  )
+build_depends=( python3 cairo glm libgit2 tar gettext cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DKICAD_SCRIPTING_WXPYTHON=ON' '-DKICAD_BUILD_QA_TESTS=OFF' '-DKICAD_BUILD_I18N=ON' '-DKICAD_I18N_UNIX_STRICT_PATH=ON' '-DLEMON_EXE=/usr/bin/lemon'; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

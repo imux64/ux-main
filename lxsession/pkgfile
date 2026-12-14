@@ -1,11 +1,10 @@
-# Catalog source: curated upstream project catalog
-# Availability: metadata only; not a Pakger build recipe
-name='lxsession'
-version='metadata-only'
-description='Session manager from LXDE; catalog metadata only.'
-url='https://github.com/lxde/lxsession'
-source=()
-sha256=()
-depends=()
-build_depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=lxsession
+version=0.5.6
+description='LXDE X11 Session Manage'
+url='http://lxde.org'
+source=('https://github.com/lxde/lxsession/archive/refs/tags/0.5.6.tar.g')
+sha256=(af469d7ed6edbd733da6ad01a46fef3eff871483db5b3d8ecc3c856dbcbed12f)
+depends=(  )
+build_depends=( dbus-glib automake glib make )
+configure_args=( '--enable-buildin-clipboard' '--enable-buildin-polkit' '--enable-gtk' )

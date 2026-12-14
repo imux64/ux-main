@@ -1,9 +1,9 @@
-# Catalog source: Debian package database
-name='php8.4'
-version='metadata-only'
-description='Debian package: server-side, HTML-embedded scripting language (metapackage). Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=php8.4&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=php8.4
+version=8.4.28
+description='HTML-embedded scripting languag'
+url='https://www.php.ne'
+source=('https://github.com/php/web-php-distributions/raw/master/php-8.4.28.tar.g')
+sha256=(deffc88c60fcfb99f683a9f6689e9c91cf41b7cba50bd5f01a232a98c27f2cd4)
+depends=(  )
+build_depends=( freetype gdbm gmp libjpeg-turbo libsodium libxslt libzip readline sqlite pcre2 libffi oniguruma acl bison make )

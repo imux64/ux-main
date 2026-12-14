@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='coin-or-cbc'
-version='metadata-only'
-description='CRUX contrib port catalog entry (coin-or-cbc). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/coin-or-cbc/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=coin-or-cbc
+version=2.10.13
+description='COIN-OR Branch-and-Cut solve'
+url='https://github.com/coin-or/Cb'
+source=('https://github.com/coin-or/Cbc/archive/refs/tags/releases/2.10.13.tar.g')
+sha256=(62fde44dcf6f3d05c5cd291d7435cdd1b7e8acd3c78ec481dd39fe49cbc40399)
+depends=(  )
+build_depends=( make )

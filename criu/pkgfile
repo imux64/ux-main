@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='criu'
-version='metadata-only'
-description='CRUX contrib port catalog entry (criu). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/criu/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=criu
+version=3.18
+description='Utility to checkpoint/restore a process tre'
+url='https://criu.org'
+source=('https://github.com/checkpoint-restore/criu/archive/refs/tags/v3.18.tar.g')
+sha256=(6a9997981c9fe4730c848ce59346b3a22fad69b803607cb67a3f6ec0557fa474)
+depends=(  )
+build_depends=( libcap libnet libnl3 libbsd which make )
+build() { make -j"${MAKEJOBS:-1}"; make DESTDIR="$PKG" prefix=/usr install; }

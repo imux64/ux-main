@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='lsp-plugins'
-version='metadata-only'
-description='CRUX contrib port catalog entry (lsp-plugins). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/lsp-plugins/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=lsp-plugins
+version=1.2.29
+description='Collection of open-source audio plugins for studio'
+url='https://lsp-plug.in'
+source=('https://github.com/sadko4u/lsp-plugins/releases/download/1.2.29/lsp-plugins-src-1.2.29.tar.g')
+sha256=(404297c3add879c508db06d5119e11efc1d0473527d2a69ed39ec77c1d1972f2)
+depends=(  )
+build_depends=( libxrandr cairo freetype make )
+build() { make -j"${MAKEJOBS:-1}"; make DESTDIR="$PKG" prefix=/usr install; }

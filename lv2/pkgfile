@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='lv2'
-version='metadata-only'
-description='CRUX contrib port catalog entry (lv2). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/lv2/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=lv2
+version=1.18.10
+description='Plugin standard for audio system'
+url='https://lv2plug.i'
+source=('https://lv2plug.in/spec/lv2-1.18.10.tar.x')
+sha256=(78c51bcf21b54e58bb6329accbb4dae03b2ed79b520f9a01e734bd9de530953f)
+depends=(  )
+build_depends=( meson ninja pkgconf )
+build() { meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload ; meson compile -C build; DESTDIR="$PKG" meson install -C build; }

@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='cbindgen'
-version='metadata-only'
-description='CRUX contrib port catalog entry (cbindgen). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/cbindgen/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=cbindgen
+version=0.29.4
+description='Tool to generate C bindings for Rust cod'
+url='https://github.com/mozilla/cbindge'
+source=('https://github.com/mozilla/cbindgen/archive/refs/tags/v0.29.4.tar.g')
+sha256=(9b5757e915cf8be523d3aca282b9b5651bafa112e14bf1ba488562ba282807d6)
+depends=(  )
+build_depends=( rust )
+build() { cargo build --release --locked; install -d "$PKG/usr/bin"; for bin in target/release/*; do [ -f "$bin" ] && [ -x "$bin" ] && install -m755 "$bin" "$PKG/usr/bin/"; done; }

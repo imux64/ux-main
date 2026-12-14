@@ -1,9 +1,10 @@
-# Catalog source: Debian package database
-name='dpkg'
-version='metadata-only'
-description='Debian package: Debian package management system. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=dpkg&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=dpkg
+version=1.23.7
+description='Debian Package Manage'
+url='http://packages.debian.org/dpk'
+source=('https://deb.debian.org/debian/pool/main/d/dpkg/dpkg_1.23.7.tar.x')
+sha256=(60fe2be72e5f0a4bb0ac7baff3b1697ebc5cfaac1885f66649521571a97440ad)
+depends=(  )
+build_depends=( zlib bzip2 ncurses libmd perl tar make )
+configure_args=( '--disable-start-stop-daemon' '--with-libz' '--with-libbz2' '--with-liblzma' '--with-zshcompletionsdir=/usr/share/zsh/site-functions' )

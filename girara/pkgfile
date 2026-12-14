@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='girara'
-version='metadata-only'
-description='CRUX contrib port catalog entry (girara). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/girara/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+# Build steps and installation paths are maintained for IMUX.
+name=girara
+version=2026.07.18
+description='Library implementing a user interface that focuses on minimalism'
+url='https://pwmt.org/projects/girara/'
+source=('https://pwmt.org/projects/girara/download/girara-2026.07.18.tar.xz')
+sha256=(d7255635776a45d42d1e555aa425ab96caf23755442474cf240cbac966d8502f)
+depends=(  )
+build_depends=( doxygen meson ninja pkgconf )
+build() {
+  meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload 
+  meson compile -C build
+  DESTDIR="$PKG" meson install -C build
+}

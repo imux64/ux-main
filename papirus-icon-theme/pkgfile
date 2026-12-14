@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='papirus-icon-theme'
-version='metadata-only'
-description='CRUX contrib port catalog entry (papirus-icon-theme). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/papirus-icon-theme/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=papirus-icon-theme
+version=20260801
+description='SVG icon theme for Linux, based on Paper Icon Se'
+url='https://github.com/PapirusDevelopmentTeam/papirus-icon-them'
+source=('https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/archive/20260801.tar.g')
+sha256=(646f622e9e7e9e65eef9d0ab58999d4920ddb33d98e6a75232627cfe3bd508f9)
+depends=(  )
+build_depends=( make )

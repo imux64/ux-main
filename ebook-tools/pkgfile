@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='ebook-tools'
-version='metadata-only'
-description='CRUX contrib port catalog entry (ebook-tools). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/ebook-tools/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=ebook-tools
+version=0.2.2
+description='Tools for accessing and converting various ebook file format'
+url='http://sourceforge.net/projects/ebook-tools'
+source=('https://downloads.sourceforge.net/project/ebook-tools/ebook-tools/0.2.2/ebook-tools-0.2.2.tar.g')
+sha256=(cbc35996e911144fa62925366ad6a6212d6af2588f1e39075954973bbee627ae)
+depends=(  )
+build_depends=( libxml2 cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib ; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

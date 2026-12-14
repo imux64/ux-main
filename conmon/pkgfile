@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='conmon'
-version='metadata-only'
-description='CRUX contrib port catalog entry (conmon). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/conmon/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=conmon
+version=2.2.1
+description='OCI container runtime monito'
+url='https://github.com/containers/conmo'
+source=('https://github.com/containers/conmon/archive/v2.2.1.tar.g')
+sha256=(814fb5979a3a4b8576b1f901e606b482bebb41cb7e57926e6d5765ee786b96d3)
+depends=(  )
+build_depends=( make )
+build() { make -j"${MAKEJOBS:-1}"; make DESTDIR="$PKG" prefix=/usr install; }

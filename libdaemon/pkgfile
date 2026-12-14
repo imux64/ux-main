@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libdaemon'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libdaemon). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libdaemon/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libdaemon
+version=0.14
+description='Lightweight C library that eases the writing of UNIX daemon'
+url='http://0pointer.de/lennart/projects/$pkgnam'
+source=('http://pkgs.fedoraproject.org/repo/pkgs/libdaemon/libdaemon-0.14.tar.gz/509dc27107c21bcd9fbf2f95f5669563/libdaemon-0.14.tar.g')
+sha256=(fd23eb5f6f986dcc7e708307355ba3289abe03cc381fc47a80bca4a50aa6b834)
+depends=(  )
+build_depends=( make )
+configure_args=( '--disable-static' '--disable-lyn' )

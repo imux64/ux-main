@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='cairomm'
-version='metadata-only'
-description='CRUX contrib port catalog entry (cairomm). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/cairomm/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=cairomm
+version=1.14.6
+description='C++ bindings to Cairo vector graphics librar'
+url='https://www.cairographics.org/cairomm'
+source=('https://cairographics.org/releases/cairomm-1.14.6.tar.x')
+sha256=(7e0d5c7f29175d573a03ab5c45aef63f48dd91a5caf335a404cd763e4b7cea4a)
+depends=( cairo )
+build_depends=( fontconfig libpng libxrender meson ninja pkgconf )
+build() { meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload '-Dbuild-examples=fals'; meson compile -C build; DESTDIR="$PKG" meson install -C build; }

@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libtpms'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libtpms). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libtpms/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libtpms
+version=0.10.2
+description='Software emulation of a Trusted Platform Module (TPM 1.2 and TPM 2.0'
+url='https://github.com/stefanberger/libtpm'
+source=('https://github.com/stefanberger/libtpms/archive/refs/tags/v0.10.2.tar.g')
+sha256=(edac03680f8a4a1c5c1d609a10e3f41e1a129e38ff5158f0c8deaedc719fb127)
+depends=(  )
+build_depends=( libtool automake make )

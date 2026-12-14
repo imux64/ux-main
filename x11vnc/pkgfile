@@ -1,9 +1,9 @@
-# Catalog source: Debian package database
-name='x11vnc'
-version='metadata-only'
-description='Debian package: VNC server to allow remote access to an existing X session. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=x11vnc&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=x11vnc
+version=0.9.17
+description='VNC server for real X display'
+url='http://www.karlrunge.com/x11vnc'
+source=('https://github.com/LibVNC/x11vnc/archive/0.9.17.tar.g')
+sha256=(3ab47c042bc1c33f00c7e9273ab674665b85ab10592a8e0425589fe7f3eb1a69)
+depends=(  )
+build_depends=( libxdamage libxinerama libxrandr libxtst libjpeg-turbo openssl zlib automake libtool make )

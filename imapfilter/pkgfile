@@ -1,9 +1,13 @@
-# Catalog source: CRUX contrib PortDB
-name='imapfilter'
-version='metadata-only'
-description='CRUX contrib port catalog entry (imapfilter). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/imapfilter/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=imapfilter
+version=2.8.3
+description='Mail filtering utility'
+url='https://github.com/lefcha/imapfilter'
+source=('https://github.com/lefcha/imapfilter/archive/v2.8.3.tar.gz')
+sha256=(a28ee90ac20a996e2fc19cbc36a36c152483085011f3b2ec8dfd913b7a6d9804)
+depends=(  )
+build_depends=( make )
+build() {
+ make -j"${MAKEJOBS:-1}"
+ make DESTDIR="$PKG" prefix=/usr install
+}

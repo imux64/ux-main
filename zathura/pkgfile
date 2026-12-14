@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='zathura'
-version='metadata-only'
-description='CRUX contrib port catalog entry (zathura). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/zathura/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=zathura
+version=2026.10.23
+description='Highly customizable and functional document viewe'
+url='https://pwmt.org/projects/zathura'
+source=('https://pwmt.org/projects/zathura/download/zathura-2026.10.23.tar.x')
+sha256=(29a0931527f63c832f50eeef169d885a5db52a3a9e13b12a3a7beca9aaf63d2d)
+depends=(  )
+build_depends=( girara sqlite file zlib libseccomp gettext desktop-file-utils glib meson ninja pkgconf )
+build() {
+ meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload '-Dsynctex=enable'
+ meson compile -C build
+ DESTDIR="$PKG" meson install -C build
+}

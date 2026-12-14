@@ -1,9 +1,10 @@
-# Catalog source: Debian package database
-name='apt'
-version='metadata-only'
-description='Debian package: commandline package manager. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=apt&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=apt
+version=3.3.2
+description='APT package management tool'
+url='https://salsa.debian.org/apt-team/ap'
+source=('https://salsa.debian.org/apt-team/apt/-/archive/3.3.2/apt-3.3.2.tar.g')
+sha256=(96871dbee05f41adf3a52c6c061b5dda0710486c51c6df8ffdbbc0791efe0423)
+depends=(  )
+build_depends=( gnutls bzip2 libseccomp libgcrypt doxygen libxslt cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DDPKG_DATADIR=/usr/share/dpkg' '-DCURRENT_VENDOR=debian' '-DDOCBOOK_XSL=/usr/share/xsl/docbook'; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

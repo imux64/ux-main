@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='neovim-qt'
-version='metadata-only'
-description='CRUX contrib port catalog entry (neovim-qt). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/neovim-qt/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=neovim-qt
+version=0.2.20
+description='Neovim client library and GUI, in Qt'
+url='https://github.com/equalsraf/neovim-q'
+source=('https://github.com/equalsraf/neovim-qt/archive/v0.2.20.tar.g')
+sha256=(1ba4da6594a22c7fd950876329ca55cc483a37bfc87f586b1226eb34b8f3ce9d)
+depends=(  )
+build_depends=( cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DENABLE_TESTS=OFF' '-DUSE_SYSTEM_MSGPACK=O'; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

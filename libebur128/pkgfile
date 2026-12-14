@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libebur128'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libebur128). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libebur128/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libebur128
+version=1.2.6
+description='Implementation of the EBU R 128 standard for loudness normalisatio'
+url='https://github.com/jiixyj/libebur12'
+source=('https://github.com/jiixyj/libebur128/archive/v1.2.6.tar.g')
+sha256=(baa7fc293a3d4651e244d8022ad03ab797ca3c2ad8442c43199afe8059faa613)
+depends=(  )
+build_depends=( cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DCMAKE_BUILD_TYPE=Non'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}

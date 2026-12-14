@@ -1,9 +1,10 @@
-# Catalog source: Debian package database
-name='gnome-themes-extra'
-version='metadata-only'
-description='Debian package: Adwaita GTK 2 theme — engine. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=gnome-themes-extra&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=gnome-themes-extra
+version=3.28
+description='Extra GNOME theme'
+url='https://gitlab.gnome.org/GNOME/gnome-themes-extr'
+source=('https://download.gnome.org/sources/gnome-themes-extra/3.28/gnome-themes-extra-3.28.tar.x')
+sha256=(7c4ba0bff001f06d8983cfc105adaac42df1d1267a2591798a780bac557a5819)
+depends=(  )
+build_depends=( gettext glib which make )
+configure_args=( 'ac_cv_path_INTLTOOL_UPDATE=/usr/bin/false' 'ac_cv_path_INTLTOOL_MERGE=/usr/bin/false' 'ac_cv_path_INTLTOOL_EXTRACT=/usr/bin/false' 'ac_cv_path_INTLTOOL_PERL=/usr/bin/true' )

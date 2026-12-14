@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libe-book'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libe-book). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libe-book/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libe-book
+version=0.1.4
+description='Import reflowable e-book format'
+url='http://sourceforge.net/projects/libebook'
+source=('https://downloads.sourceforge.net/project/libebook/libe-book-0.1.4/libe-book-0.1.4.tar.x')
+sha256=(104b7e791b6632745898e9b6a0037b7540235771a4d8c3bde2c764466ad912f1)
+depends=(  )
+build_depends=( libxml2 zlib automake libtool gperf doxygen make )
+configure_args=( '--disable-werro' )

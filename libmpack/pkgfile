@@ -1,9 +1,13 @@
-# Catalog source: CRUX contrib PortDB
-name='libmpack'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmpack). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmpack/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libmpack
+version=1.0.5
+description='Simple implementation of msgpack in '
+url='https://github.com/libmpack/libmpac'
+source=('https://github.com/libmpack/libmpack/archive/1.0.5.tar.g')
+sha256=(4ce91395d81ccea97d3ad4cb962f8540d166e59d3e2ddce8a22979b49f108956)
+depends=(  )
+build_depends=( make )
+build() {
+ make -j"${MAKEJOBS:-1}"
+ make DESTDIR="$PKG" prefix=/usr install
+}

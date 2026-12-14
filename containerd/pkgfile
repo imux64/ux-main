@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='containerd'
-version='metadata-only'
-description='CRUX contrib port catalog entry (containerd). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/containerd/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=containerd
+version=2.3.8
+description='Open and reliable container runtim'
+url='https://github.com/containerd/container'
+source=('https://github.com/containerd/containerd/archive/v2.3.8.tar.g')
+sha256=(e57da2563c8cc40134cf0123c1acfa50eac33f564159baef1e0e3603f9280191)
+depends=(  )
+build_depends=( go )
+build() { export CGO_ENABLED=1; install -d "$PKG/usr/bin"; for p in $(go list ./...); do if [ "$(go list -f '{{.Name}}' "$p")" = main ]; then n=${p##*/}; go build -trimpath -ldflags='-s -w' -o "$PKG/usr/bin/$n" "$p"; fi; done; }

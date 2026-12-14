@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='coin-or-osi'
-version='metadata-only'
-description='CRUX contrib port catalog entry (coin-or-osi). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/coin-or-osi/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=coin-or-osi
+version=0.108.12
+description='COIN-OR Open Solver Interfac'
+url='https://github.com/coin-or/Os'
+source=('https://github.com/coin-or/Osi/archive/refs/tags/releases/0.108.12.tar.g')
+sha256=(1d80d0b4275f2e1ceefc6dda66b8616e3a8c8b07a926ef4456db4a0d55249333)
+depends=(  )
+build_depends=( make )

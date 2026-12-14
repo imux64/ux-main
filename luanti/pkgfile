@@ -1,11 +1,14 @@
-# Catalog source: curated upstream project catalog
-# Availability: metadata only; not a Pakger build recipe
-name='luanti'
-version='metadata-only'
-description='Open-source voxel sandbox game engine; catalog metadata only.'
-url='https://www.luanti.org/'
-source=()
-sha256=()
-depends=()
-build_depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=luanti
+version=5.18.1
+description='Voxel game-creation platform with easy modding and game creatio'
+url='https://www.luanti.org'
+source=('https://github.com/luanti-org/luanti/archive/refs/tags/5.18.1.tar.g')
+sha256=(bb471ca0499e890efa482b37dd6d7f81e4c212927fd3939a598831ba50368b62)
+depends=( desktop-file-utils )
+build_depends=( freetype gmp libjpeg-turbo libvorbis libzip sqlite sdl2 cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DBUILD_SERVER=TRU'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}

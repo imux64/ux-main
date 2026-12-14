@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libmwaw'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmwaw). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmwaw/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libmwaw
+version=0.3.23
+description='Import library for legacy Mac document'
+url='https://sourceforge.net/projects/libmwaw'
+source=('https://downloads.sourceforge.net/libmwaw/libmwaw/libmwaw-0.3.23/libmwaw-0.3.23.tar.x')
+sha256=(ac3590f691a2904eb8c7dc8b757b8a29f125f592449e421459ae8fa928b399eb)
+depends=(  )
+build_depends=( zlib make )
+configure_args=( '--disable-werro' )

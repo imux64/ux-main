@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='pugixml'
-version='metadata-only'
-description='CRUX contrib port catalog entry (pugixml). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/pugixml/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=pugixml
+version=1.14
+description='Light-weight, simple and fast XML parser for C++ with XPath suppor'
+url='https://pugixml.org'
+source=('https://github.com/zeux/pugixml/releases/download/v1.14/pugixml-1.14.tar.g')
+sha256=(2f10e276870c64b1db6809050a75e11a897a8d7456c4be5c6b2e35a11168a015)
+depends=(  )
+build_depends=( cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DBUILD_SHARED_LIBS=O'; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

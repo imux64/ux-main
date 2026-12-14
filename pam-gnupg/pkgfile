@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='pam-gnupg'
-version='metadata-only'
-description='CRUX contrib port catalog entry (pam-gnupg). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/pam-gnupg/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=pam-gnupg
+version=0.4
+description='PAM module to unlock GPG agen'
+url='https://github.com/cruegge/pam-gnup'
+source=('https://github.com/cruegge/pam-gnupg/archive/v0.4.tar.g')
+sha256=(d7d266ffaa493fee087d373d70ae5f25a8afb145bc9b7c3cc60b7a448dd65756)
+depends=( gnupg )
+build_depends=( automake libtool make )
+configure_args=( '--with-moduledir=/usr/lib/securit' )

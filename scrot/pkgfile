@@ -1,9 +1,9 @@
-# Catalog source: Debian package database
-name='scrot'
-version='metadata-only'
-description='Debian package: command line screen capture utility. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=scrot&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=scrot
+version=2.0.0
+description='Simple command-line screenshot utility for '
+url='https://github.com/resurrecting-open-source-projects/scro'
+source=('https://github.com/resurrecting-open-source-projects/scrot/archive/2.0.0.tar.g')
+sha256=(c6e8f9d5be22e47c137d3e2d9e6be4617a3f569cf549f7f492a21ee82f30fa7f)
+depends=(  )
+build_depends=( libxcomposite libxcursor imlib2 libxrandr libmd automake make )

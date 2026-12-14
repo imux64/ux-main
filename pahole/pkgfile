@@ -1,9 +1,10 @@
-# Catalog source: Debian package database
-name='pahole'
-version='metadata-only'
-description='Debian package: set of advanced DWARF utilities. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=pahole&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=pahole
+version=1.32
+description='Various DWARF util'
+url='http://git.kernel.org/?p=devel/pahole/pahole.git;a=summar'
+source=('https://fedorapeople.org/~acme/dwarves/dwarves-1.32.tar.x')
+sha256=(319cbf319e9fc92065a5407ce47eb868d73566f3d4840a56832734e4579df947)
+depends=(  )
+build_depends=( cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-D__LIB=li'; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

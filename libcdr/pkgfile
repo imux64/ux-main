@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libcdr'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libcdr). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libcdr/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libcdr
+version=0.1.9
+description='Corel Draw file format importer librar'
+url='https://wiki.documentfoundation.org/DLP/Libraries/libcd'
+source=('http://dev-www.libreoffice.org/src/libcdr/libcdr-0.1.9.tar.x')
+sha256=(f7bb6abdd7f226820f288a93dd8d07759833c0250d9e202af90f9b312c4665a3)
+depends=(  )
+build_depends=( lcms2 zlib make )
+configure_args=( '--disable-debu' )

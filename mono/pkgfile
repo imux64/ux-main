@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='mono'
-version='metadata-only'
-description='CRUX contrib port catalog entry (mono). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/mono/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=mono
+version=6.14.0
+description='Free implementation of the .NET platform including runtime and compile'
+url='https://gitlab.winehq.org/mono/mon'
+source=('https://dl.winehq.org/mono/sources/mono/mono-6.14.0.tar.x')
+sha256=(6dd64b3900f5e5d5f55016d89ccf7635c8739cbb33cdb81c1c3b61622e91d510)
+depends=( ca-certificates )
+build_depends=( zlib libx11 perl python3 cmake which make )
+configure_args=( '--disable-system-ao' )

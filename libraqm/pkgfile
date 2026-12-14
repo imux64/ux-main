@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libraqm'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libraqm). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libraqm/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libraqm
+version=0.11.0
+description='Library for complex text layou'
+url='https://github.com/HOST-Oman/libraq'
+source=('https://github.com/HOST-Oman/libraqm/archive/refs/tags/v0.11.0.tar.g')
+sha256=(2ba3521d3f24e9696185a67a16f1a9643429d6c897d89d83dfb2aad3a398732a)
+depends=(  )
+build_depends=( harfbuzz meson ninja pkgconf )
+build() {
+ meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload '-Ddocs=true' '-Db_ndebug=fals'
+ meson compile -C build
+ DESTDIR="$PKG" meson install -C build
+}

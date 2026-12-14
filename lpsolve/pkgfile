@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='lpsolve'
-version='metadata-only'
-description='CRUX contrib port catalog entry (lpsolve). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/lpsolve/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=lpsolve
+version=5.5.2.11
+description='Mixed Integer Linear Programming (MILP) solve'
+url='http://sourceforge.net/projects/lpsolv'
+source=('https://downloads.sourceforge.net/lpsolve/lp_solve_5.5.2.11_source.tar.g')
+sha256=(6d4abff5cc6aaa933ae8e6c17a226df0fc0b671c438f69715d41d09fe81f902f)
+depends=(  )
+build_depends=( make )

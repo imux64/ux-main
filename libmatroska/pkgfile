@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libmatroska'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmatroska). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmatroska/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libmatroska
+version=1.7.2
+description='Extensible open standard Audio/Video container forma'
+url='https://www.matroska.org/downloads/libraries.htm'
+source=('https://github.com/Matroska-Org/libmatroska/archive/refs/tags/release-1.7.2.tar.g')
+sha256=(ef1104f1d77971ac95a33ae6184656fc5ddb51232ca542c31c31daaa493fe204)
+depends=(  )
+build_depends=( cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DBUILD_SHARED_LIBS=O'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}

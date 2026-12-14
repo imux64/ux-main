@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='potrace'
-version='metadata-only'
-description='CRUX contrib port catalog entry (potrace). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/potrace/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=potrace
+version=1.16
+description='Transforming bitmaps into vector graphic'
+url='http://potrace.sourceforge.ne'
+source=('https://downloads.sourceforge.net/potrace/potrace-1.16.tar.g')
+sha256=(be8248a17dedd6ccbaab2fcc45835bb0502d062e40fbded3bc56028ce5eb7acc)
+depends=(  )
+build_depends=( make )
+configure_args=( '--with-libpotrac' )

@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='liborcus'
-version='metadata-only'
-description='CRUX contrib port catalog entry (liborcus). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/liborcus/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=liborcus
+version=0.21.0
+description='Library for processing spreadsheet document'
+url='https://gitlab.com/orcus/orcu'
+source=('https://gitlab.com/api/v4/projects/orcus%2Forcus/packages/generic/source/0.21.0/liborcus-0.21.0.tar.x')
+sha256=(1c6e473d6b8a63d61d0e6874a1762d6f0e0e78338d763e48ac93126ecde19b37)
+depends=(  )
+build_depends=( zlib python make )

@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libsoxr'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libsoxr). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libsoxr/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libsoxr
+version=0.1.3
+description='SoX resampler librar'
+url='http://sourceforge.net/p/soxr/wiki/Home'
+source=('https://downloads.sourceforge.net/soxr/soxr-0.1.3-Source.tar.x')
+sha256=(b111c15fdc8c029989330ff559184198c161100a59312f5dc19ddeb9b5a15889)
+depends=(  )
+build_depends=( cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DBUILD_EXAMPLES=OFF' '-DBUILD_SHARED_LIBS=ON' '-DVISIBILITY_HIDDEN=ON' '-DWITH_AVFFT=ON' '-DWITH_DOUBLE_PRECISION=ON' '-DWITH_LSR_BINDINGS=ON' '-DWITH_OPENMP=ON' '-DWITH_PFFFT=ON'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}

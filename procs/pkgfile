@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='procs'
-version='metadata-only'
-description='CRUX contrib port catalog entry (procs). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/procs/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=procs
+version=0.14.10
+description='Modern replacement for ps written in Rus'
+url='https://github.com/dalance/proc'
+source=('https://github.com/dalance/procs/archive/refs/tags/v0.14.10.tar.g')
+sha256=(7b287ac253fd1d202b0ea6a9a8ba2ed97598cf8e7dfd539bd40e382c6dc6d350)
+depends=(  )
+build_depends=( rust )
+build() { cargo build --release --locked; install -d "$PKG/usr/bin"; for bin in target/release/*; do [ -f "$bin" ] && [ -x "$bin" ] && install -m755 "$bin" "$PKG/usr/bin/"; done; }

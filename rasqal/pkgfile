@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='rasqal'
-version='metadata-only'
-description='CRUX contrib port catalog entry (rasqal). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/rasqal/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=rasqal
+version=0.9.33
+description='RDF Query Librar'
+url='https://librdf.org/rasqa'
+source=('https://librdf.org/dist/source/rasqal-0.9.33.tar.g')
+sha256=(6924c9ac6570bd241a9669f83b467c728a322470bf34f4b2da4f69492ccfd97c)
+depends=(  )
+build_depends=( mpfr make )
+configure_args=( '--disable-static' '--enable-releas' )

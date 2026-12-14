@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='neatvnc'
-version='metadata-only'
-description='CRUX contrib port catalog entry (neatvnc). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/neatvnc/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=neatvnc
+version=0.9.5
+description='Liberally licensed VNC server librar'
+url='https://github.com/any1/neatvn'
+source=('https://github.com/any1/neatvnc/archive/v0.9.5.tar.g')
+sha256=(8150a30bfbd350b046680650b52afcce5ae44d328cb396fb571c6f9b99811357)
+depends=(  )
+build_depends=( aml pixman zlib gnutls meson ninja pkgconf )
+build() { meson setup build --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload ; meson compile -C build; DESTDIR="$PKG" meson install -C build; }

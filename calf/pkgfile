@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='calf'
-version='metadata-only'
-description='CRUX contrib port catalog entry (calf). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/calf/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=calf
+version=0.90.3
+description='LV2/DSSI/LADSPA plug-ins suite and standalone JACK hos'
+url='https://calf-studio-gear.or'
+source=('https://github.com/calf-studio-gear/calf/archive/0.90.3.tar.g')
+sha256=(8781cbd1a81dec59b5923a23141ab2ca74e0e724389e15ffcf3820ace138a46c)
+depends=( desktop-file-utils )
+build_depends=( expat glib cairo fftw automake libtool make )
+configure_args=( '--enable-experimenta' )

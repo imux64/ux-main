@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libzmf'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libzmf). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libzmf/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libzmf
+version=0.0.2
+description='Zoner Callisto/Draw import librar'
+url='https://wiki.documentfoundation.org/DLP/Libraries/libzm'
+source=('https://dev-www.libreoffice.org/src/libzmf/libzmf-0.0.2.tar.x')
+sha256=(27051a30cb057fdb5d5de65a1f165c7153dc76e27fe62251cbb86639eb2caf22)
+depends=(  )
+build_depends=( libpng librevenge zlib make )
+configure_args=( '--without-docs' '--disable-werro' )

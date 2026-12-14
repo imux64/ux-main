@@ -1,9 +1,9 @@
-# Catalog source: Debian package database
-name='libxfont2'
-version='metadata-only'
-description='Debian package: X11 font rasterisation library. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=libxfont2&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libxfont2
+version=2.0.10
+description='X font 2 Librar'
+url='http://xorg.freedesktop.org'
+source=('https://www.x.org/releases/individual/lib/libXfont2-2.0.10.tar.x')
+sha256=(cef1f4ad9cd69f439bb1ac484bdc8f9d7f8e70215b92d8ca86b96e31513e5f9c)
+depends=(  )
+build_depends=( xorgproto xtrans freetype make )

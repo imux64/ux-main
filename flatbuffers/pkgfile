@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='flatbuffers'
-version='metadata-only'
-description='CRUX contrib port catalog entry (flatbuffers). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/flatbuffers/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=flatbuffers
+version=1.12.0
+description='Memory efficient serialization librar'
+url='https://google.github.io/flatbuffers'
+source=('https://github.com/google/flatbuffers/archive/v1.12.0.tar.g')
+sha256=(62f2223fb9181d1d6338451375628975775f7522185266cd5296571ac152bc45)
+depends=(  )
+build_depends=( cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib ; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

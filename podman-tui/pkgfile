@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='podman-tui'
-version='metadata-only'
-description='CRUX contrib port catalog entry (podman-tui). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/podman-tui/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=podman-tui
+version=2.0.0
+description='Podman Terminal User Interfac'
+url='https://github.com/containers/podman-tu'
+source=('https://github.com/containers/podman-tui/archive/refs/tags/v2.0.0.tar.g')
+sha256=(32c8ffced718cda2d5b4bcedddb71299aaa035f035de6886100ab0f6469ca3dd)
+depends=(  )
+build_depends=( libseccomp go )
+build() { export CGO_ENABLED=1; install -d "$PKG/usr/bin"; for p in $(go list ./...); do if [ "$(go list -f '{{.Name}}' "$p")" = main ]; then n=${p##*/}; go build -trimpath -ldflags='-s -w' -o "$PKG/usr/bin/$n" "$p"; fi; done; }

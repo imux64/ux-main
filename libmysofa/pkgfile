@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='libmysofa'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmysofa). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmysofa/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libmysofa
+version=1.3.2
+description='Reader for AES SOFA files to get better HRTF'
+url='https://github.com/hoene/libmysof'
+source=('https://github.com/hoene/libmysofa/archive/v1.3.2.tar.g')
+sha256=(6c5224562895977e87698a64cb7031361803d136057bba35ed4979b69ab4ba76)
+depends=(  )
+build_depends=( cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DBUILD_TESTS=OF'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}

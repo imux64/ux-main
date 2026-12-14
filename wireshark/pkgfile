@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='wireshark'
-version='metadata-only'
-description='CRUX contrib port catalog entry (wireshark). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/wireshark/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=wireshark
+version=4.6.9
+description='Network protocol analyze'
+url='https://www.wireshark.or'
+source=('https://www.wireshark.org/download/src/all-versions/wireshark-4.6.9.tar.x')
+sha256=(d062d416a1ab3a49975aafe3a671c882dde0562ccd71b078808ceb59d465fc0f)
+depends=(  )
+build_depends=( libpcap zlib gnutls libgcrypt libcap c-ares libnl3 tiff libxml2 nghttp2 opus brotli speexdsp pcre2 flex gettext perl libxslt cmake ninja make )
+build() {
+ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DHAVE_C99_VSNPRINTF=O'
+ cmake --build build --parallel "${MAKEJOBS:-1}"
+ DESTDIR="$PKG" cmake --install build
+}
