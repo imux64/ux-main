@@ -1,0 +1,16 @@
+# Native IMUX source recipe for libdvdread
+name=libdvdread
+version=7.1.1
+description="DVD access library"
+url="https://www.videolan.org/developers/libdvdnav.html"
+source=(https://get.videolan.org/libdvdread/$version/libdvdread-$version.tar.xz)
+sha256=(a0d47876548bec806774bbf8dbf20bb19ba139464383156b32eb8e59915b90a9)
+depends=()
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release \
+        -Dlibdvdcss=disabled -Ddefault_library=shared
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

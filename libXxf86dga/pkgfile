@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXxf86dga
+name=libXxf86dga
+version=1.1.6
+description="XFree86 Direct Graphics Access extension library"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/lib/libXxf86dga-$version.tar.xz)
+sha256=(be44427579808fe3a217d59f51cae756a26913eb6e4c8738ccab65ff56d7980f)
+depends=(libX11 libXext)
+build_depends=(make pkgconf xorgproto libXext)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-malloc0returnsnull
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

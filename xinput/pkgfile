@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xinput
+name=xinput
+version=1.6.4
+description="Utility to configure and test X input devices"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xinput-$version.tar.gz)
+sha256=(64e25434af1309ed0abca1ebebd035f7631bb0bc1bfac5decefe9aa98ccaf611)
+depends=(libXext libXi libXrandr libXinerama)
+build_depends=(make pkgconf libXext libXi libXrandr libXinerama)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for wireless-regdb
+name=wireless-regdb
+version=2026.09.03
+description="Regulatory database used by Linux wireless drivers"
+url="https://wireless.wiki.kernel.org/en/developers/regulatory/wireless-regdb"
+source=(https://www.kernel.org/pub/software/network/wireless-regdb/wireless-regdb-$version.tar.xz)
+sha256=(b22e0901227b820cd1c280abe681a15b773a5103a5e10dc442e94ebb34cbf58d)
+depends=()
+build_depends=(make)
+
+build() {
+    sed -i 's/[.]5[.]gz/.5/g' Makefile
+    sed -i 's/[.]gz//' regulatory.db.5
+    make install DESTDIR="$PKG" MANDIR=usr/share/man FIRMWARE_PATH=usr/lib/firmware
+}

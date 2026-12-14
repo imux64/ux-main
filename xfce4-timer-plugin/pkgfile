@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Xfce timer plugin
+name=xfce4-timer-plugin
+version=1.8.0
+description="Timer plugin for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-timer-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-timer-plugin/1.8/xfce4-timer-plugin-$version.tar.xz)
+sha256=(1d3ac3aa2c4345400c025642778e7643aab41047622baf9cdc00bbac78e89f99)
+depends=(xfce4-panel gtk3 glib libxfce4ui libxfce4util)
+build_depends=(meson ninja pkgconf gettext xfce4-panel gtk3 glib libxfce4ui libxfce4util)
+
+build() {
+    meson setup build --prefix=/usr --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

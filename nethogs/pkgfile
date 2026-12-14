@@ -1,0 +1,14 @@
+# Native IMUX source recipe for nethogs
+name=nethogs
+version=0.8.8
+description="Per-process network bandwidth monitor"
+url="https://github.com/raboof/nethogs"
+source=(https://github.com/raboof/nethogs/archive/v$version.tar.gz)
+sha256=(111ade20cc545e8dfd7ce4e293bd6b31cd1678a989b6a730bd2fa2acc6254818)
+depends=(libpcap ncurses)
+build_depends=(make gcc libpcap ncurses)
+
+build() {
+    make -C src -f MakeApp.mk nethogs VERSION=$version PREFIX=/usr
+    make -C src -f MakeApp.mk nethogs DESTDIR="$PKG" VERSION=$version PREFIX=/usr install
+}

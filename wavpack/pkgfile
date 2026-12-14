@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='wavpack'
-version='metadata-only'
-description='CRUX contrib port catalog entry (wavpack). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/wavpack/'
-source=()
-sha256=()
+# Native IMUX source recipe for WavPack
+name=wavpack
+version=5.9.0
+description="Hybrid lossless audio compression"
+url="https://www.wavpack.com/"
+source=(https://www.wavpack.com/wavpack-$version.tar.bz2)
+sha256=(b0038f515d322042aaa6bd352d437729c6f5f904363cc85bbc9b0d8bd4a81927)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --enable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

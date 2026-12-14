@@ -1,0 +1,14 @@
+# Native IMUX source recipe for dcron
+name=dcron
+version=4.6
+description="Dillon's lightweight cron daemon"
+url="https://github.com/ptchinster/dcron"
+source=(https://github.com/ptchinster/dcron/archive/refs/tags/v$version.tar.gz)
+sha256=(d1dced1554213225f5ca333ebc5eab96ab80fa30800d9420782d5dfa6e2a15e7)
+depends=()
+build_depends=(make)
+
+build() {
+    make -j"${MAKEJOBS:-1}" PREFIX=/usr
+    make DESTDIR="$PKG" PREFIX=/usr install
+}

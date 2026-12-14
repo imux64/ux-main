@@ -1,0 +1,16 @@
+# Native IMUX source recipe for libsidplayfp
+name=libsidplayfp
+version=3.1.2
+description="Library for playing Commodore 64 SID music"
+url="https://github.com/libsidplayfp/libsidplayfp"
+source=(https://github.com/libsidplayfp/libsidplayfp/releases/download/v$version/libsidplayfp-$version.tar.gz)
+sha256=(6d16c20e523ac4d3e385531dafe247a830b59bcb4eb73a557f15cf4e7ae6da84)
+depends=()
+build_depends=(autoconf make)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

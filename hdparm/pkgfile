@@ -1,0 +1,15 @@
+# Native IMUX source recipe for hdparm
+name=hdparm
+version=9.65
+description="Utility to access and tune ATA/SATA device parameters"
+url="https://sourceforge.net/projects/hdparm/"
+source=(https://downloads.sourceforge.net/project/hdparm/hdparm-$version.tar.gz)
+sha256=(d14929f910d060932e717e9382425d47c2e7144235a53713d55a94f7de535a4b)
+depends=()
+build_depends=(make)
+
+build() {
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" CFLAGS="${CFLAGS:-}"
+    install -Dm755 hdparm "$PKG/usr/bin/hdparm"
+    install -Dm644 hdparm.8 "$PKG/usr/share/man/man8/hdparm.8"
+}

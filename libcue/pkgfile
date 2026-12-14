@@ -1,0 +1,19 @@
+# Native IMUX source recipe for libcue
+name=libcue
+version=2.3.0
+description="CUE sheet parser library"
+url="https://github.com/lipnitsk/libcue"
+source=(https://github.com/lipnitsk/libcue/archive/v$version.tar.gz)
+sha256=(cc1b3a65c60bd88b77a1ddd1574042d83cf7cc32b85fe9481c99613359eb7cfe)
+depends=()
+build_depends=(cmake bison flex)
+
+build() {
+    cmake -S . -B build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DBUILD_SHARED_LIBS=ON
+    cmake --build build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

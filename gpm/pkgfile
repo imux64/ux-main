@@ -1,0 +1,16 @@
+# Native IMUX source recipe for GPM
+name=gpm
+version=1.20.7
+description="Mouse server for the Linux console and xterm"
+url="https://www.nico.schottelius.org/software/gpm/"
+source=(https://www.nico.schottelius.org/software/gpm/archives/gpm-$version.tar.lzma)
+sha256=(a955053b36556ffa7c628ce18fd6de7d625966573fa412fb08869533d8f7385c)
+depends=(ncurses)
+build_depends=(autoconf automake libtool flex texinfo make ncurses)
+
+build() {
+    CFLAGS="${CFLAGS:-} -fcommon" ./autogen.sh
+    ./configure --prefix=/usr --sysconfdir=/etc
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

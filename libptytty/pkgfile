@@ -1,0 +1,20 @@
+# Native IMUX source recipe for libptytty
+name=libptytty
+version=2.0
+description="Library for pseudo-terminal, tty and login accounting support"
+url="http://software.schmorp.de/pkg/libptytty.html"
+source=(http://dist.schmorp.de/libptytty/libptytty-$version.tar.gz)
+sha256=(8033ed3aadf28759660d4f11f2d7b030acf2a6890cb0f7926fb0cfa6739d31f7)
+depends=()
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DTTY_GID_SUPPORT_EXITCODE=1 \
+        -DTTY_GID_SUPPORT_EXITCODE__TRYRUN_OUTPUT=
+    cmake --build build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

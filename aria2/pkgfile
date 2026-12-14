@@ -1,0 +1,21 @@
+# Native IMUX source recipe for aria2
+name=aria2
+version=1.37.0
+description="Multi-protocol and multi-source command-line downloader"
+url="https://aria2.github.io/"
+source=(https://github.com/aria2/aria2/releases/download/release-$version/aria2-$version.tar.xz)
+sha256=(60a420ad7085eb616cb6e2bdf0a7206d68ff3d37fb5a956dc44242eb2f79b66b)
+depends=(c-ares expat gmp openssl sqlite zlib)
+build_depends=(make pkgconf c-ares expat gmp openssl sqlite zlib)
+
+build() {
+    ./configure --prefix=/usr \
+        --with-openssl \
+        --with-libexpat \
+        --without-gnutls \
+        --disable-nls \
+        --with-ca-bundle=/etc/ssl/certs/ca-certificates.crt \
+        --enable-libaria2
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

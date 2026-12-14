@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xset
+name=xset
+version=1.2.6
+description="X11 user preferences utility"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xset-$version.tar.xz)
+sha256=(623837349ea887bc003f01ee2e4b6b8ddd9c2774f632c6d70eead1b56306b695)
+depends=(libXmu libXext)
+build_depends=(make pkgconf libXmu libXext)
+
+build() {
+    ./configure --prefix=/usr --with-xf86misc
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

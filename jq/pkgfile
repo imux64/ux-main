@@ -1,9 +1,17 @@
-# pkgfile for jq
+# Native IMUX source recipe for jq
 name=jq
-version=1.7.1
-description="Lightweight command-line JSON processor"
+version=1.8.2
+description="Command-line JSON processor"
 url="https://jqlang.github.io/jq/"
 source=(https://github.com/jqlang/jq/releases/download/jq-$version/jq-$version.tar.gz)
-# sha256=(...)   # pin this after the first download, pakger prints the hash
-depends=()
-configure_args=(--with-oniguruma=builtin --disable-docs --disable-static)
+sha256=(71b8d6e8f5fe81f6c6d0d110e3892251f6ce76ed095abd315e26e6e1193af3af)
+depends=(oniguruma)
+build_depends=(make oniguruma)
+
+build() {
+    printf 'echo %s\n' "$version" > scripts/version
+    CFLAGS="${CFLAGS:-} -D_LARGE_FILE_SOURCE=1 -D_FILE_OFFSET_BITS=64" \
+        ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

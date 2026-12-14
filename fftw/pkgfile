@@ -1,0 +1,15 @@
+# Native IMUX source recipe for FFTW
+name=fftw
+version=3.3.11
+description="Library for computing the discrete Fourier transform"
+url="https://www.fftw.org/"
+source=(https://www.fftw.org/fftw-$version.tar.gz)
+sha256=(5630c24cdeb33b131612f7eb4b1a9934234754f9f388ff8617458d0be6f239a1)
+depends=()
+build_depends=(make perl)
+
+build() {
+    ./configure --prefix=/usr --enable-shared --enable-threads
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

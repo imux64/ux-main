@@ -1,9 +1,23 @@
-# Catalog source: CRUX contrib PortDB
-name='libnotify'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libnotify). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libnotify/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for libnotify
+name=libnotify
+version=0.8.9
+description="Desktop notification library"
+url="https://gitlab.gnome.org/GNOME/libnotify"
+source=(https://gitlab.gnome.org/GNOME/libnotify/-/archive/$version/libnotify-$version.tar.gz)
+sha256=(6ee0fcaa5e41e10c2c54d470c80748b9bf0e7e669ab7280a8d97a82adeef6017)
+depends=(glib gdk-pixbuf)
+build_depends=(meson ninja pkgconf gettext glib gdk-pixbuf libpng)
+
+build() {
+    meson setup build \
+        --prefix=/usr \
+        --libdir=lib \
+        --buildtype=release \
+        -Dtests=false \
+        -Dintrospection=disabled \
+        -Dman=false \
+        -Dgtk_doc=false \
+        -Ddocbook_docs=disabled
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

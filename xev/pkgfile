@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xev
+name=xev
+version=1.2.7
+description="Display X server events"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xev-$version.tar.xz)
+sha256=(95167895924de58e34b1013b2b0c8476e90d0888c6c39e7ae9bc35e3a19dba04)
+depends=(libX11 libXrandr)
+build_depends=(make pkgconf libX11 libXrandr)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

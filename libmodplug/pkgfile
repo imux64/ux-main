@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='libmodplug'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmodplug). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmodplug/'
-source=()
-sha256=()
+# Native IMUX source recipe for libmodplug
+name=libmodplug
+version=0.8.9.2
+description="MOD music playback library"
+url="http://modplug-xmms.sourceforge.net/"
+source=(https://downloads.sourceforge.net/project/modplug-xmms/libmodplug-$version.tar.gz)
+sha256=(e4d9cb46da78a639d6eadb4ff3ab955f68c3099579b5310af64b37091e28957e)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --enable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

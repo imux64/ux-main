@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xclock
+name=xclock
+version=1.2.1
+description="Analog and digital clock for X11"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xclock-$version.tar.xz)
+sha256=(e326cac20f7ad2af5412b9c4b70b1c3d392e08cd3cc6246e0a77b7c3935a4851)
+depends=(libXmu libXaw libxkbfile libXft)
+build_depends=(make pkgconf xorg-util-macros libXmu libXaw libxkbfile libXft)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

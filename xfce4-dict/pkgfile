@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Xfce dictionary
+name=xfce4-dict
+version=0.8.10
+description="Dictionary plugin and standalone application for Xfce"
+url="https://goodies.xfce.org/projects/applications/xfce4-dict"
+source=(https://archive.xfce.org/src/apps/xfce4-dict/0.8/xfce4-dict-$version.tar.xz)
+sha256=(0a0be97fd056a528a1f37c8db05f5385ffc3dc9945b424cdafa05caf5f054b67)
+depends=(xfce4-panel glib gtk3)
+build_depends=(meson ninja pkgconf gettext glib xfce4-panel gtk3)
+
+build() {
+    meson setup build --prefix=/usr --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

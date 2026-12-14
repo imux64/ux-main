@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xedit
+name=xedit
+version=1.2.5
+description="Simple text editor for X11"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xedit-$version.tar.xz)
+sha256=(733460cbf20a9d88e2a482ff1b288f51a97150cff807c7ffb98d2430546c8867)
+depends=(libXaw)
+build_depends=(make pkgconf libXaw)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

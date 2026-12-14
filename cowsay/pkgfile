@@ -1,0 +1,13 @@
+# Native IMUX source recipe for cowsay
+name=cowsay
+version=3.8.4
+description="Configurable speaking and thinking cow"
+url="https://cowsay.diamonds"
+source=(https://github.com/cowsay-org/cowsay/archive/refs/tags/v$version.tar.gz)
+sha256=(c15bc10712835d3a9bcda780dc9453362567bf48d1185905dc7ef2334d79aadd)
+depends=(perl)
+build_depends=(make perl)
+
+build() {
+    make install DESTDIR="$PKG" prefix=/usr
+}

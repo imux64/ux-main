@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xclipboard
+name=xclipboard
+version=1.1.6
+description="X11 clipboard client"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xclipboard-$version.tar.xz)
+sha256=(d7c7a74ed0a4c8983b7dd47301a91c3da48e1027e9338705cad5be8d15c0d1f1)
+depends=(libXaw)
+build_depends=(make pkgconf libXaw)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,23 @@
+# Native IMUX source recipe for hwids
+name=hwids
+version=0.410
+description="Hardware identification databases for PCI, USB and other devices"
+url="https://github.com/vcrhonek/hwdata"
+source=(https://github.com/vcrhonek/hwdata/archive/refs/tags/v$version.tar.gz)
+sha256=(2864b061b179b8ad8cb6a7339ca07678240a183d9cedce8677a4950acaf798e0)
+depends=()
+build_depends=()
+
+build() {
+    install -d "$PKG/usr/share/hwdata" "$PKG/usr/share/pkgconfig"
+    for file in *.ids; do
+        install -m644 "$file" "$PKG/usr/share/hwdata/"
+    done
+    sed \
+        -e 's|@prefix@|/usr|g' \
+        -e 's|@datadir@|/usr/share|g' \
+        -e 's|@pkgdatadir@|/usr/share/hwdata|g' \
+        -e "s|@VERSION@|$version|g" \
+        -e 's|@NAME@|hwdata|g' \
+        hwdata.pc.in > "$PKG/usr/share/pkgconfig/hwdata.pc"
+}

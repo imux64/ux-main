@@ -1,11 +1,15 @@
-# Catalog source: curated upstream project catalog
-# Availability: metadata only; not a Pakger build recipe
-name='xfce4-taskmanager'
-version='metadata-only'
-description='Task manager for Xfce; catalog metadata only.'
-url='https://gitlab.xfce.org/apps/xfce4-taskmanager'
-source=()
-sha256=()
-depends=()
-build_depends=()
-catalog_only=1
+# Native IMUX source recipe for Xfce task manager
+name=xfce4-taskmanager
+version=1.6.0
+description="Task manager for the Xfce desktop"
+url="https://docs.xfce.org/apps/xfce4-taskmanager/start"
+source=(https://archive.xfce.org/src/apps/xfce4-taskmanager/1.6/xfce4-taskmanager-$version.tar.xz)
+sha256=(29bdc7840ab8b9025f6c0e456a83a31090d1c9fd9e26b359baa4a4010cfb0b90)
+depends=(hicolor-icon-theme desktop-file-utils libwnck libXmu gtk3 glib cairo libxfce4ui libxfce4util xfconf libX11)
+build_depends=(meson ninja pkgconf gettext libwnck libXmu gtk3 glib cairo libxfce4ui libxfce4util xfconf libX11)
+
+build() {
+    meson setup build --prefix=/usr --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

@@ -1,0 +1,16 @@
+# Native IMUX source recipe for mksh
+name=mksh
+version=R59c
+description="MirBSD Korn Shell"
+url="https://www.mirbsd.org/mksh.htm"
+source=(https://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-$version.tgz)
+sha256=(77ae1665a337f1c48c61d6b961db3e52119b38e58884d1c89684af31f87bc506)
+depends=()
+build_depends=(make)
+
+build() {
+    sh ./Build.sh -r
+    install -Dm755 mksh "$PKG/usr/bin/mksh"
+    install -Dm644 mksh.1 "$PKG/usr/share/man/man1/mksh.1"
+    install -Dm644 dot.mkshrc "$PKG/etc/skel/.mkshrc"
+}

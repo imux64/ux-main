@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xwininfo
+name=xwininfo
+version=1.1.7
+description="Query information about X windows"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xwininfo-$version.tar.xz)
+sha256=(bee14d594cc86cc59aae1015c1b452a71bf60c304131e2716ca1cf0df733b4ac)
+depends=(libX11)
+build_depends=(make pkgconf libX11)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='nnn'
-version='metadata-only'
-description='CRUX contrib port catalog entry (nnn). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/nnn/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for nnn
+name=nnn
+version=5.3
+description="Fast, minimal terminal file manager"
+url="https://github.com/jarun/nnn"
+source=(https://github.com/jarun/nnn/releases/download/v$version/nnn-v$version.tar.gz)
+sha256=(c626d57d0aaa5effe04a7e8c24ec9000bc3aca012461b821ecd3c81f5131bb6d)
+depends=(ncurses readline)
+build_depends=(make pkgconf ncurses readline)
+
+build() {
+    make -j"${MAKEJOBS:-1}" O_NORL=0 PREFIX=/usr
+    make DESTDIR="$PKG" PREFIX=/usr O_NORL=0 install install-desktop
+    install -d "$PKG/usr/share/nnn"
+    cp -a plugins "$PKG/usr/share/nnn/"
+}

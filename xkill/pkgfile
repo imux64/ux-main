@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xkill
+name=xkill
+version=1.0.7
+description="Kill an X client by its X resource"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/app/xkill-$version.tar.xz)
+sha256=(5ff264bc4eebc0459255a92036dc8dc84b6d48caef8509f88a783beaadea750b)
+depends=(libX11 libXmu)
+build_depends=(make pkgconf libX11 libXmu)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

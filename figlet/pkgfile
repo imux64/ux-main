@@ -1,0 +1,19 @@
+# Native IMUX source recipe for figlet
+name=figlet
+version=2.2.5
+description="Program for making large letters out of ordinary text"
+url="http://www.figlet.org/"
+source=(https://ftp.figlet.org/pub/figlet/program/unix/figlet-$version.tar.gz)
+sha256=(bf88c40fd0f077dab2712f54f8d39ac952e4e9f2e1882f1195be9e5e4257417d)
+depends=()
+build_depends=(make)
+
+build() {
+    sed -i '/DECLS/d' utf8.h
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" LD="${CC:-gcc}" \
+        CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}" prefix=/usr
+    install -Dm755 figlet "$PKG/usr/bin/figlet"
+    install -Dm644 figlet.6 "$PKG/usr/share/man/man6/figlet.6"
+    install -d "$PKG/usr/share/figlet"
+    cp -a fonts "$PKG/usr/share/figlet/"
+}

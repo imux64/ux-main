@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libdvdnav
+name=libdvdnav
+version=7.0.0
+description="Library for navigating DVD menus and playback"
+url="https://www.videolan.org/developers/libdvdnav.html"
+source=(https://get.videolan.org/libdvdnav/$version/libdvdnav-$version.tar.xz)
+sha256=(a2a18f5ad36d133c74bf9106b6445806fa253b09141a46392550394b647b221e)
+depends=(libdvdread)
+build_depends=(meson ninja pkgconf libdvdread)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

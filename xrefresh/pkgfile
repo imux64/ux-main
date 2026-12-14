@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xrefresh
+name=xrefresh
+version=1.1.1
+description="Refresh all or part of an X screen"
+url="https://gitlab.freedesktop.org/xorg/app/xrefresh"
+source=(https://www.x.org/releases/individual/app/xrefresh-$version.tar.gz)
+sha256=(59b685a378e55da7b554199f41b4f5a423ed1d86b4d2dfa2290751aa71b4e2ea)
+depends=(libX11)
+build_depends=(make pkgconf libX11)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

@@ -1,0 +1,16 @@
+# Native IMUX source recipe for rlwrap
+name=rlwrap
+version=0.48
+description="Adds readline editing and history to command-line programs"
+url="https://github.com/hanslub42/rlwrap"
+source=(https://github.com/hanslub42/rlwrap/archive/refs/tags/v$version.tar.gz)
+sha256=(b2721b1c0147aaafc98e6a31d875316ba032ad336bec7f2a8bc538f9e3c6db60)
+depends=(perl readline libptytty)
+build_depends=(autoconf automake make readline libptytty)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

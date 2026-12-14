@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXvMC
+name=libXvMC
+version=1.0.14
+description="XVideo Motion Compensation library"
+url="https://gitlab.freedesktop.org/xorg/lib/libxvmc"
+source=(https://www.x.org/releases/individual/lib/libXvMC-$version.tar.xz)
+sha256=(e4be9eb6b6bafdbbf81f47f7163047215376e45e2dc786d0ea6181c930725ed9)
+depends=(libX11 libXext libXv)
+build_depends=(make pkgconf xorgproto libX11 libXext libXv)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-malloc0returnsnull
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

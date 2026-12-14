@@ -1,0 +1,17 @@
+# Native IMUX source recipe for tcsh
+name=tcsh
+version=6.24.16
+description="Enhanced but compatible Berkeley C shell"
+url="https://www.tcsh.org/"
+source=(https://astron.com/pub/tcsh/tcsh-$version.tar.gz)
+sha256=(4208cf4630fb64d91d81987f854f9570a5a0e8a001a92827def37d0ed8f37364)
+depends=(ncurses)
+build_depends=(automake make ncurses)
+
+build() {
+    sed -i '/define BSDWAIT/d' sh.proc.c
+    make CC_FOR_GETHOST="${CC:-gcc}" CFLAGS="${CFLAGS:-}" gethost
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

@@ -1,9 +1,20 @@
-# Catalog source: CRUX contrib PortDB
-name='cmark'
-version='metadata-only'
-description='CRUX contrib port catalog entry (cmark). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/cmark/'
-source=()
-sha256=()
+# Native IMUX source recipe for cmark
+name=cmark
+version=0.31.1
+description="CommonMark parsing and rendering library and command-line tool"
+url="https://github.com/commonmark/cmark"
+source=(https://github.com/commonmark/cmark/archive/$version.tar.gz)
+sha256=(3da93db5469c30588cfeb283d9d62edfc6ded9eb0edc10a4f5bbfb7d722ea802)
 depends=()
-catalog_only=1
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DBUILD_SHARED_LIBS=ON \
+        -DCMARK_TESTS=OFF
+    cmake --build build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

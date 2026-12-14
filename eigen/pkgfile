@@ -1,9 +1,18 @@
-# Catalog source: CRUX contrib PortDB
-name='eigen'
-version='metadata-only'
-description='CRUX contrib port catalog entry (eigen). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/eigen/'
-source=()
-sha256=()
+# Native IMUX source recipe for Eigen
+name=eigen
+version=3.4.0
+description="C++ template library for linear algebra"
+url="https://eigen.tuxfamily.org/"
+source=(https://gitlab.com/libeigen/eigen/-/archive/$version/eigen-$version.tar.bz2)
+sha256=(b4c198460eba6f28d34894e3a5710998818515104d6e74e5cc331ce31e46e626)
 depends=()
-catalog_only=1
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DEIGEN_BUILD_TESTING=OFF
+    cmake --build build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

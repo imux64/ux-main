@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='libmpdclient'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmpdclient). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmpdclient/'
-source=()
-sha256=()
+# Native IMUX source recipe for libmpdclient
+name=libmpdclient
+version=2.28
+description="Asynchronous API library for interfacing with MPD"
+url="https://www.musicpd.org/libs/libmpdclient/"
+source=(https://www.musicpd.org/download/libmpdclient/2.28/libmpdclient-$version.tar.xz)
+sha256=(3b744c991c2ae9ba80e09a8b73cdbbfe50ef01fa396303757aefe07ccf600d9a)
 depends=()
-catalog_only=1
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

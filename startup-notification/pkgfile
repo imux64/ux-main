@@ -1,20 +1,16 @@
-# Pakger native recipe. Upstream source recipe adapted for Pakger.
-# Source provenance: https://www.freedesktop.org/wiki/Software/startup-notification/
-# Review and pin SHA-256 before using this recipe in a production repository.
+# Native IMUX source recipe for startup-notification
 name=startup-notification
 version=0.12
 description="Startup notification protocol library"
 url="https://www.freedesktop.org/wiki/Software/startup-notification/"
 source=(https://www.freedesktop.org/software/startup-notification/releases/startup-notification-$version.tar.gz)
-depends=(libX11 xorg-libice xorg-libsm)
-build_depends=(autoconf automake libtool make pkgconf)
-build_cwd=auto
+sha256=(3c391f7e930c583095045cd2d10eb73a64f085c7fde9d260f2652c7cb3cfbe4a)
+depends=(libX11 libICE libSM xcb-util)
+build_depends=(make pkgconf libX11 libICE libSM xcb-util)
+
 build() {
-    if [ ! -x ./configure ] && [ -f configure.ac ]; then
-        autoreconf -fi
-    fi
-    ./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
-        --disable-static --disable-nls
-    make
+    ./configure --prefix=/usr --disable-static \
+        lf_cv_sane_realloc=yes lf_cv_sane_malloc=yes
+    make -j"${MAKEJOBS:-1}"
     make DESTDIR="$PKG" install
 }

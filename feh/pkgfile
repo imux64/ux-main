@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='feh'
-version='metadata-only'
-description='CRUX contrib port catalog entry (feh). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/feh/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for feh
+name=feh
+version=3.13.1
+description="Fast and light Imlib2-based image viewer"
+url="https://feh.finalrewind.org"
+source=(https://feh.finalrewind.org/feh-$version.tar.bz2)
+sha256=(785cd3bf51e05f6bb86ab0d649b7ed20e31892eb635bc5a25c963bf934088445)
+depends=(giblib libXinerama libXt curl libexif libjpeg-turbo)
+build_depends=(make pkgconf giblib libXinerama libXt curl libexif libjpeg-turbo)
+
+build() {
+    sed -i 's|doc/feh/examples|examples/feh|' config.mk
+    make -j"${MAKEJOBS:-1}" PREFIX=/usr
+    make DESTDIR="$PKG" PREFIX=/usr install
+}

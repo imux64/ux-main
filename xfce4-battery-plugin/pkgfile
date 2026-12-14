@@ -1,12 +1,15 @@
-# Catalog source: curated upstream project catalog
-# Catalog type: software-package
-# Availability: metadata only; this is not a Pakger build recipe
-name='xfce4-battery-plugin'
-version='metadata-only'
-description='Battery status panel plugin for the Xfce desktop; catalog metadata only.'
-url='https://docs.xfce.org/panel-plugins/xfce4-battery-plugin/start'
-source=()
-sha256=()
-depends=()
-build_depends=()
-catalog_only=1
+# Native IMUX source recipe for Xfce battery plugin
+name=xfce4-battery-plugin
+version=1.2.0
+description="Battery monitor plugin for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-battery-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-battery-plugin/1.2/xfce4-battery-plugin-$version.tar.xz)
+sha256=(1dba8f470d2b12517e7b86d83cd2ebf13eb57ff1a01a4f2d2d156cf5194d97b6)
+depends=(xfce4-panel)
+build_depends=(meson ninja pkgconf gettext xfce4-panel)
+
+build() {
+    meson setup build --prefix=/usr --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libmpcdec
+name=libmpcdec
+version=1.2.6
+description="Portable Musepack audio decoder library"
+url="http://musepack.net/"
+source=(http://files.musepack.net/source/libmpcdec-$version.tar.bz2)
+sha256=(4bd54929a80850754f27b568d7891e1e3e1b8d2f208d371f27d1fda09e6f12a8)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

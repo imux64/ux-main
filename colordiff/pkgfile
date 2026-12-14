@@ -1,0 +1,19 @@
+# Native IMUX source recipe for colordiff
+name=colordiff
+version=1.0.22
+description="Colorizes output of diff"
+url="https://www.colordiff.org/"
+source=(https://www.colordiff.org/colordiff-$version.tar.gz)
+sha256=(93a9f8b83a19cd61d1f7f306f8ddebea8f5ea11f3a4d236ec843ba50cea58dea)
+depends=(perl)
+build_depends=()
+
+build() {
+    install -Dm755 colordiff.pl "$PKG/usr/bin/colordiff"
+    install -Dm755 cdiff.sh "$PKG/usr/bin/cdiff"
+    install -Dm644 colordiff.1 "$PKG/usr/share/man/man1/colordiff.1"
+    install -Dm644 cdiff.1 "$PKG/usr/share/man/man1/cdiff.1"
+    install -Dm644 colordiffrc "$PKG/etc/colordiffrc"
+    install -Dm644 colordiffrc-lightbg "$PKG/etc/colordiffrc-lightbg"
+    install -Dm644 colordiffrc-gitdiff "$PKG/etc/colordiffrc-gitdiff"
+}

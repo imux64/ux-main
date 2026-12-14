@@ -1,9 +1,17 @@
-# Catalog source: CRUX contrib PortDB
-name='libmad'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libmad). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libmad/'
-source=()
-sha256=()
+# Native IMUX source recipe for libmad
+name=libmad
+version=0.15.1b
+description="High-quality MPEG audio decoder library"
+url="http://www.underbit.com/products/mad/"
+source=(https://downloads.sourceforge.net/project/mad/libmad-$version.tar.gz)
+sha256=(bbfac3ed6bfbc2823d3775ebb931087371e142bb0e9bb1bee51a76a6e0078690)
 depends=()
-catalog_only=1
+build_depends=(autoconf automake pkgconf make)
+
+build() {
+    sed -i 's,AM_CONFIG_HEADER,AC_CONFIG_HEADERS,g' configure.ac
+    autoconf
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
