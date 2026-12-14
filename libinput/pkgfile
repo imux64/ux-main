@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libinput
+version=1.31.3
+description="Library for handling Linux input devices"
+url="https://www.freedesktop.org/wiki/Software/libinput"
+source=(https://gitlab.freedesktop.org/libinput/libinput/-/archive/$version/libinput-$version.tar.gz)
+sha256=(b6749bf6f1890f6631c0a70a027c35fec9d2e096a39f720548896e41474a9854)
+depends=(libevdev libwacom mtdev eudev lua)
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Ddebug-gui=false -Dtests=false
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    install -Dm644 COPYING "$PKG/usr/share/licenses/libinput/COPYING"
+}

@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=exiv2
+version=0.28.9
+description="Image metadata manipulation library and command-line tool"
+url="https://exiv2.org"
+source=(https://github.com/Exiv2/exiv2/archive/refs/tags/v$version.tar.gz)
+sha256=(700b76b97695b2fab4ef8c79619c68ae57d09e0c130724791cafbd39e0eb4aef)
+depends=(zlib brotli expat inih)
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DEXIV2_BUILD_SAMPLES=OFF -DEXIV2_BUILD_UNIT_TESTS=OFF -DEXIV2_ENABLE_BMFF=ON
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

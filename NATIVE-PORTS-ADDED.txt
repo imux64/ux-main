@@ -286,3 +286,14 @@ patchutils
 quilt
 ed
 scdoc
+libjodycode
+jdupes
+libidn
+html-xml-utils
+libcaca
+exiv2
+libsndfile
+libsamplerate
+libdrm
+libva
+libinput

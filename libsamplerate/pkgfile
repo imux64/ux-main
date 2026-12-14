@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=libsamplerate
+version=0.2.2
+description="Sample rate conversion library"
+url="https://libsndfile.github.io/libsamplerate/"
+source=(https://github.com/libsndfile/libsamplerate/releases/download/$version/libsamplerate-$version.tar.xz)
+sha256=(3258da280511d24b49d6b08615bbe824d0cacc9842b0e4caf11c52cf2b043893)
+depends=(libsndfile fftw)
+build_depends=(pkgconf make)

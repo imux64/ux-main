@@ -1,0 +1,17 @@
+# Native IMUX Pakger recipe.
+name=libdrm
+version=2.4.134
+description="Userspace interface to kernel DRM services"
+url="https://dri.freedesktop.org/"
+source=(https://gitlab.freedesktop.org/mesa/libdrm/-/archive/libdrm-$version/libdrm-libdrm-$version.tar.gz)
+sha256=(28af861f62e7a2c3a48c5ff2ad4d01cf440a419f7f877de5caa7f73d3afa5367)
+depends=(eudev libpciaccess)
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dudev=true -Dvalgrind=disabled -Dman-pages=disabled -Dinstall-test-programs=false
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    sed -n '3,25p' libsync.h > LICENSE
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/libdrm/LICENSE"
+}

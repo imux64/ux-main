@@ -217,6 +217,7 @@ eudev,native,native-recipes
 evilwm,native,native-recipes
 exfatprogs,native,native-recipes
 exiftool,native,native-recipes
+exiv2,native,native-recipes
 exo,native,native-recipes
 expat,native,native-recipes
 eza,metadata-only,12k-index
@@ -432,6 +433,7 @@ hicolor-icon-theme,native,native-recipes
 highlight,native,native-recipes
 hiredis,native,native-recipes
 hostname,metadata-only,12k-index
+html-xml-utils,native,native-recipes
 htop,native,native-recipes
 http-parser,native,native-recipes
 httpbin,metadata-only,12k-index
@@ -480,6 +482,7 @@ java-wrappers,metadata-only,12k-index
 javascript-common,metadata-only,12k-index
 jbig2dec,native,native-recipes
 jbigkit,native,native-recipes
+jdupes,native,native-recipes
 jo,native,native-recipes
 jpegoptim,native,native-recipes
 jq,native,native-recipes
@@ -616,7 +619,7 @@ libc-bin,metadata-only,12k-index
 libc-dev-bin,metadata-only,12k-index
 libc6,metadata-only,12k-index
 libc6-dev,metadata-only,12k-index
-libcaca,metadata-only,12k-index
+libcaca,native,native-recipes
 libcaca0,metadata-only,12k-index
 libcairo-gobject2,metadata-only,12k-index
 libcairo2,metadata-only,12k-index
@@ -692,6 +695,7 @@ libdisplay-info,native,native-recipes
 libdnnl3.6,metadata-only,12k-index
 libdouble-conversion3,metadata-only,12k-index
 libdpkg-perl,metadata-only,12k-index
+libdrm,native,native-recipes
 libdrm-amdgpu1,metadata-only,12k-index
 libdrm-common,metadata-only,12k-index
 libdrm-intel1,metadata-only,12k-index
@@ -876,6 +880,7 @@ libiconv,native,native-recipes
 libicu-dev,metadata-only,12k-index
 libicu76,metadata-only,12k-index
 libid3tag0,metadata-only,12k-index
+libidn,native,native-recipes
 libidn12,metadata-only,12k-index
 libidn133,metadata-only,12k-index
 libidn2,native,native-recipes
@@ -887,6 +892,7 @@ libimagequant0,metadata-only,12k-index
 libimath-3-1-29t64,metadata-only,12k-index
 libimlib2t64,metadata-only,12k-index
 libinotifytools0,metadata-only,12k-index
+libinput,native,native-recipes
 libinput-bin,metadata-only,12k-index
 libinput10,metadata-only,12k-index
 libinstpatch-1.0-2,metadata-only,12k-index
@@ -903,6 +909,7 @@ libjbig0,metadata-only,12k-index
 libjbig2dec0,metadata-only,12k-index
 libjcommon-java,metadata-only,12k-index
 libjemalloc2,metadata-only,12k-index
+libjodycode,native,native-recipes
 libjpeg-dev,metadata-only,12k-index
 libjpeg-turbo,native,native-recipes
 libjpeg6-turbo,metadata-only,12k-index
@@ -1240,6 +1247,7 @@ librubberband2,metadata-only,12k-index
 libruby,metadata-only,12k-index
 libruby3.3,metadata-only,12k-index
 libsac-java,metadata-only,12k-index
+libsamplerate,native,native-recipes
 libsamplerate0,metadata-only,12k-index
 libsasl2-2,metadata-only,12k-index
 libsasl2-modules-db,metadata-only,12k-index
@@ -1275,6 +1283,7 @@ libsm6,metadata-only,12k-index
 libsmartcols1,metadata-only,12k-index
 libsmbios,native,native-recipes
 libsnappy1v5,metadata-only,12k-index
+libsndfile,native,native-recipes
 libsndfile1,metadata-only,12k-index
 libsodium,native,native-recipes
 libsodium23,metadata-only,12k-index
@@ -1394,6 +1403,7 @@ libuv,native,native-recipes
 libuv1t64,metadata-only,12k-index
 libv4l-0t64,metadata-only,12k-index
 libv4lconvert0t64,metadata-only,12k-index
+libva,native,native-recipes
 libva-drm2,metadata-only,12k-index
 libva-x11-2,metadata-only,12k-index
 libva2,metadata-only,12k-index
