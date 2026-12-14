@@ -245,12 +245,17 @@ flex,native,native-recipes
 fltk,native,native-recipes
 font-adobe-100dpi,native,native-recipes
 font-adobe-75dpi,native,native-recipes
+font-adobe-utopia-type1,native,native-recipes
 font-alias,native,native-recipes
 font-awesome,native,native-recipes
+font-bh-100dpi,native,native-recipes
+font-bh-75dpi,native,native-recipes
+font-bh-lucidatypewriter-100dpi,native,native-recipes
 font-bh-ttf,native,native-recipes
 font-bh-type1,native,native-recipes
 font-cursor-misc,native,native-recipes
 font-daewoo-misc,native,native-recipes
+font-dec-misc,native,native-recipes
 font-firacode,native,native-recipes
 font-ibm-plex-ttf,native,native-recipes
 font-inter,native,native-recipes
@@ -258,6 +263,7 @@ font-isas-misc,native,native-recipes
 font-jis-misc,native,native-recipes
 font-micro-misc,native,native-recipes
 font-misc-misc,native,native-recipes
+font-mutt-misc,native,native-recipes
 font-schumacher-misc,native,native-recipes
 font-sil-charis,native,native-recipes
 font-sony-misc,native,native-recipes
@@ -782,6 +788,7 @@ libgl1-mesa-dri,metadata-only,12k-index
 libglew2.2,metadata-only,12k-index
 libglib2.0-0t64,metadata-only,12k-index
 libglu1-mesa,metadata-only,12k-index
+libglvnd,native,native-recipes
 libglvnd0,metadata-only,12k-index
 libglx-mesa0,metadata-only,12k-index
 libglx0,metadata-only,12k-index
@@ -1088,6 +1095,7 @@ libpaper2,metadata-only,12k-index
 libpathplan4,metadata-only,12k-index
 libpathrs,metadata-only,12k-index
 libpcap,native,native-recipes
+libpciaccess,native,native-recipes
 libpciaccess0,metadata-only,12k-index
 libpcre2-16-0,metadata-only,12k-index
 libpcre2-32-0,metadata-only,12k-index
@@ -1376,6 +1384,7 @@ libv4lconvert0t64,metadata-only,12k-index
 libva-drm2,metadata-only,12k-index
 libva-x11-2,metadata-only,12k-index
 libva2,metadata-only,12k-index
+libvdpau,native,native-recipes
 libvdpau-va-gl1,metadata-only,12k-index
 libvdpau1,metadata-only,12k-index
 libvidstab1.1,metadata-only,12k-index
@@ -1395,6 +1404,7 @@ libvpx,native,native-recipes
 libvpx9,metadata-only,12k-index
 libvterm,metadata-only,12k-index
 libvulkan1,metadata-only,12k-index
+libwacom,native,native-recipes
 libwacom-common,metadata-only,12k-index
 libwacom9,metadata-only,12k-index
 libwavpack1,metadata-only,12k-index

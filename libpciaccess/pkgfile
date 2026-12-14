@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libpciaccess
+version=0.19
+description="X11 PCI Access library"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/lib/libpciaccess-$version.tar.xz)
+sha256=(3c55aa86c82e54a4e3109786f0463530d53b36b6d1cfd14616454f985dd2aa43)
+depends=()
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    install -Dm644 COPYING "$PKG/usr/share/licenses/libpciaccess/COPYING"
+}

@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libvdpau
+version=1.5
+description="Video Decode and Presentation API for UNIX"
+url="https://freedesktop.org/wiki/Software/VDPAU/"
+source=(https://gitlab.freedesktop.org/vdpau/libvdpau/-/archive/$version/libvdpau-$version.tar.gz)
+sha256=(66490802f30426d30ff9e8af35263bbbbaa23b52d0a2d797d06959c3d19638fd)
+depends=(libxext xorgproto)
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    install -Dm644 COPYING "$PKG/usr/share/licenses/libvdpau/COPYING"
+}

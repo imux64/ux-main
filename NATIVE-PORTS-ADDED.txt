@@ -254,3 +254,13 @@ libmtp
 mtdev
 libnftnl
 libxklavier
+libwacom
+libvdpau
+libglvnd
+libpciaccess
+font-dec-misc
+font-bh-100dpi
+font-bh-75dpi
+font-bh-lucidatypewriter-100dpi
+font-mutt-misc
+font-adobe-utopia-type1
