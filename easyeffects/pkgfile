@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='easyeffects'
-version='metadata-only'
-description='CRUX contrib port catalog entry (easyeffects). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/easyeffects/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+# Build function and install layout are maintained for IMUX.
+name=easyeffects
+version=8.3.3
+description='Sound effects for systems using PipeWire'
+url='https://github.com/wwmm/easyeffects'
+source=('https://github.com/wwmm/easyeffects/archive/v8.3.3.tar.gz')
+sha256=(51df28f150d568e6e58886ae3e222dce5f33e8f26bbba95231011747a153407c)
+depends=(  )
+build_depends=( desktop-file-utils gettext cmake ninja make )
+build() {
+  cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib 
+  cmake --build build --parallel "${MAKEJOBS:-1}"
+  DESTDIR="$PKG" cmake --install build
+}
