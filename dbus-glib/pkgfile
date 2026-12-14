@@ -1,0 +1,15 @@
+# Native IMUX source recipe for dbus-glib
+name=dbus-glib
+version=0.112
+description="GLib bindings for D-Bus"
+url="https://www.freedesktop.org/wiki/Software/DBusBindings/"
+source=(https://dbus.freedesktop.org/releases/dbus-glib/dbus-glib-$version.tar.gz)
+sha256=(7d550dccdfcd286e33895501829ed971eeb65c614e73aadb4a08aeef719b143a)
+depends=(dbus glib)
+build_depends=(make pkgconf glib dbus)
+
+build() {
+    ./configure --prefix=/usr --disable-static --disable-bash-completion
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
