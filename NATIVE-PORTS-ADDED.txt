@@ -191,3 +191,10 @@ libxcvt
 fann
 cdb
 tllist
+xbacklight
+xlsfonts
+xvidtune
+wmname
+xmlstarlet
+xmessage
+wmctrl

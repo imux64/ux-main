@@ -12398,7 +12398,8 @@ wireshark,native,native-recipes
 wl-clipboard,metadata-only,12k-index
 wlroots,metadata-only,12k-index
 wlsunset,metadata-only,12k-index
-wmctrl,metadata-only,12k-index
+wmctrl,native,native-recipes
+wmname,native,native-recipes
 wofi,metadata-only,12k-index
 wpa_supplicant,native,native-recipes
 wpebackend-fdo,metadata-only,12k-index
@@ -12414,6 +12415,7 @@ xa,metadata-only,12k-index
 xapian-core,metadata-only,12k-index
 xarchiver,native,native-recipes
 xauth,native,native-recipes
+xbacklight,native,native-recipes
 xbitmaps,native,native-recipes
 xcalc,native,native-recipes
 xcalib,native,native-recipes
@@ -12475,10 +12477,11 @@ xkbcomp,native,native-recipes
 xkeyboard-config,native,native-recipes
 xkill,native,native-recipes
 xload,native,native-recipes
+xlsfonts,native,native-recipes
 xmag,native,native-recipes
-xmessage,metadata-only,12k-index
+xmessage,native,native-recipes
 xmlsec,metadata-only,12k-index
-xmlstarlet,metadata-only,12k-index
+xmlstarlet,native,native-recipes
 xmlto,metadata-only,12k-index
 xmodmap,native,native-recipes
 xorg-libice,native,native-recipes
@@ -12516,6 +12519,7 @@ xterm,native,native-recipes
 xtrans,native,native-recipes
 xtrans-dev,metadata-only,12k-index
 xvfb,metadata-only,12k-index
+xvidtune,native,native-recipes
 xvinfo,native,native-recipes
 xwd,native,native-recipes
 xwininfo,native,native-recipes
