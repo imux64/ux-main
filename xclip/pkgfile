@@ -1,0 +1,16 @@
+# Native IMUX source recipe for xclip
+name=xclip
+version=0.13
+description="Command-line interface to the X11 clipboard"
+url="https://github.com/astrand/xclip"
+source=(https://github.com/astrand/xclip/archive/refs/tags/$version.tar.gz)
+sha256=(ca5b8804e3c910a66423a882d79bf3c9450b875ac8528791fb60ec9de667f758)
+depends=(libXmu libX11)
+build_depends=(make automake pkgconf libXmu libX11)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

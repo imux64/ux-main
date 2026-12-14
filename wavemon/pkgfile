@@ -1,0 +1,17 @@
+# Native IMUX source recipe for wavemon
+name=wavemon
+version=0.9.7
+description="Ncurses-based wireless network monitor"
+url="https://github.com/uoaerg/wavemon"
+source=(https://github.com/uoaerg/wavemon/archive/refs/tags/v$version.tar.gz)
+sha256=(768d7c580fcc592efcacac924dcfd2ebe131608f5c8ac67d36e35731e1ac683a)
+depends=(ncurses libnl3)
+build_depends=(make pkgconf ncurses libnl3)
+
+build() {
+    sed -i -e 's,?=,=,g' Makefile.in
+    CFLAGS="${CFLAGS:-} -D_XOPEN_SOURCE_EXTENDED" ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -rf "$PKG/usr/share/wavemon"
+}

@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xdotool
+name=xdotool
+version=4.20260303.1
+description="Command-line X11 automation tool"
+url="https://github.com/jordansissel/xdotool"
+source=(https://github.com/jordansissel/xdotool/archive/refs/tags/v$version.tar.gz)
+sha256=(c1f971a384da588eb99ca0755fc4300316d49c1e612537e3f1de52215e104fa3)
+depends=(libXtst libXinerama libxkbcommon)
+build_depends=(make perl pkgconf libXtst libXinerama libxkbcommon)
+
+build() {
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" \
+        CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make DESTDIR="$PKG" INSTALLMAN="$PKG/usr/share/man" install
+}

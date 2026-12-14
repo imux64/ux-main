@@ -1,0 +1,16 @@
+# Native IMUX source recipe for xsel
+name=xsel
+version=1.2.1
+description="Command-line utility for X11 selections and clipboard"
+url="https://github.com/kfish/xsel"
+source=(https://github.com/kfish/xsel/archive/refs/tags/$version.tar.gz)
+sha256=(18487761f5ca626a036d65ef2db8ad9923bf61685e06e7533676c56d7d60eb14)
+depends=(libXt libX11)
+build_depends=(make autoconf automake pkgconf libXt libX11)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

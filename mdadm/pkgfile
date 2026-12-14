@@ -1,0 +1,18 @@
+# Native IMUX source recipe for mdadm
+name=mdadm
+version=4.4
+description="Linux software RAID management and monitoring utility"
+url="https://git.kernel.org/pub/scm/utils/mdadm/mdadm.git/"
+source=(https://www.kernel.org/pub/linux/utils/raid/mdadm/mdadm-$version.tar.xz)
+sha256=(9b488f35ed153df99924b5fe41eed380e8512de8f18a118628cacdd681b1d573)
+depends=(eudev)
+build_depends=(make pkgconf eudev)
+
+build() {
+    sed -i 's,^install : mdadm mdmon,install: ,' Makefile
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" \
+        CFLAGS="${CFLAGS:-} -D_LARGEFILE64_SOURCE -DNO_COROSYNC -DNO_DLM -Wno-error" \
+        BINDIR=/usr/bin LDFLAGS="${LDFLAGS:-}"
+    make BINDIR=/usr/bin STRIP= PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 documentation/mdadm.conf-example "$PKG/etc/mdadm.conf"
+}

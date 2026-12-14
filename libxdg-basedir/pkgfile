@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='libxdg-basedir'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libxdg-basedir). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libxdg-basedir/'
-source=()
-sha256=()
+# Native IMUX source recipe for libxdg-basedir
+name=libxdg-basedir
+version=1.2.0
+description="Implementation of the XDG Base Directory specification"
+url="https://github.com/devnev/libxdg-basedir"
+source=(https://github.com/devnev/libxdg-basedir/archive/refs/tags/libxdg-basedir-$version.tar.gz)
+sha256=(1c2b0032a539033313b5be2e48ddd0ae94c84faf21d93956d53562eef4614868)
 depends=()
-catalog_only=1
+build_depends=(make automake autoconf libtool)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

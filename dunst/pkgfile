@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='dunst'
-version='metadata-only'
-description='CRUX contrib port catalog entry (dunst). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/dunst/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for dunst (X11 backend)
+name=dunst
+version=1.13.2
+description="Lightweight notification daemon for X11"
+url="https://dunst-project.org/"
+source=(https://github.com/dunst-project/dunst/archive/refs/tags/v$version.tar.gz)
+sha256=(c68645cecef4a45840cd67c19a18a3a21ecae6b331e9864c2b745c31aee5fc85)
+depends=(gdk-pixbuf libXScrnSaver libXinerama libXrandr libxdg-basedir libnotify pango dbus)
+build_depends=(make perl pkgconf gdk-pixbuf libXScrnSaver libXinerama libXrandr libxdg-basedir libnotify pango dbus)
+
+build() {
+    make -j"${MAKEJOBS:-1}" SYSTEMD=0 WAYLAND=0 SYSCONFDIR=/etc
+    make DESTDIR="$PKG" PREFIX=/usr SYSTEMD=0 WAYLAND=0 SYSCONFDIR=/etc install
+}

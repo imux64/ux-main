@@ -1,0 +1,16 @@
+# Native IMUX source recipe for macchanger
+name=macchanger
+version=1.7.0
+description="Utility to view and change network interface MAC addresses"
+url="https://www.gnu.org/software/macchanger/"
+source=(https://github.com/alobbs/macchanger/archive/refs/tags/$version.tar.gz)
+sha256=(1d75c07a626321e07b48a5fe2dbefbdb98c3038bb8230923ba8d32bda5726e4f)
+depends=()
+build_depends=(make automake autoconf libtool texinfo)
+
+build() {
+    ./autogen.sh
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
