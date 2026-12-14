@@ -1,0 +1,15 @@
+# Native IMUX source recipe for opus-tools
+name=opus-tools
+version=0.2
+description="Command-line tools for the Opus audio codec"
+url="https://wiki.xiph.org/Opus-tools"
+source=(https://archive.mozilla.org/pub/opus/opus-tools-$version.tar.gz)
+sha256=(b4e56cb00d3e509acfba9a9b627ffd8273b876b4e2408642259f6da28fa0ff86)
+depends=(libogg opus flac opusfile libopusenc)
+build_depends=(make pkgconf libogg opus flac opusfile libopusenc)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
