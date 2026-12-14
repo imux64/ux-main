@@ -123,3 +123,9 @@ iniparser
 inkscape
 iso-codes
 isync
+iucode-tool
+jbig2dec
+keychain
+kicad
+lensfun
+leptonica

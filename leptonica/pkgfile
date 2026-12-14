@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='leptonica'
-version='metadata-only'
-description='CRUX contrib port catalog entry (leptonica). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/leptonica/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=leptonica
+version=1.87.0
+description='Image processing and analysis librar'
+url='http://leptonica.org'
+source=('https://github.com/DanBloomberg/leptonica/archive/1.87.0.tar.g')
+sha256=(fa2b40c5caea96d1bb93a97486262aed8731b69ce25a84a6bf5d25323e33f631)
+depends=(  )
+build_depends=( libwebp libjpeg-turbo tiff libpng zlib automake make )

@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='jbig2dec'
-version='metadata-only'
-description='CRUX contrib port catalog entry (jbig2dec). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/jbig2dec/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=jbig2dec
+version=0.20
+description='Decoder implementation of the JBIG2 image compression forma'
+url='https://www.jbig2dec.co'
+source=('https://github.com/ArtifexSoftware/jbig2dec/archive/0.20.tar.g')
+sha256=(a9705369a6633aba532693450ec802c562397e1b824662de809ede92f67aff21)
+depends=(  )
+build_depends=( automake make )
