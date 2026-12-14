@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Little CMS 2
+name=lcms2
+version=2.19.1
+description="Small-footprint color management engine"
+url="https://www.littlecms.com/"
+source=(https://downloads.sourceforge.net/project/lcms/lcms2-$version.tar.gz)
+sha256=(bfc54f7bab59fbc921012014a8032e4cba4abd46db47d46b76416a8c0b2815c8)
+depends=(tiff libjpeg-turbo)
+build_depends=(meson ninja pkgconf tiff libjpeg-turbo)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release -Dutils=true
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
