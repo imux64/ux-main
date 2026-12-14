@@ -1,0 +1,16 @@
+# Native IMUX source recipe for numactl
+name=numactl
+version=2.0.19
+description="NUMA policy and memory placement utilities"
+url="https://github.com/numactl/numactl"
+source=(https://github.com/numactl/numactl/archive/v$version.tar.gz)
+sha256=(8b84ffdebfa0d730fb2fc71bb7ec96bb2d38bf76fb67246fde416a68e04125e4)
+depends=()
+build_depends=(autoconf automake libtool make)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
