@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libid3tag
+version=0.16.4
+description="ID3 tag library for MPEG audio files"
+url="https://codeberg.org/tenacityteam/libid3tag"
+source=(https://codeberg.org/tenacityteam/libid3tag/archive/$version.tar.gz)
+sha256=(ceb88ada1aa867c87c1d748a8aa40e68db5b0d2df636a9dab0ab1f7741d5e009)
+depends=(zlib)
+build_depends=(cmake gperf pkgconf)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DBUILD_SHARED_LIBS=ON
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+    install -Dm644 COPYING "$PKG/usr/share/licenses/libid3tag/COPYING"
+}

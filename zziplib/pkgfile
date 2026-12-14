@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=zziplib
+version=0.13.80
+description="Lightweight library for extracting data from ZIP archives"
+url="https://github.com/gdraheim/zziplib"
+source=(https://github.com/gdraheim/zziplib/archive/v$version.tar.gz)
+sha256=(21f40d111c0f7a398cfee3b0a30b20c5d92124b08ea4290055fbfe7bdd53a22c)
+depends=(zlib)
+build_depends=(cmake make python3 tar zip)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DZZIP_LIBLATEST=ON -DZZIPTEST=OFF
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

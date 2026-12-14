@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=alsa-ucm-conf
+version=1.2.16.1
+description="ALSA Use Case Manager topology configuration data"
+url="https://github.com/alsa-project/alsa-ucm-conf"
+source=(https://github.com/alsa-project/alsa-ucm-conf/archive/refs/tags/v$version.tar.gz)
+sha256=(cbfa3c34add2b22375536362a42a36b1488c1ee82503117730d62524ff653aa0)
+depends=()
+build_depends=()
+
+build() {
+    install -d "$PKG/usr/share/alsa"
+    cp -a ucm2 "$PKG/usr/share/alsa/ucm2"
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/alsa-ucm-conf/LICENSE"
+    install -Dm644 ucm2/README.md "$PKG/usr/share/doc/alsa-ucm-conf/README.md"
+}

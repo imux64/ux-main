@@ -8,6 +8,7 @@ adduser,metadata-only,12k-index
 adwaita-icon-theme,metadata-only,12k-index
 alacritty,metadata-only,12k-index
 alsa-lib,native,native-recipes
+alsa-ucm-conf,native,native-recipes
 amdgpu_top,native,native-recipes
 amf-headers,metadata-only,12k-index
 aml,native,native-recipes
@@ -249,6 +250,7 @@ flatbuffers,native,native-recipes
 flatpak,metadata-only,12k-index
 flex,native,native-recipes
 fltk,native,native-recipes
+fmt,native,native-recipes
 font-adobe-100dpi,native,native-recipes
 font-adobe-75dpi,native,native-recipes
 font-adobe-utopia-100dpi,native,native-recipes
@@ -488,6 +490,7 @@ jo,native,native-recipes
 jpegoptim,native,native-recipes
 jq,native,native-recipes
 json-c,native,native-recipes
+jsoncpp,native,native-recipes
 kbd,native,native-recipes
 keyboard-configuration,metadata-only,12k-index
 keychain,native,native-recipes
@@ -882,6 +885,7 @@ libice6,metadata-only,12k-index
 libiconv,native,native-recipes
 libicu-dev,metadata-only,12k-index
 libicu76,metadata-only,12k-index
+libid3tag,native,native-recipes
 libid3tag0,metadata-only,12k-index
 libidn,native,native-recipes
 libidn12,metadata-only,12k-index
@@ -4408,6 +4412,7 @@ pistol,native,native-recipes
 pixman,native,native-recipes
 pkgconf,native,native-recipes
 pkgconf-bin,metadata-only,12k-index
+playerctl,native,native-recipes
 pm-utils,metadata-only,12k-index
 pmwiki,metadata-only,12k-index
 pnpm,metadata-only,12k-index
@@ -12421,6 +12426,7 @@ tuigreet,metadata-only,12k-index
 tumbler,native,native-recipes
 tuxpaint,metadata-only,12k-index
 twm,native,native-recipes
+twolame,native,native-recipes
 tzdata,metadata-only,12k-index
 u-boot-tools,metadata-only,12k-index
 ucf,metadata-only,12k-index
@@ -12649,3 +12655,4 @@ zsh,native,native-recipes
 zstd,native,native-recipes
 zsync,native,native-recipes
 zxcvbn-c,metadata-only,12k-index
+zziplib,native,native-recipes

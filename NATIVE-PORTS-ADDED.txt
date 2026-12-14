@@ -304,3 +304,10 @@ libasyncns
 orc
 neon
 libmusicbrainz5
+libid3tag
+fmt
+zziplib
+jsoncpp
+playerctl
+alsa-ucm-conf
+twolame

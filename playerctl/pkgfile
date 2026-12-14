@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=playerctl
+version=2.4.1
+description="MPRIS command-line controller and library"
+url="https://github.com/acrisci/playerctl"
+source=(https://github.com/acrisci/playerctl/archive/v$version.tar.gz)
+sha256=(75957ad5071956f563542c7557af16a57e40b4a7f66bc9b6373d022ec5eef548)
+depends=(glib)
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dintrospection=disabled -Dgtk-doc=false
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}
