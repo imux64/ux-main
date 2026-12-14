@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='libpwquality'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libpwquality). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libpwquality/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libpwquality
+version=1.4.5
+description='Library for password quality checking and generating random password'
+url='https://github.com/libpwquality/libpwqualit'
+source=('https://github.com/libpwquality/libpwquality/releases/download/libpwquality-1.4.5/libpwquality-1.4.5.tar.bz')
+sha256=(6fcf18b75d305d99d04d2e42982ed5b787a081af2842220ed63287a2d6a10988)
+depends=(  )
+build_depends=( libtool automake gettext make )
+configure_args=( '--disable-static' '--enable-pam' '--with-securedir=/usr/lib/securit' )

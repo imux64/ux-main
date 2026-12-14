@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libnfnetlink'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libnfnetlink). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libnfnetlink/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libnfnetlink
+version=1.0.2
+description='Low-level library for netfilter kernel/userspace communicatio'
+url='http://www.netfilter.org/projects/libnfnetlink/index.htm'
+source=('http://www.netfilter.org/projects/libnfnetlink/files/libnfnetlink-1.0.2.tar.bz')
+sha256=(b064c7c3d426efb4786e60a8e6859b82ee2f2c5e49ffeea640cfe4fe33cbc376)
+depends=(  )
+build_depends=( make )

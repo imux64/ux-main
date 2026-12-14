@@ -57,3 +57,10 @@ libnetfilter_conntrack
 libnetfilter_cthelper
 libnetfilter_cttimeout
 libnetfilter_queue
+libnfnetlink
+liborcus
+libp11
+libpwquality
+libraqm
+librevenge
+libsixel
