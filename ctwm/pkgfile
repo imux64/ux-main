@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=ctwm
+version=4.1.0
+description="Claude's Tab Window Manager"
+url="https://ctwm.org/"
+source=(https://ctwm.org/dist/ctwm-$version.tar.xz)
+sha256=(dffc4724dda6d5637e96c44e476aee87850ff144312f589dd856e1e8bf192029)
+depends=(libx11 libxext libxmu libxt libsm libice libxpm libxrandr)
+build_depends=(cmake flex m4 make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DUSE_M4=ON -DUSE_XPM=ON -DUSE_EWMH=ON -DUSE_XRANDR=ON -DUSE_JPEG=OFF -DUSE_RPLAY=OFF
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+    install -Dm644 COPYRIGHT "$PKG/usr/share/licenses/ctwm/COPYRIGHT"
+}

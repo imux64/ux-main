@@ -1,0 +1,14 @@
+# Native IMUX Pakger recipe.
+name=spectrwm
+version=3.7.0
+description="Small dynamic tiling window manager for X11"
+url="https://github.com/conformal/spectrwm"
+source=(https://github.com/conformal/spectrwm/archive/SPECTRWM_3_7_0.tar.gz)
+sha256=(9541ceb713dd186755643a85b03e9ebe98b9703b00025d229ee92a6ba910c805)
+depends=(libxcursor libxft libxrandr libxt xcb-util-keysyms xcb-util-wm libbsd)
+build_depends=(pkgconf make)
+
+build() {
+    make -C linux SYSCONFDIR=/etc
+    make -C linux SYSCONFDIR=/etc PREFIX=/usr DESTDIR="$PKG" install
+}

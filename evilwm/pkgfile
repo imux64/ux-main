@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=evilwm
+version=1.5
+description="Minimalist window manager for the X Window System"
+url="https://www.6809.org.uk/evilwm/"
+source=(https://www.6809.org.uk/evilwm/evilwm-$version.tar.gz)
+sha256=(6104852413e6d50669361dcadda5a25d39e2b2b0c95a6384022c905957a2740f)
+depends=(libxrandr)
+build_depends=(make)
+
+build() {
+    sed -i 's/^CFLAGS/#CFLAGS/' Makefile
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+}

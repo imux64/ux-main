@@ -208,3 +208,10 @@ xlsatoms
 xlsclients
 xman
 xmore
+bspwm
+sxhkd
+twm
+ctwm
+evilwm
+spectrwm
+dwm

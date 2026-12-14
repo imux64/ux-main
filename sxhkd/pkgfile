@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=sxhkd
+version=0.6.3
+description="Simple X hotkey daemon"
+url="https://github.com/baskerville/sxhkd"
+source=(https://github.com/baskerville/sxhkd/archive/$version.tar.gz)
+sha256=(9d7a64d73f7114a24ff93a35a2662afd9807e0df9ffbfabd24230b4872503fcb)
+depends=(libxcb xcb-util xcb-util-keysyms)
+build_depends=(make)
+
+build() {
+    make
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/sxhkd/LICENSE"
+}

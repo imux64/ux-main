@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=bspwm
+version=0.9.12
+description="Tiling window manager based on binary space partitioning"
+url="https://github.com/baskerville/bspwm"
+source=(https://github.com/baskerville/bspwm/archive/$version.tar.gz)
+sha256=(ca3be808e3d0c785955f1613e6e860fc51b5db086b821b48707466da1a06392c)
+depends=(libxcb xcb-util xcb-util-wm xcb-util-keysyms)
+build_depends=(make)
+
+build() {
+    make
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/bspwm/LICENSE"
+}

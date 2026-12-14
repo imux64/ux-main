@@ -66,6 +66,7 @@ bridge-utils,native,native-recipes
 brillo,native,native-recipes
 brotli,native,native-recipes
 bsdutils,metadata-only,12k-index
+bspwm,native,native-recipes
 btop,native,native-recipes
 build-essential,metadata-only,12k-index
 busybox,native,native-recipes
@@ -133,6 +134,7 @@ cracklib,metadata-only,12k-index
 criu,native,native-recipes
 crossguid,native,native-recipes
 crun,native,native-recipes
+ctwm,native,native-recipes
 curl,native,native-recipes
 czkawka,native,native-recipes
 dash,native,native-recipes
@@ -182,6 +184,7 @@ dua-cli,metadata-only,12k-index
 duff,native,native-recipes
 dunst,native,native-recipes
 dust,metadata-only,12k-index
+dwm,native,native-recipes
 dysk,metadata-only,12k-index
 e2fsprogs,native,native-recipes
 easyeffects,native,native-recipes
@@ -198,6 +201,7 @@ espeak,metadata-only,12k-index
 espeak-data,metadata-only,12k-index
 ethtool,native,native-recipes
 eudev,native,native-recipes
+evilwm,native,native-recipes
 exfatprogs,native,native-recipes
 exo,native,native-recipes
 expat,native,native-recipes
@@ -5265,6 +5269,7 @@ socat,native,native-recipes
 sof-bin,metadata-only,12k-index
 solidcraft,metadata-only,12k-index
 sox,native,native-recipes
+spectrwm,native,native-recipes
 speex,native,native-recipes
 speexdsp,native,native-recipes
 sqlite,native,native-recipes
@@ -5288,6 +5293,7 @@ swaybg,metadata-only,12k-index
 swaylock,metadata-only,12k-index
 swayr,metadata-only,12k-index
 swig,metadata-only,12k-index
+sxhkd,native,native-recipes
 sysstat,native,native-recipes
 systemd,metadata-only,12k-index
 systemd-sysv,metadata-only,12k-index
@@ -12341,6 +12347,7 @@ ttf-twemoji-color,metadata-only,12k-index
 tuigreet,metadata-only,12k-index
 tumbler,native,native-recipes
 tuxpaint,metadata-only,12k-index
+twm,native,native-recipes
 tzdata,metadata-only,12k-index
 u-boot-tools,metadata-only,12k-index
 ucf,metadata-only,12k-index
