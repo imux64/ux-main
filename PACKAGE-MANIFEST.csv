@@ -232,7 +232,14 @@ font-alias,native,native-recipes
 font-bh-ttf,native,native-recipes
 font-bh-type1,native,native-recipes
 font-cursor-misc,native,native-recipes
+font-daewoo-misc,native,native-recipes
+font-isas-misc,native,native-recipes
+font-jis-misc,native,native-recipes
+font-micro-misc,native,native-recipes
 font-misc-misc,native,native-recipes
+font-schumacher-misc,native,native-recipes
+font-sony-misc,native,native-recipes
+font-sun-misc,native,native-recipes
 font-util,native,native-recipes
 fontconfig,native,native-recipes
 fontconfig-config,metadata-only,12k-index
