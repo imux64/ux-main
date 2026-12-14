@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='check'
-version='metadata-only'
-description='CRUX contrib port catalog entry (check). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/check/'
-source=()
-sha256=()
+# Native IMUX source recipe for Check
+name=check
+version=0.15.2
+description="Unit testing framework for C"
+url="https://libcheck.github.io/check/"
+source=(https://github.com/libcheck/check/releases/download/$version/check-$version.tar.gz)
+sha256=(a8de4e0bacfb4d76dd1c618ded263523b53b85d92a146d8835eb1a52932fa20a)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
