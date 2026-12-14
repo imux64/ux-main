@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xbitmaps
+name=xbitmaps
+version=1.1.4
+description="Common bitmap images for X11"
+url="https://wiki.freedesktop.org/xorg/"
+source=(https://www.x.org/releases/individual/data/xbitmaps-$version.tar.xz)
+sha256=(895722f136e21e728c52f2d99fd2dae95018b9ddad1bac1f29d61bcd6593721d)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

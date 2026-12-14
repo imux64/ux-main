@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xsetroot
+name=xsetroot
+version=1.1.4
+description="Set X11 root window properties and background"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xsetroot-$version.tar.xz)
+sha256=(1315a3f7e9abe06357363b93461e272601f67225ce0bc075c430cce35073362b)
+depends=(xbitmaps libXmu libXrender libXfixes libXcursor)
+build_depends=(make pkgconf xbitmaps libXmu libXrender libXfixes libXcursor)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

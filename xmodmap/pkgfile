@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xmodmap
+name=xmodmap
+version=1.0.12
+description="Modify X11 keyboard and pointer button mappings"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xmodmap-$version.tar.xz)
+sha256=(fc54b9b5bbf2ae58ba8f9d42bd051c41c7438377400c42c17d7496d19e1bb3ce)
+depends=(libX11)
+build_depends=(make pkgconf libX11)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

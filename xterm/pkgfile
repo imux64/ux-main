@@ -1,0 +1,20 @@
+# Native IMUX source recipe for xterm
+name=xterm
+version=413
+description="X11 terminal emulator"
+url="https://invisible-island.net/xterm/"
+source=(https://invisible-mirror.net/archives/xterm/xterm-$version.tgz)
+sha256=(c7f6b6dd9aeab68e8cf23f152b10a39d36629c8e81b501703980242644de086e)
+depends=(libXaw libXft libutempter libxkbfile ncurses)
+build_depends=(make pkgconf libXaw libXft libutempter libxkbfile ncurses)
+
+build() {
+    ./configure --prefix=/usr \
+        --enable-wide-chars --enable-256-color --enable-freetype \
+        --enable-load-vt-fonts --enable-i18n --enable-exec-xterm \
+        --with-app-defaults=/usr/share/X11/app-defaults \
+        --with-utempter --disable-luit --disable-imake \
+        --with-xterm-kbs=DEL --enable-backarrow-is-erase
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

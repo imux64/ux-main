@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xrdb
+name=xrdb
+version=1.2.3
+description="X server resource database utility"
+url="https://gitlab.freedesktop.org/xorg/app/xrdb"
+source=(https://www.x.org/releases/individual/app/xrdb-$version.tar.xz)
+sha256=(c88f560243278c896ce4fc92ae5a45a2b505a316ffa427fe55b02e5d5914c4e4)
+depends=(libX11 libXmu)
+build_depends=(make pkgconf libX11 libXmu)
+
+build() {
+    ./configure --prefix=/usr --with-cpp=/usr/bin/cpp
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

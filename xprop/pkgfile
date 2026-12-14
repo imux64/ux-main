@@ -1,0 +1,15 @@
+# Native IMUX source recipe for xprop
+name=xprop
+version=1.2.8
+description="Display properties of X11 windows"
+url="https://gitlab.freedesktop.org/xorg/app/xprop"
+source=(https://www.x.org/releases/individual/app/xprop-$version.tar.xz)
+sha256=(d689e2adb7ef7b439f6469b51cda8a7daefc83243854c2a3b8f84d0f029d67ee)
+depends=(libX11 libXmu)
+build_depends=(make pkgconf libX11 libXmu)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
