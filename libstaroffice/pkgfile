@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='libstaroffice'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libstaroffice). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libstaroffice/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libstaroffice
+version=0.0.8
+description='Import filter for all StarOffice documen'
+url='https://github.com/fosnola/libstaroffic'
+source=('https://github.com/fosnola/libstaroffice/releases/download/0.0.8/libstaroffice-0.0.8.tar.x')
+sha256=(bbca92882e96c55bd1527670866d6bc7529ccb12786da55a2398b60a063378da)
+depends=(  )
+build_depends=( zlib make )

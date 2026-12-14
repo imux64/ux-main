@@ -64,3 +64,10 @@ libpwquality
 libraqm
 librevenge
 libsixel
+libsmbios
+libsodium
+libsoxr
+libspiro
+libstaroffice
+libtermkey
+libtommath
