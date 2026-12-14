@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='coturn'
-version='metadata-only'
-description='CRUX contrib port catalog entry (coturn). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/coturn/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=coturn
+version=4.19.2
+description='Server Implementation of TURN and STU'
+url='https://github.com/coturn/cotur'
+source=('https://github.com/coturn/coturn/archive/4.19.2.tar.g')
+sha256=(2c80e4dffd0eb410951ba469f5cf8bd9b4a0658afc72d816f5c519c0c988d75c)
+depends=(  )
+build_depends=( openssl libevent sqlite libmicrohttpd make )
+configure_args=( '--manprefix=/usr/share' '--sysconfdir=/etc' )
