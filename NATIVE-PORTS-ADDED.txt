@@ -235,3 +235,13 @@ ncftp
 exiftool
 abook
 inxi
+jo
+yaml-cpp
+bmon
+vnstat
+tabbed
+dvtm
+abduco
+dtach
+mg
+ne

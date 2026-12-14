@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=vnstat
+version=2.14
+description="Terminal-based network traffic monitor"
+url="https://humdi.net/vnstat/"
+source=(https://humdi.net/vnstat/vnstat-$version.tar.gz)
+sha256=(8ba2119b3c6f780775135f9c9fa7236867da67e2f93649f1313319b9cf48f87c)
+depends=(sqlite)
+build_depends=(pkgconf make)

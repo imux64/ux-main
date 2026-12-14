@@ -1,0 +1,14 @@
+# Native IMUX Pakger recipe.
+name=ne
+version=3.3.4
+description="Nice Editor, a compact terminal text editor"
+url="http://ne.di.unimi.it/"
+source=(https://github.com/vigna/ne/archive/refs/tags/$version.tar.gz)
+sha256=(6958b5cd051d85dcdebbf45aeed2af077346a58d1d18ad14e1db477ce5519d29)
+depends=(ncurses)
+build_depends=(perl texinfo make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="-std=c99 -D_GNU_SOURCE ${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+}

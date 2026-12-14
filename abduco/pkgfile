@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=abduco
+version=0.6
+description="Session management in a clean and simple way"
+url="https://www.brain-dump.org/projects/abduco/"
+source=(https://www.brain-dump.org/projects/abduco/abduco-$version.tar.gz)
+sha256=(c90909e13fa95770b5afc3b59f311b3d3d2fdfae23f9569fa4f96a3e192a35f4)
+depends=()
+build_depends=(make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/abduco/LICENSE"
+}

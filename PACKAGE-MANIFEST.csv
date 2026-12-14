@@ -1,4 +1,5 @@
 package,status,source_bundle
+abduco,native,native-recipes
 abook,native,native-recipes
 acorn,metadata-only,12k-index
 acpi,native,native-recipes
@@ -60,6 +61,7 @@ binutils-x86-64-linux-gnu,metadata-only,12k-index
 bison,native,native-recipes
 blt,metadata-only,12k-index
 bluez,native,native-recipes
+bmon,native,native-recipes
 boost,metadata-only,12k-index
 botan,native,native-recipes
 bpftool,metadata-only,12k-index
@@ -183,10 +185,12 @@ dpkg,native,native-recipes
 dpkg-dev,metadata-only,12k-index
 dracut-install,metadata-only,12k-index
 dropbear,native,native-recipes
+dtach,native,native-recipes
 dua-cli,metadata-only,12k-index
 duff,native,native-recipes
 dunst,native,native-recipes
 dust,metadata-only,12k-index
+dvtm,native,native-recipes
 dwm,native,native-recipes
 dysk,metadata-only,12k-index
 dzen2,native,native-recipes
@@ -461,6 +465,7 @@ java-wrappers,metadata-only,12k-index
 javascript-common,metadata-only,12k-index
 jbig2dec,native,native-recipes
 jbigkit,native,native-recipes
+jo,native,native-recipes
 jpegoptim,native,native-recipes
 jq,native,native-recipes
 kbd,native,native-recipes
@@ -1603,6 +1608,7 @@ mercurial,native,native-recipes
 mesa-libgallium,metadata-only,12k-index
 mesa-vdpau-drivers,metadata-only,12k-index
 meson,native,native-recipes
+mg,native,native-recipes
 minicom,native,native-recipes
 ministream,metadata-only,12k-index
 mjpegtools,metadata-only,12k-index
@@ -1634,6 +1640,7 @@ ncurses,native,native-recipes
 ncurses-base,metadata-only,12k-index
 ncurses-bin,metadata-only,12k-index
 ndctl,native,native-recipes
+ne,native,native-recipes
 neatvnc,native,native-recipes
 neofetch,native,native-recipes
 neomutt,metadata-only,12k-index
@@ -5313,6 +5320,7 @@ systemd,metadata-only,12k-index
 systemd-sysv,metadata-only,12k-index
 sysvinit,native,native-recipes
 sysvinit-utils,metadata-only,12k-index
+tabbed,native,native-recipes
 taglib,native,native-recipes
 tar,native,native-recipes
 tcl,metadata-only,12k-index
@@ -12398,6 +12406,7 @@ virt-manager,metadata-only,12k-index
 vitetris,metadata-only,12k-index
 vkquake,metadata-only,12k-index
 vlc,metadata-only,12k-index
+vnstat,native,native-recipes
 volume_key,metadata-only,12k-index
 vte,native,native-recipes
 wasi-libc,metadata-only,12k-index
@@ -12562,6 +12571,7 @@ xwud,native,native-recipes
 xz,native,native-recipes
 xz-utils,metadata-only,12k-index
 yajl,native,native-recipes
+yaml-cpp,native,native-recipes
 yamlfix,metadata-only,12k-index
 yarn,metadata-only,12k-index
 yasm,native,native-recipes
