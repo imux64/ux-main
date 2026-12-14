@@ -1,11 +1,10 @@
-# Catalog source: curated upstream project catalog
-# Availability: metadata only; not a Pakger build recipe
-name='pcmanfm'
-version='metadata-only'
-description='File manager from the LXDE project; catalog metadata only.'
-url='https://github.com/lxde/pcmanfm'
-source=()
-sha256=()
-depends=()
-build_depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=pcmanfm
+version=1.4.0
+description='LXDE file manage'
+url='https://github.com/lxde/pcmanf'
+source=('https://github.com/lxde/pcmanfm/archive/refs/tags/1.4.0.tar.g')
+sha256=(cda4f5ad7e049dcdf3b051b9de4c779adcd55bd720e9c96c45275389aa84264e)
+depends=( desktop-file-utils )
+build_depends=( automake gettext make )
+configure_args=( '--with-gtk=' )

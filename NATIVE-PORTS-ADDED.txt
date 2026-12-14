@@ -148,3 +148,9 @@ neovim-qt
 netavark
 optipng
 os-prober
+pahole
+pam-gnupg
+papirus-folders
+papirus-icon-theme
+pcmanfm
+pekwm
