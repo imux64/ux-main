@@ -1,0 +1,15 @@
+# Native IMUX source recipe for opusfile
+name=opusfile
+version=0.12
+description="Library for opening, seeking and decoding Opus files"
+url="https://www.opus-codec.org/"
+source=(http://downloads.xiph.org/releases/opus/opusfile-$version.tar.gz)
+sha256=(118d8601c12dd6a44f52423e68ca9083cc9f2bfe72da7a8c1acb22a80ae3550b)
+depends=(libogg opus openssl)
+build_depends=(make pkgconf libogg opus openssl)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
