@@ -12,5 +12,8 @@ build() {
     NOCONFIGURE=1 ./autogen.sh
     ./configure --prefix=/usr --sysconfdir=/etc
     make -j"${MAKEJOBS:-1}"
-    make DESTDIR="$PKG" prefix=/usr install
+    install -Dm755 tig "$PKG/usr/bin/tig"
+    if [ -f contrib/tig-completion.bash ]; then
+        install -Dm644 contrib/tig-completion.bash "$PKG/usr/share/bash-completion/completions/tig"
+    fi
 }
