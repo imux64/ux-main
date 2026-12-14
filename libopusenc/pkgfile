@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libopusenc
+name=libopusenc
+version=0.2.1
+description="Library for encoding Opus audio files"
+url="https://git.xiph.org/?p=libopusenc.git"
+source=(https://archive.mozilla.org/pub/opus/libopusenc-$version.tar.gz)
+sha256=(8298db61a8d3d63e41c1a80705baa8ce9ff3f50452ea7ec1c19a564fe106cbb9)
+depends=(opus)
+build_depends=(make pkgconf opus)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
