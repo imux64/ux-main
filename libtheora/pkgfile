@@ -1,0 +1,16 @@
+# Native IMUX source recipe for libtheora
+name=libtheora
+version=1.2.0
+description="Theora video compression codec"
+url="https://www.theora.org/"
+source=(https://downloads.xiph.org/releases/theora/libtheora-$version.tar.xz)
+sha256=(ebdf77a8f5c0a8f7a9e42323844fa09502b34eb1d1fece7b5f54da41fe2122ec)
+depends=(libogg)
+build_depends=(make pkgconf perl libogg)
+
+build() {
+    ./configure --prefix=/usr --disable-static \
+        --disable-examples --disable-vorbistest --disable-sdltest
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
