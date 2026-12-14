@@ -91,3 +91,8 @@ cairomm
 calf
 caligula
 cbindgen
+chntpw
+cliphist
+clucene
+coin-or-cbc
+coin-or-cgl
