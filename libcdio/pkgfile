@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='libcdio'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libcdio). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libcdio/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for libcdio
+name=libcdio
+version=2.4.0
+description="CD-ROM access library"
+url="https://www.gnu.org/software/libcdio/"
+source=(https://github.com/libcdio/libcdio-C/releases/download/$version/libcdio-$version.tar.gz)
+sha256=(bf7cde63762bb12db7755c395c441e49406fde7e1d9f9a9be7e3b940b1f405d7)
+depends=(ncurses libcddb)
+build_depends=(autoconf automake libtool make pkgconf ncurses libcddb)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
