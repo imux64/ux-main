@@ -47,6 +47,7 @@ bash-completion,native,native-recipes
 bash-language-server,native,native-recipes
 basu,native,native-recipes
 bat,metadata-only,12k-index
+bbe,native,native-recipes
 bc,native,native-recipes
 bdftopcf,native,native-recipes
 bftpd,native,native-recipes
@@ -81,10 +82,12 @@ caligula,native,native-recipes
 catatonit,native,native-recipes
 cbindgen,native,native-recipes
 cbs,metadata-only,12k-index
+cdb,native,native-recipes
 certbot,metadata-only,12k-index
 certbot-nginx,metadata-only,12k-index
 cfortran,metadata-only,12k-index
 cgif,native,native-recipes
+cglm,native,native-recipes
 cgroupfs-mount,metadata-only,12k-index
 check,native,native-recipes
 chmlib,native,native-recipes
@@ -176,6 +179,7 @@ dpkg-dev,metadata-only,12k-index
 dracut-install,metadata-only,12k-index
 dropbear,native,native-recipes
 dua-cli,metadata-only,12k-index
+duff,native,native-recipes
 dunst,native,native-recipes
 dust,metadata-only,12k-index
 dysk,metadata-only,12k-index
@@ -201,6 +205,7 @@ eza,metadata-only,12k-index
 faac,native,native-recipes
 faad2,native,native-recipes
 fakeroot,native,native-recipes
+fann,native,native-recipes
 fastfetch,native,native-recipes
 faudio,metadata-only,12k-index
 fcft,metadata-only,12k-index
@@ -1428,6 +1433,7 @@ libXcomposite,native,native-recipes
 libxcomposite1,metadata-only,12k-index
 libXcursor,native,native-recipes
 libxcursor1,metadata-only,12k-index
+libxcvt,native,native-recipes
 libxcvt0,metadata-only,12k-index
 libXdamage,native,native-recipes
 libxdamage1,metadata-only,12k-index
@@ -4354,6 +4360,7 @@ psmisc,native,native-recipes
 psutils,metadata-only,12k-index
 pugixml,native,native-recipes
 pv,native,native-recipes
+pwgen,native,native-recipes
 pyright,metadata-only,12k-index
 python,native,native-recipes
 python-is-python3,metadata-only,12k-index
@@ -12317,6 +12324,7 @@ tk,metadata-only,12k-index
 tk8.6,metadata-only,12k-index
 tk8.6-blt2.5,metadata-only,12k-index
 tllist,metadata-only,12k-index
+tllist,native,native-recipes
 tmux,native,native-recipes
 tofi,metadata-only,12k-index
 toybox,native,native-recipes

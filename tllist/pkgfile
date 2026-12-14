@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='tllist'
-version='metadata-only'
-description='CRUX contrib port catalog entry (tllist). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/tllist/'
-source=()
-sha256=()
+# Native IMUX Pakger recipe.
+name=tllist
+version=1.1.0
+description="Header-only typed linked-list implementation for C"
+url="https://codeberg.org/dnkl/tllist"
+source=(https://codeberg.org/dnkl/tllist/archive/$version.tar.gz)
+sha256=(0e7b7094a02550dd80b7243bcffc3671550b0f1d8ba625e4dff52517827d5d23)
 depends=()
-catalog_only=1
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

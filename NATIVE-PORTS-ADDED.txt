@@ -183,3 +183,11 @@ xcb-util-cursor
 inih
 cgif
 md4c
+duff
+pwgen
+bbe
+cglm
+libxcvt
+fann
+cdb
+tllist

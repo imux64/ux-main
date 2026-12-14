@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=fann
+version=2.2.0
+description="Fast artificial neural network library"
+url="http://leenissen.dk/fann/"
+source=(https://github.com/libfann/fann/archive/$version.tar.gz)
+sha256=(f31c92c1589996f97d855939b37293478ac03d24b4e1c08ff21e0bd093449c3c)
+depends=()
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

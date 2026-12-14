@@ -1,0 +1,20 @@
+# Native IMUX Pakger recipe.
+name=cdb
+version=0.75
+description="Constant database utilities"
+url="http://cr.yp.to/cdb.html"
+source=(http://cr.yp.to/cdb/cdb-$version.tar.gz)
+sha256=(1919577799a50c080a8a05a1cbfa5fa7e7abc823d8d7df2eeb181e624b7952c5)
+depends=()
+build_depends=(make)
+
+build() {
+    printf '%s\n' /usr > conf-home
+    make
+    install -d "$PKG/usr/bin"
+    for pair in "cdbdump:cdb-dump" "cdbget:cdb-get" "cdbmake:cdb-make" "cdbstats:cdb-stats" "cdbtest:cdb-test"; do
+        src=${pair%%:*}
+        dst=${pair#*:}
+        [ -x "$src" ] && install -m755 "$src" "$PKG/usr/bin/$dst"
+    done
+}
