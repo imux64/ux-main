@@ -245,3 +245,12 @@ abduco
 dtach
 mg
 ne
+libevdev
+libgudev
+libxmlb
+libssh
+libwebsockets
+libmtp
+mtdev
+libnftnl
+libxklavier

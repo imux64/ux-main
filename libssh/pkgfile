@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='libssh'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libssh). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libssh/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libssh
+version=0.12.2
+description="Multiplatform C library implementing the SSH v2 protocol"
+url="https://www.libssh.org/"
+source=(https://www.libssh.org/files/0.12/libssh-$version.tar.xz)
+sha256=(49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f)
+depends=(openssl zlib)
+build_depends=(cmake make python3)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DUNIT_TESTING=OFF -DWITH_GSSAPI=OFF -DWITH_EXAMPLES=OFF
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

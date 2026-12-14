@@ -710,6 +710,7 @@ libetonyek,native,native-recipes
 libetonyek-0.1-1,metadata-only,12k-index
 libev,native,native-recipes
 libev4t64,metadata-only,12k-index
+libevdev,native,native-recipes
 libevdev2,metadata-only,12k-index
 libevent,native,native-recipes
 libevent-2.1-7t64,metadata-only,12k-index
@@ -820,6 +821,7 @@ libgtk2.0-bin,metadata-only,12k-index
 libgtk2.0-common,metadata-only,12k-index
 libgts-0.7-5t64,metadata-only,12k-index
 libgts-bin,metadata-only,12k-index
+libgudev,native,native-recipes
 libgudev-1.0-0,metadata-only,12k-index
 libgupnp-1.6-0,metadata-only,12k-index
 libgupnp-igd-1.6-0,metadata-only,12k-index
@@ -993,6 +995,7 @@ libmplex2-2.1-0t64,metadata-only,12k-index
 libmspack,native,native-recipes
 libmspub-0.1-1,metadata-only,12k-index
 libmtdev1t64,metadata-only,12k-index
+libmtp,native,native-recipes
 libmwaw,native,native-recipes
 libmwaw-0.3-3,metadata-only,12k-index
 libmypaint,native,native-recipes
@@ -1014,6 +1017,7 @@ libnetfilter_queue,native,native-recipes
 libnettle8t64,metadata-only,12k-index
 libnewt,metadata-only,12k-index
 libnfnetlink,native,native-recipes
+libnftnl,native,native-recipes
 libnghttp2-14,metadata-only,12k-index
 libnghttp2-dev,metadata-only,12k-index
 libnghttp3-9,metadata-only,12k-index
@@ -1280,7 +1284,7 @@ libsqlite3-dev,metadata-only,12k-index
 libsratom-0-0,metadata-only,12k-index
 libsrt1.5-gnutls,metadata-only,12k-index
 libsrtp2-1,metadata-only,12k-index
-libssh,metadata-only,12k-index
+libssh,native,native-recipes
 libssh-4,metadata-only,12k-index
 libssh2,native,native-recipes
 libssh2-1-dev,metadata-only,12k-index
@@ -1406,6 +1410,7 @@ libwebpdemux2,metadata-only,12k-index
 libwebpmux3,metadata-only,12k-index
 libwebrtc-audio-processing-1-3,metadata-only,12k-index
 libwebsocket-api-java,metadata-only,12k-index
+libwebsockets,native,native-recipes
 libwildmidi2,metadata-only,12k-index
 libwnck,native,native-recipes
 libwnck-gtk3,metadata-only,12k-index
@@ -1483,11 +1488,12 @@ libxkbcommon-x11-0,metadata-only,12k-index
 libxkbcommon0,metadata-only,12k-index
 libxkbfile,native,native-recipes
 libxkbfile1,metadata-only,12k-index
+libxklavier,native,native-recipes
 libxml-commons-external-java,metadata-only,12k-index
 libxml-java,metadata-only,12k-index
 libxml2,native,native-recipes
 libxml2-dev,metadata-only,12k-index
-libxmlb,metadata-only,12k-index
+libxmlb,native,native-recipes
 libxmlgraphics-commons-java,metadata-only,12k-index
 libxmlsec1t64,metadata-only,12k-index
 libxmlsec1t64-nss,metadata-only,12k-index
@@ -1626,6 +1632,7 @@ mpfr,native,native-recipes
 mpg123,native,native-recipes
 mpv,metadata-only,12k-index
 msgpack-c,metadata-only,12k-index
+mtdev,native,native-recipes
 mtools,native,native-recipes
 mtr,native,native-recipes
 mujs,native,native-recipes
