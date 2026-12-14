@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXfixes
+name=libXfixes
+version=6.0.2
+description="X Fixes extension library"
+url="https://xorg.freedesktop.org/"
+source=(https://www.x.org/releases/individual/lib/libXfixes-$version.tar.xz)
+sha256=(39f115d72d9c5f8111e4684164d3d68cc1fd21f9b27ff2401b08fddfc0f409ba)
+depends=(libX11)
+build_depends=(make pkgconf xorgproto libX11)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
