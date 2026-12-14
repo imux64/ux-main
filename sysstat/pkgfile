@@ -1,0 +1,20 @@
+# Native IMUX source recipe for sysstat
+name=sysstat
+version=12.8.1
+description="System performance monitoring utilities"
+url="https://sysstat.github.io/"
+source=(https://sysstat.github.io/sysstat-packages/sysstat-$version.tar.xz)
+sha256=(d068da50bca2c7aa866d03d4d468dd902c2abb1292832ce3ed4e11366058ba57)
+depends=(lm_sensors)
+build_depends=(make pkgconf gettext lm_sensors)
+
+build() {
+    ./configure --prefix=/usr \
+        --enable-copy-only \
+        --disable-file-attr \
+        --with-systemdsystemunitdir= \
+        --enable-install-cron \
+        --enable-sensors
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
