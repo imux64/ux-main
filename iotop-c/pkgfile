@@ -1,0 +1,15 @@
+# Native IMUX source recipe for iotop-c
+name=iotop-c
+version=1.33
+description="Top-like utility for process I/O usage"
+url="https://github.com/Tomas-M/iotop"
+source=(https://github.com/Tomas-M/iotop/releases/download/v$version/iotop-$version.tar.xz)
+sha256=(7c697a447f7ee95ccbf71619478a024f43016f8448e8eb4ce683e2baff124d9d)
+depends=(ncurses)
+build_depends=(make pkgconf ncurses)
+
+build() {
+    make -j"${MAKEJOBS:-1}" NO_FLTO=1 CC="${CC:-gcc}" \
+        CFLAGS="${CFLAGS:-}" MYCFLAGS="${CFLAGS:-}"
+    make PREFIX="$PKG/usr" BINDIR="$PKG/usr/bin" install
+}
