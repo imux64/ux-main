@@ -1,0 +1,14 @@
+# Native IMUX font port: Fira Code
+name=font-firacode
+version=6.2
+description="Monospaced font with programming ligatures"
+url="https://github.com/tonsky/FiraCode"
+source=(https://github.com/tonsky/FiraCode/releases/download/$version/Fira_Code_v$version.zip)
+sha256=(0949915ba8eb24d89fd93d10a7ff623f42830d7c5ffc3ecbf960e4ecad3e3e79)
+depends=()
+build_depends=(unzip)
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/TTF"
+    install -m644 ttf/*.ttf "$PKG/usr/share/fonts/TTF/"
+}
