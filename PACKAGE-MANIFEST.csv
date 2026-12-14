@@ -656,6 +656,7 @@ libflite1,metadata-only,12k-index
 libfluidsynth3,metadata-only,12k-index
 libflute-java,metadata-only,12k-index
 libfontconfig1,metadata-only,12k-index
+libfontenc,native,native-recipes
 libfontenc1,metadata-only,12k-index
 libfonts-java,metadata-only,12k-index
 libformula-java,metadata-only,12k-index
@@ -1360,10 +1361,12 @@ libxcb-xinput0,metadata-only,12k-index
 libxcb-xkb1,metadata-only,12k-index
 libxcb1,metadata-only,12k-index
 libxcb1-dev,metadata-only,12k-index
+libXcomposite,native,native-recipes
 libxcomposite1,metadata-only,12k-index
 libXcursor,native,native-recipes
 libxcursor1,metadata-only,12k-index
 libxcvt0,metadata-only,12k-index
+libXdamage,native,native-recipes
 libxdamage1,metadata-only,12k-index
 libxdg-basedir,native,native-recipes
 libXdmcp,native,native-recipes
@@ -1380,8 +1383,10 @@ libxfce4windowing,native,native-recipes
 libXfixes,native,native-recipes
 libxfixes3,metadata-only,12k-index
 libxfont2,metadata-only,12k-index
+libXfont2,native,native-recipes
 libXft,native,native-recipes
 libxft2,metadata-only,12k-index
+libXi,native,native-recipes
 libxi6,metadata-only,12k-index
 libXinerama,native,native-recipes
 libxinerama1,metadata-only,12k-index
@@ -1420,11 +1425,15 @@ libXt,native,native-recipes
 libxt-dev,metadata-only,12k-index
 libxt6t64,metadata-only,12k-index
 libxtables12,metadata-only,12k-index
+libXtst,native,native-recipes
 libxtst6,metadata-only,12k-index
 libXv,native,native-recipes
 libxv1,metadata-only,12k-index
 libxvidcore4,metadata-only,12k-index
+libXvMC,native,native-recipes
+libXxf86dga,native,native-recipes
 libxxf86dga1,metadata-only,12k-index
+libXxf86vm,native,native-recipes
 libxxf86vm1,metadata-only,12k-index
 libxxhash-dev,metadata-only,12k-index
 libxxhash0,metadata-only,12k-index
@@ -12316,6 +12325,7 @@ xdg-dbus-proxy,metadata-only,12k-index
 xdg-desktop-portal-gtk,metadata-only,12k-index
 xdg-user-dirs,metadata-only,12k-index
 xdg-utils,metadata-only,12k-index
+xdpyinfo,native,native-recipes
 xev,native,native-recipes
 xfce4,metadata-only,12k-index
 xfce4-appfinder,native,native-recipes
@@ -12335,6 +12345,7 @@ xfdesktop,native,native-recipes
 xfonts-encodings,metadata-only,12k-index
 xfonts-utils,metadata-only,12k-index
 xfwm4,native,native-recipes
+xinput,native,native-recipes
 xkb-data,metadata-only,12k-index
 xload,native,native-recipes
 xmessage,metadata-only,12k-index
@@ -12364,6 +12375,7 @@ xorg-xkeyboard-config,native,native-recipes
 xorg-xrandr,native,native-recipes
 xorgproto,native,native-recipes
 xprop,native,native-recipes
+xrandr,native,native-recipes
 xsel,native,native-recipes
 xserver-common,metadata-only,12k-index
 xserver-xorg-core,metadata-only,12k-index
