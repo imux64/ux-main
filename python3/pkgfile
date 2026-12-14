@@ -1,9 +1,22 @@
-# Catalog source: Debian package database
-name='python3'
-version='metadata-only'
-description='Debian package: interactive high-level object-oriented language (default python3 version). Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=python3&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for CPython
+name=python3
+version=3.14.11
+description="Python programming language and standard library"
+url="https://www.python.org/"
+source=(https://www.python.org/ftp/python/$version/Python-$version.tar.xz)
+sha256=(700b6544c39dab58dcde2d9358e77a3408995aa1bf9fa6eb51105432fe4e6335)
+depends=(openssl expat sqlite zlib bzip2 xz zstd libffi readline gdbm ncurses)
+build_depends=(make autoconf automake pkgconf openssl expat sqlite zlib bzip2 xz zstd libffi readline gdbm ncurses)
+
+build() {
+    autoreconf -vfi
+    ./configure --prefix=/usr --libdir=/usr/lib \
+        --enable-shared --enable-ipv6 \
+        --enable-loadable-sqlite-extensions \
+        --with-computed-gotos --with-system-expat \
+        --with-dbmliborder=gdbm:ndbm \
+        --with-openssl=/usr --without-ensurepip
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -rf "$PKG/usr/lib/python3.14/test"
+}

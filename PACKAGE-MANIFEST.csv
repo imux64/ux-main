@@ -394,7 +394,7 @@ iproute2,native,native-recipes
 iputils,native,native-recipes
 iputils-ping,metadata-only,12k-index
 irssi,native,native-recipes
-iso-codes,metadata-only,12k-index
+iso-codes,native,native-recipes
 isync,metadata-only,12k-index
 iucode-tool,metadata-only,12k-index
 iwd,native,native-recipes
@@ -1406,6 +1406,7 @@ libxkbcommon0,metadata-only,12k-index
 libxkbfile,native,native-recipes
 libxkbfile1,metadata-only,12k-index
 libxkbui,native,native-recipes
+libxklavier,native,native-recipes
 libxml-commons-external-java,metadata-only,12k-index
 libxml-java,metadata-only,12k-index
 libxml2,native,native-recipes
@@ -4291,7 +4292,7 @@ pv,native,native-recipes
 pyright,metadata-only,12k-index
 python,native,native-recipes
 python-is-python3,metadata-only,12k-index
-python3,metadata-only,12k-index
+python3,native,native-recipes
 python3-absl-py,metadata-only,12k-index
 python3-ace-tools,metadata-only,12k-index
 python3-acme,metadata-only,12k-index

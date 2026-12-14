@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libxklavier
+name=libxklavier
+version=5.4
+description="High-level library API for the X Keyboard Extension"
+url="https://freedesktop.org/wiki/Software/LibXklavier/"
+source=(https://people.freedesktop.org/~svu/libxklavier-$version.tar.bz2)
+sha256=(17a34194df5cbcd3b7bfd0f561d95d1f723aa1c87fca56bc2c209514460a9320)
+depends=(glib libxkbfile libxml2 xorg-libxi xorg-xkeyboard-config iso-codes)
+build_depends=(make pkgconf glib libxkbfile libxml2 xorg-libxi xorg-xkeyboard-config iso-codes)
+
+build() {
+    ./configure --prefix=/usr --disable-static --disable-introspection
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

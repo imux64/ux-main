@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='iso-codes'
-version='metadata-only'
-description='Debian package: ISO language, territory, currency, script codes and their translations. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=iso-codes&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX source recipe for iso-codes
+name=iso-codes
+version=4.20.1
+description="Locale data for country, language and currency names"
+url="https://salsa.debian.org/iso-codes-team/iso-codes"
+source=(https://deb.debian.org/debian/pool/main/i/iso-codes/iso-codes_$version.orig.tar.xz)
+sha256=(5d551f3ddb32548c4321e9011720fd97751af0107592f79ebffc939bd32f2268)
 depends=()
-catalog_only=1
+build_depends=(meson ninja pkgconf gettext python3)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
