@@ -383,7 +383,7 @@ initramfs-tools,metadata-only,12k-index
 initramfs-tools-bin,metadata-only,12k-index
 initramfs-tools-core,metadata-only,12k-index
 inkscape,metadata-only,12k-index
-inotify-tools,metadata-only,12k-index
+inotify-tools,native,native-recipes
 ipcalc,native,native-recipes
 iperf3,native,native-recipes
 iproute2,native,native-recipes
@@ -1473,6 +1473,7 @@ linux-kbuild-6.12.107+deb13,metadata-only,12k-index
 linux-libc-dev,metadata-only,12k-index
 linuxconsoletools,metadata-only,12k-index
 llvm,native,native-recipes
+lm_sensors,native,native-recipes
 login,metadata-only,12k-index
 login.defs,metadata-only,12k-index
 logrotate,metadata-only,12k-index
@@ -2133,12 +2134,14 @@ pangomm-gtk3,metadata-only,12k-index
 papirus-folders,metadata-only,12k-index
 papirus-icon-theme,metadata-only,12k-index
 papirus-libreoffice-theme,metadata-only,12k-index
+parallel,native,native-recipes
 parole,native,native-recipes
 passt,metadata-only,12k-index
 passwd,metadata-only,12k-index
 patch,native,native-recipes
 patchelf,native,native-recipes
 pavucontrol,metadata-only,12k-index
+pciutils,native,native-recipes
 pcmanfm,metadata-only,12k-index
 pcre2,native,native-recipes
 pekwm,metadata-only,12k-index
@@ -4279,7 +4282,7 @@ prometheus-node-exporter,metadata-only,12k-index
 psmisc,native,native-recipes
 psutils,metadata-only,12k-index
 pugixml,metadata-only,12k-index
-pv,metadata-only,12k-index
+pv,native,native-recipes
 pyright,metadata-only,12k-index
 python,native,native-recipes
 python-is-python3,metadata-only,12k-index
