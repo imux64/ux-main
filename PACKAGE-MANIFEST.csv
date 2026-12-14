@@ -414,6 +414,7 @@ java-common,metadata-only,12k-index
 java-wrappers,metadata-only,12k-index
 javascript-common,metadata-only,12k-index
 jbig2dec,metadata-only,12k-index
+jbigkit,native,native-recipes
 jq,native,native-recipes
 kbd,native,native-recipes
 keyboard-configuration,metadata-only,12k-index
@@ -915,7 +916,7 @@ libminizip1t64,metadata-only,12k-index
 libmjpegutils-2.1-0t64,metadata-only,12k-index
 libmnl,native,native-recipes
 libmnl0,metadata-only,12k-index
-libmodplug,metadata-only,12k-index
+libmodplug,native,native-recipes
 libmodplug1,metadata-only,12k-index
 libmount1,metadata-only,12k-index
 libmp3lame0,metadata-only,12k-index
@@ -1252,6 +1253,7 @@ libtext-iconv-perl,metadata-only,12k-index
 libtext-wrapi18n-perl,metadata-only,12k-index
 libthai-data,metadata-only,12k-index
 libthai0,metadata-only,12k-index
+libtheora,native,native-recipes
 libtheora0,metadata-only,12k-index
 libtheoradec1,metadata-only,12k-index
 libtheoraenc1,metadata-only,12k-index
@@ -2047,6 +2049,7 @@ openssl,native,native-recipes
 openssl-provider-legacy,metadata-only,12k-index
 openssl11,metadata-only,12k-index
 optipng,metadata-only,12k-index
+opus,native,native-recipes
 orage,metadata-only,12k-index
 os-prober,metadata-only,12k-index
 osinfo-db,metadata-only,12k-index
@@ -12259,6 +12262,7 @@ thunar-archive-plugin,native,native-recipes
 thunar-media-tags-plugin,native,native-recipes
 thunar-volman,native,native-recipes
 tidy,metadata-only,12k-index
+tiff,native,native-recipes
 tig,native,native-recipes
 time,native,native-recipes
 timgm6mb-soundfont,metadata-only,12k-index
@@ -12324,7 +12328,7 @@ vte,native,native-recipes
 wasi-libc,metadata-only,12k-index
 wasm-bindgen,metadata-only,12k-index
 wasm-component-ld,metadata-only,12k-index
-wavpack,metadata-only,12k-index
+wavpack,native,native-recipes
 wayland,metadata-only,12k-index
 wayland-protocols,metadata-only,12k-index
 webkitgtk,metadata-only,12k-index
