@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='faac'
-version='metadata-only'
-description='CRUX contrib port catalog entry (faac). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/faac/'
-source=()
-sha256=()
+# Native IMUX source recipe for FAAC
+name=faac
+version=1.30
+description="AAC audio encoder library and utility"
+url="https://www.audiocoding.com/"
+source=(https://github.com/knik0/faac/archive/1_30.tar.gz)
+sha256=(adc387ce588cca16d98c03b6ec1e58f0ffd9fc6eadb00e254157d6b16203b2d2)
 depends=()
-catalog_only=1
+build_depends=(autoconf automake libtool make)
+
+build() {
+    autoreconf -vfi
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
