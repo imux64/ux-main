@@ -5,8 +5,8 @@ description="Alternate application menu plugin for Xfce"
 url="https://gitlab.xfce.org/panel-plugins/xfce4-whiskermenu-plugin"
 source=(https://archive.xfce.org/src/panel-plugins/xfce4-whiskermenu-plugin/2.10/xfce4-whiskermenu-plugin-$version.tar.xz)
 sha256=(8b5a777a5d9df1f1c39b109ba8b2d045cb2cc02c41a9a297aa00dcb2a4520530)
-depends=(exo garcon xfce4-panel)
-build_depends=(cmake gettext pkgconf)
+depends=(exo garcon xfce4-panel libxfce4ui libxfce4util libxfce4windowing gtk3)
+build_depends=(cmake gettext pkgconf exo garcon xfce4-panel libxfce4ui libxfce4util libxfce4windowing gtk3)
 
 build() {
     cmake -S . -B build \
