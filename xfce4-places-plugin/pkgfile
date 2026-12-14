@@ -1,0 +1,15 @@
+# Native IMUX source recipe for the Xfce Places panel plugin
+name=xfce4-places-plugin
+version=1.9.0
+description="Places, documents and removable drives menu for Xfce"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-places-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-places-plugin/1.9/xfce4-places-plugin-$version.tar.xz)
+sha256=(76d95687e0bea267465e832eea6266563a18d2219192f9e8af6f88e899262e43)
+depends=(exo xfce4-panel libnotify glib gtk3 libxfce4ui libxfce4util xfconf)
+build_depends=(meson ninja pkgconf gettext exo xfce4-panel libnotify glib gtk3 libxfce4ui libxfce4util xfconf)
+
+build() {
+    meson setup build --prefix=/usr
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}

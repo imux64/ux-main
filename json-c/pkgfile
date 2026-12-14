@@ -1,0 +1,19 @@
+# Native IMUX source recipe for json-c
+name=json-c
+version=0.18
+description="JSON implementation in C"
+url="https://json-c.github.io/json-c"
+source=(https://s3.amazonaws.com/json-c_releases/releases/json-c-$version.tar.gz)
+sha256=(876ab046479166b869afc6896d288183bbc0e5843f141200c677b3e8dfb11724)
+depends=()
+build_depends=(cmake make doxygen)
+
+build() {
+    cmake -S . -B build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DENABLE_THREADING=ON -DBUILD_STATIC_LIBS=ON \
+        -DENABLE_RDRAND=OFF
+    cmake --build build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

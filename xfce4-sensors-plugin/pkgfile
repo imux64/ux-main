@@ -1,0 +1,17 @@
+# Native IMUX source recipe for the Xfce sensors panel plugin
+name=xfce4-sensors-plugin
+version=1.5.0
+description="Hardware sensor monitor for the Xfce panel"
+url="https://goodies.xfce.org/projects/panel-plugins/xfce4-sensors-plugin"
+source=(https://archive.xfce.org/src/panel-plugins/xfce4-sensors-plugin/1.5/xfce4-sensors-plugin-$version.tar.xz)
+sha256=(840442b87fdddcd8595bd9f83ea8b81f771fe296bb9d2abf0e1979e208727ae9)
+depends=(lm_sensors xfce4-panel libnotify glib gtk3 libxfce4ui libxfce4util)
+build_depends=(meson ninja pkgconf gettext lm_sensors xfce4-panel libnotify glib gtk3 libxfce4ui libxfce4util)
+
+build() {
+    meson setup build --prefix=/usr \
+        -Dhddtemp-path=/usr/bin/hddtemp \
+        -Dprocacpi=enabled -Dsysfsacpi=enabled -Dxnvctrl=disabled
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
