@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXcursor
+name=libXcursor
+version=1.2.3
+description="Client-side cursor loading library for X"
+url="https://gitlab.freedesktop.org/xorg/lib/libxcursor"
+source=(https://www.x.org/releases/individual/lib/libXcursor-$version.tar.xz)
+sha256=(fde9402dd4cfe79da71e2d96bb980afc5e6ff4f8a7d74c159e1966afb2b2c2c0)
+depends=(libX11 libXfixes libXrender)
+build_depends=(make pkgconf xorgproto libXfixes libXrender)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
