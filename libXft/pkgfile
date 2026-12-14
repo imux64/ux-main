@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXft
+name=libXft
+version=2.3.9
+description="Xft client-side font rendering library"
+url="https://gitlab.freedesktop.org/xorg/lib/libxft"
+source=(https://www.x.org/releases/individual/lib/libXft-$version.tar.xz)
+sha256=(60a25b78945ed6932635b3bb1899a517d31df7456e69867ffba27f89ff3976f5)
+depends=(fontconfig freetype libXrender libX11)
+build_depends=(make pkgconf xorgproto libXrender freetype fontconfig)
+
+build() {
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
