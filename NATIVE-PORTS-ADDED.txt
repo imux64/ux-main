@@ -71,3 +71,10 @@ libspiro
 libstaroffice
 libtermkey
 libtommath
+libtorrent
+libtpms
+libudev0-shim
+libuninameslist
+libvirt
+libwpg
+libzmf
