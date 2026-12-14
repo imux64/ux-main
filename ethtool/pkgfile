@@ -1,0 +1,15 @@
+# Native IMUX source recipe for ethtool
+name=ethtool
+version=7.1
+description="Utility for controlling network drivers and hardware"
+url="https://www.kernel.org/pub/software/network/ethtool/"
+source=(https://www.kernel.org/pub/software/network/ethtool/ethtool-$version.tar.xz)
+sha256=(4d78c26edc0255bc92f4b995b5fd66108d75ff966ed4694f6025a6d370bc2496)
+depends=(libmnl)
+build_depends=(make pkgconf libmnl)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
