@@ -59,6 +59,7 @@ bluez,native,native-recipes
 boost,metadata-only,12k-index
 botan,metadata-only,12k-index
 bpftool,metadata-only,12k-index
+bridge-utils,native,native-recipes
 brillo,metadata-only,12k-index
 brotli,native,native-recipes
 bsdutils,metadata-only,12k-index
@@ -397,6 +398,7 @@ irssi,native,native-recipes
 iso-codes,native,native-recipes
 isync,metadata-only,12k-index
 iucode-tool,metadata-only,12k-index
+iw,native,native-recipes
 iwd,native,native-recipes
 j4-dmenu-desktop,metadata-only,12k-index
 jansson,native,native-recipes
@@ -952,6 +954,7 @@ libngtcp2-crypto-gnutls8,metadata-only,12k-index
 libnice,metadata-only,12k-index
 libnice10,metadata-only,12k-index
 libnl,native,native-recipes
+libnl3,native,native-recipes
 libnorm1t64,metadata-only,12k-index
 libnotify,native,native-recipes
 libnpth0t64,metadata-only,12k-index
@@ -1557,6 +1560,7 @@ neatvnc,metadata-only,12k-index
 neofetch,native,native-recipes
 neomutt,metadata-only,12k-index
 neovim-qt,metadata-only,12k-index
+net-tools,native,native-recipes
 netavark,metadata-only,12k-index
 netbase,metadata-only,12k-index
 netcat-openbsd,metadata-only,12k-index
@@ -4256,6 +4260,7 @@ php8.4-common,metadata-only,12k-index
 php8.4-opcache,metadata-only,12k-index
 php8.4-readline,metadata-only,12k-index
 physfs,native,native-recipes
+picocom,native,native-recipes
 picom,metadata-only,12k-index
 pigz,native,native-recipes
 pinentry-curses,metadata-only,12k-index
@@ -12232,6 +12237,7 @@ texscript-vpe,metadata-only,12k-index
 texscript-webquiz,metadata-only,12k-index
 texscript-wordcount,metadata-only,12k-index
 texscript-xindex,metadata-only,12k-index
+tftp-hpa,native,native-recipes
 thunar,native,native-recipes
 thunar-archive-plugin,native,native-recipes
 thunar-media-tags-plugin,native,native-recipes
@@ -12251,7 +12257,7 @@ tmux,native,native-recipes
 tofi,metadata-only,12k-index
 toybox,native,native-recipes
 tpm2-tss,metadata-only,12k-index
-traceroute,metadata-only,12k-index
+traceroute,native,native-recipes
 tre-command,metadata-only,12k-index
 tree,native,native-recipes
 tree-sitter-vim,metadata-only,12k-index
@@ -12314,6 +12320,7 @@ which,native,native-recipes
 whois,native,native-recipes
 wire-go,metadata-only,12k-index
 wireguard-tools,metadata-only,12k-index
+wireless-regdb,native,native-recipes
 wireplumber,metadata-only,12k-index
 wireshark,metadata-only,12k-index
 wl-clipboard,metadata-only,12k-index
@@ -12321,6 +12328,7 @@ wlroots,metadata-only,12k-index
 wlsunset,metadata-only,12k-index
 wmctrl,metadata-only,12k-index
 wofi,metadata-only,12k-index
+wpa_supplicant,native,native-recipes
 wpebackend-fdo,metadata-only,12k-index
 x11-common,metadata-only,12k-index
 x11-utils,metadata-only,12k-index

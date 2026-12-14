@@ -1,0 +1,15 @@
+# Native IMUX source recipe for tftp-hpa
+name=tftp-hpa
+version=5.2
+description="TFTP client and server"
+url="https://www.kernel.org/pub/software/network/tftp/tftp-hpa/"
+source=(https://www.kernel.org/pub/software/network/tftp/tftp-hpa-$version.tar.gz)
+sha256=(acc04dde662491e3092565ecf9bde504c47dbb1bb0408366009b138fe7754cab)
+depends=(readline)
+build_depends=(make automake readline)
+
+build() {
+    ./configure --prefix=/usr --sbindir=/usr/bin --without-tcpwrappers
+    make -j"${MAKEJOBS:-1}" CFLAGS="${CFLAGS:-} -fcommon"
+    make INSTALLROOT="$PKG" install
+}

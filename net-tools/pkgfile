@@ -1,0 +1,25 @@
+# Native IMUX source recipe for net-tools
+name=net-tools
+version=2.10
+description="Basic Linux networking tools"
+url="https://github.com/ecki/net-tools"
+source=(https://github.com/ecki/net-tools/archive/refs/tags/v$version.tar.gz)
+sha256=(8e186f65f0ff304989b3dc8b0067c3a07d36ae777da60667bdd6ccb2730908d2)
+depends=()
+build_depends=(make)
+
+build() {
+    sed -i 's|/sbin|/bin|' Makefile
+    sed -i 's|/bin|/usr/bin|' Makefile
+    yes "" | make config
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" CFLAGS="${CFLAGS:-}"
+    make BASEDIR="$PKG" BINDIR=/usr/bin SBINDIR=/usr/bin install
+    if [ -x "$PKG/usr/bin/ifconfig" ]; then
+        mv "$PKG/usr/bin/ifconfig" "$PKG/usr/bin/net-tools-ifconfig"
+    fi
+    if [ -x "$PKG/usr/bin/hostname" ]; then
+        mv "$PKG/usr/bin/hostname" "$PKG/usr/bin/net-tools-hostname"
+    fi
+    rm -f "$PKG/usr/bin/dnsdomainname" "$PKG/usr/bin/ypdomainname" \
+        "$PKG/usr/bin/nisdomainname" "$PKG/usr/bin/domainname"
+}

@@ -1,9 +1,16 @@
-# Catalog source: Debian package database
-name='traceroute'
-version='metadata-only'
-description='Debian package: Traces the route taken by packets over an IPv4/IPv6 network. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=traceroute&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX source recipe for traceroute
+name=traceroute
+version=2.1.6
+description="Trace the route taken by packets over IPv4 and IPv6"
+url="https://traceroute.sourceforge.net/"
+source=(https://downloads.sourceforge.net/project/traceroute/traceroute-$version.tar.gz)
+sha256=(9ccef9cdb9d7a98ff7fbf93f79ebd0e48881664b525c4b232a0fcec7dcb9db5e)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    make -j"${MAKEJOBS:-1}" CFLAGS="${CFLAGS:-} ${CPPFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    install -Dm755 traceroute/traceroute "$PKG/usr/bin/traceroute"
+    install -Dm644 traceroute/traceroute.8 "$PKG/usr/share/man/man8/traceroute.8"
+    ln -s traceroute "$PKG/usr/bin/traceroute6"
+}
