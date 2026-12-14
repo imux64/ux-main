@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='confuse'
-version='metadata-only'
-description='CRUX contrib port catalog entry (confuse). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/confuse/'
-source=()
-sha256=()
+# Native IMUX source recipe for libconfuse
+name=confuse
+version=3.4
+description="Small configuration file parser library for C"
+url="https://github.com/martinh/libconfuse"
+source=(https://github.com/martinh/libconfuse/releases/download/v$version/confuse-$version.tar.xz)
+sha256=(36bfa3928f9c323914c7c8317e8722cb22f41db69d7c9d4c24b4689fa955445d)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr --enable-shared --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
