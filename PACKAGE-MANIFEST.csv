@@ -460,6 +460,7 @@ libalgorithm-diff-perl,metadata-only,12k-index
 libalgorithm-diff-xs-perl,metadata-only,12k-index
 libalgorithm-merge-perl,metadata-only,12k-index
 libann0,metadata-only,12k-index
+libao,native,native-recipes
 libaom-dev,metadata-only,12k-index
 libaom3,metadata-only,12k-index
 libapache-pom-java,metadata-only,12k-index
@@ -934,7 +935,7 @@ libmpack,metadata-only,12k-index
 libmpc3,metadata-only,12k-index
 libmpcdec,native,native-recipes
 libmpcdec6,metadata-only,12k-index
-libmpdclient,metadata-only,12k-index
+libmpdclient,native,native-recipes
 libmpeg2-4,metadata-only,12k-index
 libmpeg2encpp-2.1-0t64,metadata-only,12k-index
 libmpfr6,metadata-only,12k-index
@@ -1010,6 +1011,7 @@ libopenjp2-7-dev,metadata-only,12k-index
 libopenmpt0t64,metadata-only,12k-index
 libopenni2-0,metadata-only,12k-index
 libopus0,metadata-only,12k-index
+libopusenc,native,native-recipes
 liborc-0.4-0t64,metadata-only,12k-index
 liborcus,metadata-only,12k-index
 liborcus-0.18-0,metadata-only,12k-index
@@ -1186,7 +1188,7 @@ libsframe1,metadata-only,12k-index
 libsharpyuv-dev,metadata-only,12k-index
 libsharpyuv0,metadata-only,12k-index
 libshine3,metadata-only,12k-index
-libshout,metadata-only,12k-index
+libshout,native,native-recipes
 libshout3,metadata-only,12k-index
 libsidplay1v5,metadata-only,12k-index
 libsidplayfp,native,native-recipes
@@ -2062,6 +2064,8 @@ openssl-provider-legacy,metadata-only,12k-index
 openssl11,metadata-only,12k-index
 optipng,metadata-only,12k-index
 opus,native,native-recipes
+opus-tools,native,native-recipes
+opusfile,native,native-recipes
 orage,metadata-only,12k-index
 os-prober,metadata-only,12k-index
 osinfo-db,metadata-only,12k-index
