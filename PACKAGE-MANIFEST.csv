@@ -1336,6 +1336,7 @@ libx265-215,metadata-only,12k-index
 libXau,native,native-recipes
 libxau-dev,metadata-only,12k-index
 libxau6,metadata-only,12k-index
+libXaw,native,native-recipes
 libxaw7,metadata-only,12k-index
 libxcb,native,native-recipes
 libxcb-composite0,metadata-only,12k-index
@@ -1387,6 +1388,7 @@ libxinerama1,metadata-only,12k-index
 libxkbcommon,native,native-recipes
 libxkbcommon-x11-0,metadata-only,12k-index
 libxkbcommon0,metadata-only,12k-index
+libxkbfile,native,native-recipes
 libxkbfile1,metadata-only,12k-index
 libxml-commons-external-java,metadata-only,12k-index
 libxml-java,metadata-only,12k-index
@@ -12303,9 +12305,13 @@ x265,metadata-only,12k-index
 xa,metadata-only,12k-index
 xapian-core,metadata-only,12k-index
 xarchiver,native,native-recipes
-xauth,metadata-only,12k-index
+xauth,native,native-recipes
+xbitmaps,native,native-recipes
+xcalc,native,native-recipes
 xcb-proto,native,native-recipes
 xclip,native,native-recipes
+xclock,native,native-recipes
+xconsole,native,native-recipes
 xdg-dbus-proxy,metadata-only,12k-index
 xdg-desktop-portal-gtk,metadata-only,12k-index
 xdg-user-dirs,metadata-only,12k-index
@@ -12330,6 +12336,7 @@ xfonts-encodings,metadata-only,12k-index
 xfonts-utils,metadata-only,12k-index
 xfwm4,native,native-recipes
 xkb-data,metadata-only,12k-index
+xload,native,native-recipes
 xmessage,metadata-only,12k-index
 xmlsec,metadata-only,12k-index
 xmlstarlet,metadata-only,12k-index
@@ -12361,6 +12368,8 @@ xsel,native,native-recipes
 xserver-common,metadata-only,12k-index
 xserver-xorg-core,metadata-only,12k-index
 xserver-xorg-video-dummy,metadata-only,12k-index
+xsetroot,native,native-recipes
+xterm,native,native-recipes
 xtrans,native,native-recipes
 xtrans-dev,metadata-only,12k-index
 xvfb,metadata-only,12k-index
