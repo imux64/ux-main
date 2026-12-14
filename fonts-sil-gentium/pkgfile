@@ -1,9 +1,14 @@
-# Catalog source: Debian package database
-name='fonts-sil-gentium'
-version='metadata-only'
-description='Debian package: extended Unicode Latin font ("a typeface for the nations"). Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fonts-sil-gentium&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX font port: SIL Gentium Plus
+name=fonts-sil-gentium
+version=6.200
+description="Unicode font supporting extended Latin and Cyrillic"
+url="https://software.sil.org/gentium/"
+source=(https://software.sil.org/downloads/r/gentium/GentiumPlus-$version.zip)
+sha256=(9b21103b79961149b6508791572acb3b2fe7eb621474c57d5e4ee37e76d7b073)
 depends=()
-catalog_only=1
+build_depends=(unzip)
+
+build() {
+    mkdir -p "$PKG/usr/share/fonts/SIL"
+    find . -maxdepth 2 -type f -name '*.ttf' -exec cp -t "$PKG/usr/share/fonts/SIL" {} +
+}
