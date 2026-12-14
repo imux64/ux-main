@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='ayatana-ido'
-version='metadata-only'
-description='CRUX contrib port catalog entry (ayatana-ido). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/ayatana-ido/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=ayatana-ido
+version=0.10.4
+description='Ayatana Indicator Display Object'
+url='https://ayatanaindicators.github.io'
+source=('https://github.com/AyatanaIndicators/ayatana-ido/archive/0.10.4.tar.g')
+sha256=(bd59abd5f1314e411d0d55ce3643e91cef633271f58126be529de5fb71c5ab38)
+depends=(  )
+build_depends=( glib cmake ninja make )
+build() { cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib '-DENABLE_TESTS=O'; cmake --build build --parallel "${MAKEJOBS:-1}"; DESTDIR="$PKG" cmake --install build; }

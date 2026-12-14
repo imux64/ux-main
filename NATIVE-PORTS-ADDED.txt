@@ -81,3 +81,7 @@ libzmf
 amdgpu_top
 aml
 ansible-language-server
+apt
+ayatana-ido
+bandwhich
+bash-language-server

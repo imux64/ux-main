@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='bash-language-server'
-version='metadata-only'
-description='CRUX contrib port catalog entry (bash-language-server). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/bash-language-server/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=bash-language-server
+version=5.8.1
+description='Bash language serve'
+url='https://github.com/bash-lsp/bash-language-serve'
+source=('https://github.com/bash-lsp/bash-language-server/archive/refs/tags/server-5.8.1.tar.g')
+sha256=(217561dd9ba4eec4e73b4a89ce8ec4259d78d0dfb5966caf55b86a7765b84eb7)
+depends=(  )
+build_depends=( make )
