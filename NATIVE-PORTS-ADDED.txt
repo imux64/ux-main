@@ -173,3 +173,13 @@ tini
 libsigc++
 pangomm
 gcab
+gtest
+glibmm
+xcb-util-keysyms
+xcb-util-wm
+xcb-util-renderutil
+xcb-util-image
+xcb-util-cursor
+inih
+cgif
+md4c

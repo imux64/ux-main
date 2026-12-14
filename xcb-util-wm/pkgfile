@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=xcb-util-wm
+version=0.4.2
+description="XCB window manager helpers for ICCCM and EWMH"
+url="https://xcb.freedesktop.org/"
+source=(https://xcb.freedesktop.org/dist/xcb-util-wm-$version.tar.xz)
+sha256=(62c34e21d06264687faea7edbf63632c9f04d55e72114aa4a57bb95e4f888a0b)
+depends=(libxcb xcb-util)
+build_depends=(m4 pkgconf make)

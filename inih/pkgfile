@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=inih
+version=63
+description="Simple ini file parser library"
+url="https://github.com/benhoyt/inih"
+source=(https://github.com/benhoyt/inih/archive/r$version.tar.gz)
+sha256=(5d7967de62c5bfdc4f9f5ab06ce44c9e498bae021c7dac5792c0696e76aa9963)
+depends=()
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Ddistro_install=true -Ddefault_library=shared
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

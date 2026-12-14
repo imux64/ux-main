@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=gtest
+version=1.17.0
+description="Google's framework for writing C++ tests"
+url="https://github.com/google/googletest"
+source=(https://github.com/google/googletest/archive/v$version.tar.gz)
+sha256=(65fab701d9829d38cb77c14acdc431d2108bfdbf8979e40eb8ae567edf10b27c)
+depends=()
+build_depends=(unzip cmake make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DBUILD_SHARED_LIBS=ON -DCMAKE_SKIP_RPATH=ON
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/gtest/LICENSE"
+}
