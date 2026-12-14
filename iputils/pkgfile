@@ -1,17 +1,23 @@
-# Pakger native recipe. Upstream source recipe adapted for Pakger.
-# Source provenance: https://github.com/iputils/iputils
-# Review and pin SHA-256 before using this recipe in a production repository.
+# Native IMUX source recipe for iputils
 name=iputils
 version=20250605
-description="Essential Linux network diagnostic utilities"
+description="Linux networking utilities including ping, arping and tracepath"
 url="https://github.com/iputils/iputils"
 source=(https://github.com/iputils/iputils/archive/refs/tags/$version.tar.gz)
-depends=(libcap)
+sha256=(19e680c9eef8c079da4da37040b5f5453763205b4edfb1e2c114de77908927e4)
+depends=()
 build_depends=(meson ninja pkgconf)
-build_cwd=auto
+
 build() {
-    meson setup build . --prefix=/usr --buildtype=release --wrap-mode=nodownload \
-        -Dman=false -Dsystemdunitdir=no
-    meson compile -C build
-    DESTDIR="$PKG" meson install -C build
+    meson setup build \
+        --prefix=/usr \
+        --buildtype=release \
+        -DUSE_CAP=false \
+        -DUSE_IDN=false \
+        -DBUILD_MANS=false \
+        -DNO_SETCAP_OR_SUID=true \
+        -DINSTALL_SYSTEMD_UNITS=false \
+        -DUSE_GETTEXT=false
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
 }
