@@ -1,0 +1,16 @@
+# Native IMUX source recipe for ltrace
+name=ltrace
+version=0.7.3.20160924
+description="Tracks runtime library calls in dynamically linked programs"
+url="https://github.com/dkogan/ltrace"
+source=(https://github.com/dkogan/ltrace/archive/82c66409c7a93ca6ad2e4563ef030dfb7e6df4d4.tar.gz)
+sha256=(4aecf69e4a33331aed1e50ce4907e73a98cbccc4835febc3473863474304d547)
+depends=(elfutils)
+build_depends=(autoconf automake libtool make elfutils)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
