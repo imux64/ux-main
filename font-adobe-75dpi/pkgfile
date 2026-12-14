@@ -1,0 +1,16 @@
+# Native IMUX source recipe for font-adobe-75dpi
+name=font-adobe-75dpi
+version=1.0.4
+description="X11 font package: font-adobe-75dpi"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-adobe-75dpi-$version.tar.gz)
+sha256=(6a2be7148406fc5df4f1b5258955418fdacb17ee19946613164517ff501c41c7)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr --with-fontrootdir=/usr/share/fonts/X11
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    find "$PKG/usr/share/fonts/X11" -type f \\( -name fonts.dir -o -name fonts.scale \\) -delete 2>/dev/null || true
+}
