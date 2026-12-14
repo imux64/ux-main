@@ -1,0 +1,16 @@
+# Native IMUX source recipe for font-micro-misc
+name=font-micro-misc
+version=1.0.4
+description="X11 bitmap font package: font-micro-misc"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-micro-misc-$version.tar.xz)
+sha256=(2ee0b9d6bd7ae849aff1bd82efab44a1b6b368fbb5e11d12ff7f015a3df6f943)
+depends=(font-util)
+build_depends=(make pkgconf bdftopcf font-util)
+
+build() {
+    ./configure --prefix=/usr --with-fontrootdir=/usr/share/fonts/X11
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    find "$PKG/usr/share/fonts/X11" -type f \( -name fonts.dir -o -name fonts.scale \) -delete 2>/dev/null || true
+}
