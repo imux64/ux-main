@@ -1,9 +1,15 @@
-# Catalog source: Debian package database
-name='hicolor-icon-theme'
-version='metadata-only'
-description='Debian package: default fallback theme for FreeDesktop.org icon themes. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=hicolor-icon-theme&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX source recipe for hicolor-icon-theme
+name=hicolor-icon-theme
+version=0.18
+description="Freedesktop standard hicolor icon theme"
+url="https://www.freedesktop.org/wiki/Software/icon-theme"
+source=(http://icon-theme.freedesktop.org/releases/hicolor-icon-theme-$version.tar.xz)
+sha256=(db0e50a80aa3bf64bb45cbca5cf9f75efd9348cf2ac690b907435238c3cf81d7)
 depends=()
-catalog_only=1
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --buildtype=release
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
