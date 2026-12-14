@@ -1,0 +1,14 @@
+# Native IMUX source recipe for cpuid (x86 only)
+name=cpuid
+version=20260503
+description="Dump detailed x86 CPU identification information"
+url="https://www.etallen.com/cpuid.html"
+source=(https://www.etallen.com/cpuid/cpuid-$version.src.tar.gz)
+sha256=(8ee10fb48d4aa20c484a75d6852883710286ed2975c314bda6d0b0383908cbfe)
+depends=()
+build_depends=(make perl)
+
+build() {
+    make -j"${MAKEJOBS:-1}" CC="${CC:-gcc}" CFLAGS="${CFLAGS:-}"
+    make DESTDIR="$PKG" prefix=/usr install
+}
