@@ -1,9 +1,22 @@
-# Catalog source: CRUX contrib PortDB
-name='dav1d'
-version='metadata-only'
-description='CRUX contrib port catalog entry (dav1d). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/dav1d/'
-source=()
-sha256=()
+# Native IMUX source recipe for dav1d
+name=dav1d
+version=1.5.5
+description="Small and fast AV1 decoder"
+url="https://code.videolan.org/videolan/dav1d"
+source=(https://code.videolan.org/videolan/dav1d/-/archive/$version/dav1d-$version.tar.bz2)
+sha256=(afc5378daba30eafd11d7b4f0ec863270d7b175f38393a2e1e0ff76f3a45c8b9)
 depends=()
-catalog_only=1
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build \
+        --prefix=/usr \
+        --libdir=lib \
+        --buildtype=release \
+        -Denable_asm=false \
+        -Denable_tools=true \
+        -Denable_tests=false \
+        -Dtestdata_tests=false
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
