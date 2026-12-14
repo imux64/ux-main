@@ -104,3 +104,11 @@ containerd
 coturn
 criu
 crossguid
+crun
+czkawka
+davfs2
+dpkg
+ebook-tools
+fakeroot
+fio
+flatbuffers

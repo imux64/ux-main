@@ -1,9 +1,10 @@
-# Catalog source: Debian package database
-name='fakeroot'
-version='metadata-only'
-description='Debian package: tool for simulating superuser privileges. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=fakeroot&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=fakeroot
+version=1.37.1.1
+description='Gives a fake root environmen'
+url='https://salsa.debian.org/clint/fakeroo'
+source=('https://salsa.debian.org/clint/fakeroot/-/archive/upstream/1.37.1.1/fakeroot-upstream-1.37.1.1.tar.g')
+sha256=(caeef85642445245e4e994ce3633d21718a0baf16d5398e280b3149cbfcfae35)
+depends=(  )
+build_depends=( acl automake make )
+configure_args=( '--disable-stati' )
