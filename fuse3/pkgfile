@@ -1,0 +1,23 @@
+# Native IMUX source recipe for fuse3
+name=fuse3
+version=3.18.3
+description="Filesystem in Userspace 3.x"
+url="https://github.com/libfuse/libfuse"
+source=(https://github.com/libfuse/libfuse/releases/download/fuse-$version/fuse-$version.tar.gz)
+sha256=(bcd19582c5e30f7fe45dd86a5540e998590aa01903afc7ebcbeea6c8ac5421ee)
+depends=(eudev)
+build_depends=(meson ninja pkgconf eudev)
+
+build() {
+    meson setup build \
+        --prefix=/usr \
+        --sbindir=bin \
+        --buildtype=release \
+        -Db_lto=false \
+        -Dexamples=false \
+        -Duseroot=false \
+        -Dtests=false \
+        -Ddefault_library=both
+    ninja -C build -j"${MAKEJOBS:-1}"
+    DESTDIR="$PKG" ninja -C build install
+}
