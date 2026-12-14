@@ -91,6 +91,7 @@ cgif,native,native-recipes
 cglm,native,native-recipes
 cgroupfs-mount,metadata-only,12k-index
 check,native,native-recipes
+checkbashisms,native,native-recipes
 chmlib,native,native-recipes
 chntpw,native,native-recipes
 chromium,metadata-only,12k-index
@@ -163,6 +164,7 @@ dekit,metadata-only,12k-index
 delta,metadata-only,12k-index
 desktop-file-utils,native,native-recipes
 dhcpcd,native,native-recipes
+dhex,native,native-recipes
 diagnostic-languageserver,metadata-only,12k-index
 dictionaries-common,metadata-only,12k-index
 diffutils,native,native-recipes
@@ -403,6 +405,7 @@ hdparm,native,native-recipes
 hedgewars,metadata-only,12k-index
 hello,native,native-recipes
 help2man,native,native-recipes
+hexedit,native,native-recipes
 hicolor-icon-theme,native,native-recipes
 highlight,native,native-recipes
 hiredis,native,native-recipes
@@ -454,6 +457,7 @@ java-wrappers,metadata-only,12k-index
 javascript-common,metadata-only,12k-index
 jbig2dec,native,native-recipes
 jbigkit,native,native-recipes
+jpegoptim,native,native-recipes
 jq,native,native-recipes
 kbd,native,native-recipes
 keyboard-configuration,metadata-only,12k-index
@@ -12566,9 +12570,10 @@ zix,native,native-recipes
 zlib,native,native-recipes
 zlib1g,metadata-only,12k-index
 zlib1g-dev,metadata-only,12k-index
-zopfli,metadata-only,12k-index
+zopfli,native,native-recipes
 zpool-iostat-viz,metadata-only,12k-index
 zr,metadata-only,12k-index
 zsh,native,native-recipes
 zstd,native,native-recipes
+zsync,native,native-recipes
 zxcvbn-c,metadata-only,12k-index

@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='zopfli'
-version='metadata-only'
-description='CRUX contrib port catalog entry (zopfli). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/zopfli/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=zopfli
+version=1.0.3
+description="High-ratio DEFLATE, gzip and zlib compression utility"
+url="https://github.com/google/zopfli"
+source=(https://github.com/google/zopfli/archive/zopfli-$version.tar.gz)
+sha256=(e955a7739f71af37ef3349c4fa141c648e8775bceb2195be07e86f8e638814bd)
+depends=(zlib)
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DZOPFLI_BUILD_SHARED=ON
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}
