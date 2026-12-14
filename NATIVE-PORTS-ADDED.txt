@@ -136,3 +136,10 @@ lsp-plugins
 lv2
 mdds
 mediainfo
+mercurial
+mkvtoolnix
+mono
+mosh
+mpdris2
+mujs
+ndctl

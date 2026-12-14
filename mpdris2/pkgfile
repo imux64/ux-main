@@ -1,9 +1,9 @@
-# Catalog source: CRUX contrib PortDB
-name='mpdris2'
-version='metadata-only'
-description='CRUX contrib port catalog entry (mpdris2). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/mpdris2/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=mpdris2
+version=0.10.0
+description='Provides MPRIS 2 support to mpd (Music Player Daemon'
+url='https://github.com/eonpatapon/mpDris'
+source=('https://github.com/eonpatapon/mpDris2/archive/0.10.0.tar.g')
+sha256=(37aea1eb5beae03f4344593bf3e490cfa78ce8adc0a1882bac403ff3a35c633b)
+depends=(  )
+build_depends=( autoconf automake make )

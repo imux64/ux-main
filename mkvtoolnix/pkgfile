@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='mkvtoolnix'
-version='metadata-only'
-description='CRUX contrib port catalog entry (mkvtoolnix). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/mkvtoolnix/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=mkvtoolnix
+version=104.0
+description='Create, alter and inspect Matroska video'
+url='https://mkvtoolnix.downloa'
+source=('https://mkvtoolnix.download/sources/mkvtoolnix-104.0.tar.x')
+sha256=(8f07b39d6cea1aad029f253e0e6e6a54c0e0f3ba91bfc3b2157915630d48a62b)
+depends=(  )
+build_depends=( cmark file gmp libdvdread libmatroska libvorbis pcre2 autoconf gettext libxslt make )
+configure_args=( '--with-docbook-xsl-root=/usr/share/xsl/docbook' '--disable-update-chec' )

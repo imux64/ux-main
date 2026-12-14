@@ -1,9 +1,10 @@
-# Catalog source: CRUX contrib PortDB
-name='ndctl'
-version='metadata-only'
-description='CRUX contrib port catalog entry (ndctl). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/ndctl/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=ndctl
+version=70.1
+description='Utility library for managing libnvdim'
+url='https://github.com/pmem/ndct'
+source=('https://github.com/pmem/ndctl/archive/v70.1.tar.g')
+sha256=(2b2a7e6228481076dc807df7a658ba91017658fcb932e8bea489330380d2d682)
+depends=(  )
+build_depends=( bash-completion automake libtool make )
+configure_args=( '--disable-docs' '--without-system' )
