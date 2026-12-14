@@ -1,0 +1,15 @@
+# Native IMUX source recipe for lsscsi
+name=lsscsi
+version=0.32
+description="List information about SCSI devices in Linux"
+url="http://sg.danny.cz/scsi/lsscsi.html"
+source=(http://sg.danny.cz/scsi/lsscsi-$version.tgz)
+sha256=(0a800e9e94dca2ab702d65d72777ae8cae078e3d74d0bcbed64ba0849e8029a1)
+depends=()
+build_depends=(make)
+
+build() {
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
