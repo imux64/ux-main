@@ -1,9 +1,14 @@
-# Catalog source: Debian package database
-name='tini'
-version='metadata-only'
-description='Debian package: tiny but valid init for containers. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=tini&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
+# Native IMUX Pakger recipe translated for IMUX.
+name=tini
+version=0.19.0
+description="Tiny but valid init for containers"
+url="https://github.com/krallin/tini"
+source=(https://github.com/krallin/tini/archive/refs/tags/v0.19.0.tar.gz)
+sha256=(0fd35a7030052acd9f58948d1d900fe1e432ee37103c5561554408bdac6bbf0d)
 depends=()
-catalog_only=1
+build_depends=(cmake make)
+build() {
+  cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib 
+  cmake --build build --parallel "${MAKEJOBS:-1}"
+  DESTDIR="$PKG" cmake --install build
+}

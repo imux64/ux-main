@@ -167,3 +167,6 @@ rapidfuzz-cpp
 rapidjson
 raptor
 rasqal
+zix
+serd
+tini

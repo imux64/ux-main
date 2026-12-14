@@ -1,9 +1,14 @@
-# Catalog source: CRUX contrib PortDB
-name='zix'
-version='metadata-only'
-description='CRUX contrib port catalog entry (zix). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/zix/'
-source=()
-sha256=()
+# Native IMUX Pakger recipe translated for IMUX.
+name=zix
+version=0.6.2
+description="C library of portability wrappers and data structures"
+url="https://gitlab.com/drobilla/zix/"
+source=(https://download.drobilla.net/zix-0.6.2.tar.xz)
+sha256=(4bc771abf4fcf399ea969a1da6b375f0117784f8fd0e2db356a859f635f616a7)
 depends=()
-catalog_only=1
+build_depends=(meson ninja pkgconf)
+build() {
+  meson setup build . --prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=lib --buildtype=release --wrap-mode=nodownload 
+  meson compile -C build
+  DESTDIR="$PKG" meson install -C build
+}

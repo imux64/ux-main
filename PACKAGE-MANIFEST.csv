@@ -1,4 +1,3 @@
-package,status,source_bundle
 0ad,metadata-only,12k-index
 acl,native,native-recipes
 acorn,metadata-only,12k-index
@@ -5236,7 +5235,7 @@ seahorse,metadata-only,12k-index
 seatd,metadata-only,12k-index
 sed,native,native-recipes
 sensible-utils,metadata-only,12k-index
-serd,metadata-only,12k-index
+serd,native,native-recipes
 setconf,metadata-only,12k-index
 shared-mime-info,metadata-only,12k-index
 shikane,metadata-only,12k-index
@@ -12307,7 +12306,7 @@ tiff,native,native-recipes
 tig,native,native-recipes
 time,native,native-recipes
 timgm6mb-soundfont,metadata-only,12k-index
-tini,metadata-only,12k-index
+tini,native,native-recipes
 tint2,native,native-recipes
 tinyxml2,metadata-only,12k-index
 tk,metadata-only,12k-index
@@ -12518,7 +12517,7 @@ zathura,native,native-recipes
 zathura-pdf-mupdf,metadata-only,12k-index
 zip,native,native-recipes
 zita-convolver,metadata-only,12k-index
-zix,metadata-only,12k-index
+zix,native,native-recipes
 zlib,native,native-recipes
 zlib1g,metadata-only,12k-index
 zlib1g-dev,metadata-only,12k-index
