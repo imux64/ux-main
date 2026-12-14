@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=bmon
+version=5.0
+description="Bandwidth monitor and rate estimator"
+url="https://github.com/tgraf/bmon/"
+source=(https://github.com/tgraf/bmon/archive/v$version.tar.gz)
+sha256=(cd7f5fb366a8c32c0e33c79a5daae78edd273993d0edf1036638f269400cf012)
+depends=(ncurses libnl3 confuse)
+build_depends=(automake pkgconf make)
+
+build() {
+    ./autogen.sh
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

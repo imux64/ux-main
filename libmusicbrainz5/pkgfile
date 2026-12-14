@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libmusicbrainz5
+version=5.1.0
+description="Library providing access to the MusicBrainz server"
+url="https://musicbrainz.org/"
+source=(https://github.com/metabrainz/libmusicbrainz/releases/download/release-$version/libmusicbrainz-$version.tar.gz)
+sha256=(6749259e89bbb273f3f5ad7acdffb7c47a2cf8fcaeab4c4695484cef5f4c6b46)
+depends=(neon libxml2)
+build_depends=(cmake pkgconf make)
+
+build() {
+    sed -i 's; \.inc;;' src/CMakeLists.txt
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

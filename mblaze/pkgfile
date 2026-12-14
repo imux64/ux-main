@@ -1,0 +1,18 @@
+# Native IMUX Pakger recipe.
+name=mblaze
+version=1.4
+description="Maildir-focused command-line mail client"
+url="https://github.com/leahneukirchen/mblaze"
+source=(https://leahneukirchen.org/releases/mblaze-$version.tar.gz)
+sha256=(7bb6f2b3f9e31963e3d38c3f4a0a07ae67190b131712f4f94bf37fb87f98a41b)
+depends=()
+build_depends=(make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    for tool in mcount mencrypt menter mgpg mmailto mopenall mp7m mraw mrecode msearch msign mverify mvi; do
+        [ ! -f "contrib/$tool" ] || install -Dm755 "contrib/$tool" "$PKG/usr/bin/$tool"
+    done
+    install -Dm644 COPYING "$PKG/usr/share/licenses/mblaze/COPYING"
+}

@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='libsigc++'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libsigc++). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libsigc%2B%2B/'
-source=()
-sha256=()
+# Native IMUX Pakger recipe.
+name=libsigc++
+version=2.12.1
+description="Type-safe callback system for C++ programs"
+url="https://libsigcplusplus.github.io/libsigcplusplus/"
+source=(https://download.gnome.org/sources/libsigc++/2.12/libsigc++-$version.tar.xz)
+sha256=(a9dbee323351d109b7aee074a9cb89ca3e7bcf8ad8edef1851f4cf359bd50843)
 depends=()
-catalog_only=1
+build_depends=(meson ninja pkgconf)
+
+build() {
+    sed -i 's/library(/both_libraries(/' sigc++/meson.build
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dbuild-examples=false -Dwarnings=max -Dbuild-tests=false
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=entr
+version=5.9
+description="Run arbitrary commands when files change"
+url="https://eradman.com/entrproject/"
+source=(https://eradman.com/entrproject/code/entr-$version.tar.gz)
+sha256=(0ef2ce7db728167844a91904944cd07c7ccc6fd3041b849cad861224d106a845)
+depends=()
+build_depends=(make)
+
+build() {
+    cp Makefile.linux Makefile
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/entr/LICENSE"
+}

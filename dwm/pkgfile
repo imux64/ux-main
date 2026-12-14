@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=dwm
+version=6.8
+description="Dynamic window manager for X"
+url="https://dwm.suckless.org/"
+source=(https://dl.suckless.org/dwm/dwm-$version.tar.gz)
+sha256=(bcf540589ad174d4073f4efa658828411e2f5ba63196cfaf6b71363700f590b7)
+depends=(libx11 libxinerama libxft freetype)
+build_depends=(make)
+
+build() {
+    [ -f config.h ] || cp config.def.h config.h
+    make CC="${CC:-cc}" INCS="-I. -I/usr/include/freetype2" LIBS="-lX11 -lXinerama -lXft -lfontconfig" CFLAGS="${CFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+}

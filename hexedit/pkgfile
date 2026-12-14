@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=hexedit
+version=1.6
+description="View and edit files in hexadecimal or ASCII"
+url="https://github.com/pixel/hexedit"
+source=(https://github.com/pixel/hexedit/archive/$version.tar.gz)
+sha256=(598906131934f88003a6a937fab10542686ce5f661134bc336053e978c4baae3)
+depends=(ncurses)
+build_depends=(automake make)
+
+build() {
+    ./autogen.sh
+    ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

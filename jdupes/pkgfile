@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=jdupes
+version=1.31.1
+description="Duplicate file finder with optional data deduplication"
+url="https://www.jdupes.com/"
+source=(https://codeberg.org/jbruchon/jdupes/archive/v$version.tar.gz)
+sha256=(c80d4c1deb03cc891a7e938f886952cfc480b8a0bc48baf21b312d350b62d8e3)
+depends=(libjodycode)
+build_depends=(make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}" ENABLE_BTRFS=0 ENABLE_DEDUPE=1
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE.txt "$PKG/usr/share/licenses/jdupes/LICENSE.txt"
+}

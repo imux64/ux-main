@@ -1,0 +1,17 @@
+# Native IMUX Pakger recipe.
+name=font-bh-lucidatypewriter-75dpi
+version=1.0.4
+description="75dpi Bigelow and Holmes Lucida Typewriter PCF fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-bh-lucidatypewriter-75dpi-$version.tar.gz)
+sha256=(8e502a1a7e81c1b95f08725f40e7e137d4d06700794d006b327d54b7c8d07f88)
+depends=(font-util)
+build_depends=(pkgconf bdftopcf font-util make)
+
+build() {
+    ./configure --prefix=/usr --with-fontrootdir=/usr/share/fonts/X11
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/75dpi/fonts.dir" "$PKG/usr/share/fonts/X11/75dpi/fonts.alias"
+    install -Dm644 COPYING "$PKG/usr/share/licenses/font-bh-lucidatypewriter-75dpi/COPYING"
+}

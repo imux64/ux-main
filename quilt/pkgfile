@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=quilt
+version=0.69
+description="Tool for working with many patches"
+url="http://savannah.nongnu.org/projects/quilt"
+source=(https://download-mirror.savannah.gnu.org/releases/quilt/quilt-$version.tar.gz)
+sha256=(555ddffde22da3c86d1caf5a9c1fb8a152ac2b84730437bd39cc08849c9f4852)
+depends=(patch perl bash)
+build_depends=(perl ed tar gettext make)
+
+build() {
+    sed -i 's|$(etcdir)/bash_completion.d|$(datadir)/bash-completion/completions|g' Makefile.in
+    ./configure --prefix=/usr --without-rpmbuild --with-bash=/bin/bash --with-date=/bin/date --with-awk=/bin/awk --with-sed=/bin/sed --with-column=/usr/bin/column
+    make -j"${MAKEJOBS:-1}"
+    make BUILD_ROOT="$PKG" install-main
+}

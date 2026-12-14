@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libwebsockets
+version=4.5.2
+description="Lightweight client and server WebSocket library"
+url="https://libwebsockets.org/"
+source=(https://github.com/warmcat/libwebsockets/archive/v$version.tar.gz)
+sha256=(04244efb7a6438c8c6bfc79b21214db5950f72c9cf57e980af57ca321aae87b2)
+depends=(libcap libev libuv openssl zlib)
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DLWS_WITH_LIBEV=ON -DLWS_WITH_LIBUV=ON -DLWS_WITH_HTTP2=OFF -DLWS_IPV6=ON -DLWS_HAVE_LIBCAP=ON -DLWS_WITH_EVLIB_PLUGINS=OFF -DLWS_CTEST_INTERNET_AVAILABLE=0 -DDISABLE_WERROR=ON -DLWS_WITH_TESTAPPS=OFF
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/libwebsockets/LICENSE"
+}

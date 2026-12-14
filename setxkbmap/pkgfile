@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=setxkbmap
+version=1.3.5
+description="Set the keyboard map using the X Keyboard Extension"
+url="https://gitlab.freedesktop.org/xorg/app/setxkbmap"
+source=(https://www.x.org/releases/individual/app/setxkbmap-$version.tar.xz)
+sha256=(360193cecc93f906d8383a8fb5c1f3a7eed35e6ced0e118a64ee56ae13c88cac)
+depends=(libx11 libxkbfile libxrandr)
+build_depends=(pkgconf make)

@@ -1,9 +1,9 @@
-# Catalog source: Debian package database
-name='wmctrl'
-version='metadata-only'
-description='Debian package: control an EWMH/NetWM compatible X Window Manager. Catalog metadata only; native Pakger recipe not imported.'
-url='https://packages.debian.org/search?keywords=wmctrl&searchon=names&suite=stable&section=all'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=wmctrl
+version=1.07
+description="Command-line tool to interact with EWMH-compliant window managers"
+url="https://packages.debian.org/source/sid/wmctrl"
+source=(https://deb.debian.org/debian/pool/main/w/wmctrl/wmctrl_1.07.orig.tar.gz)
+sha256=(d78a1efdb62f18674298ad039c5cbdb1edb6e8e149bb3a8e3a01a4750aa3cca9)
+depends=(libxmu glib)
+build_depends=(pkgconf make)

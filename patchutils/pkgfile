@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=patchutils
+version=0.4.5
+description="Collection of programs that operate on patch files"
+url="http://cyberelk.net/tim/software/patchutils/"
+source=(http://cyberelk.net/tim/data/patchutils/stable/patchutils-$version.tar.xz)
+sha256=(8386a35a4d2d3cbc28fdcc93c5be007c382c78e3ee079070139f0d822e013325)
+depends=(perl)
+build_depends=(perl make)

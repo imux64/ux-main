@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=tabbed
+version=0.9
+description="Tab interface for applications supporting XEmbed"
+url="https://tools.suckless.org/tabbed/"
+source=(http://dl.suckless.org/tools/tabbed-$version.tar.gz)
+sha256=(0acf87457b7419e66fbfa3a9cec95ffb46d254c6b88b5e4bb7cc18c3a92008a8)
+depends=(libx11 libxft freetype)
+build_depends=(make)
+
+build() {
+    sed -i 's|X11R6/||g' Makefile
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/tabbed/LICENSE"
+}

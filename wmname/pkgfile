@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=wmname
+version=0.1
+description="Change the window manager name reported through X11"
+url="https://www.suckless.org/"
+source=(http://dl.suckless.org/tools/wmname-$version.tar.gz)
+sha256=(559ad188b2913167dcbb37ecfbb7ed474a7ec4bbcb0129d8d5d08cb9208d02c5)
+depends=(libx11)
+build_depends=(make)
+
+build() {
+    sed -i '/strip/d' Makefile
+    make CC="${CC:-cc}" INCS=-I. LDFLAGS="-lX11 ${LDFLAGS:-}" CFLAGS="${CFLAGS:-} -DVERSION=\\\"$version\\\""
+    install -Dm755 wmname "$PKG/usr/bin/wmname"
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/wmname/LICENSE"
+}

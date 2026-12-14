@@ -1,0 +1,21 @@
+# Native IMUX Pakger recipe.
+name=dzen2
+version=20130923
+description="X notification utility and lightweight status bar"
+url="https://github.com/robm/dzen"
+source=(https://github.com/robm/dzen/archive/488ab66019f475e35e067646621827c18a879ba1.tar.gz)
+sha256=(6861f6ff918055b286b650f33aef97df9bcf1891a255dc5d57850f6420ecdb7c)
+depends=(libxinerama libxft libxpm)
+build_depends=(pkgconf make)
+
+build() {
+    sed -i '/strip/d' Makefile gadgets/Makefile
+    export CFLAGS="${CFLAGS:-} -Wall -I. -DVERSION=\"$version\" -DDZEN_XINERAMA -DDZEN_XPM -DDZEN_XFT"
+    export LDFLAGS="${LDFLAGS:-} $(pkgconf --libs xft xpm xinerama)"
+    export CFLAGS="$CFLAGS $(pkgconf --cflags xft xpm xinerama)"
+    make CC="${CC:-cc}" LD="${CC:-cc}"
+    make -C gadgets CC="${CC:-cc}" LD="${CC:-cc}"
+    make PREFIX=/usr MANPREFIX=/usr/share/man DESTDIR="$PKG" install
+    make -C gadgets PREFIX=/usr MANPREFIX=/usr/share/man DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/dzen2/LICENSE"
+}

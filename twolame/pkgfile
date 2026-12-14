@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=twolame
+version=0.4.0
+description="Optimized MPEG Audio Layer II encoder"
+url="http://www.twolame.org/"
+source=(https://downloads.sourceforge.net/sourceforge/twolame/twolame-$version.tar.gz)
+sha256=(cc35424f6019a88c6f52570b63e1baf50f62963a3eac52a03a800bb070d7c87d)
+depends=(libsndfile)
+build_depends=(pkgconf make)

@@ -1,9 +1,15 @@
-# Catalog source: CRUX contrib PortDB
-name='libxmlb'
-version='metadata-only'
-description='CRUX contrib port catalog entry (libxmlb). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/libxmlb/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX Pakger recipe.
+name=libxmlb
+version=0.3.30
+description="Library for creating and querying binary XML blobs"
+url="https://github.com/hughsie/libxmlb"
+source=(https://github.com/hughsie/libxmlb/archive/$version.tar.gz)
+sha256=(42bccefed2c210fd6161485bdc0c76574d1c8d24e397f21cf29ff25003e8026a)
+depends=(glib zstd util-linux)
+build_depends=(meson ninja pkgconf python3)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dgtkdoc=false -Dtests=false -Dstemmer=false -Dintrospection=disabled
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+}

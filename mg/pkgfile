@@ -1,0 +1,14 @@
+# Native IMUX Pakger recipe.
+name=mg
+version=20260719
+description="Micro GNU Emacs editor"
+url="https://github.com/hboetes/mg"
+source=(https://github.com/hboetes/mg/archive/$version.tar.gz)
+sha256=(8ca736b1e57d9681e7921d37b9cf0282e3098e2929ed37384400c78dae54762d)
+depends=(libbsd ncurses)
+build_depends=(pkgconf make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="-DTCSASOFT=0 ${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make DESTDIR="$PKG" PREFIX=/usr mandir=/usr/share/man install
+}

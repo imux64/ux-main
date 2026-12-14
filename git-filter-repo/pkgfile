@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=git-filter-repo
+version=2.47.0
+description="Versatile tool for rewriting Git history"
+url="https://github.com/newren/git-filter-repo/"
+source=(https://github.com/newren/git-filter-repo/releases/download/v$version/git-filter-repo-$version.tar.xz)
+sha256=(4662cbe5918196a9f1b5b3e1211a32e61cff1812419c21df4f47c5439f09e902)
+depends=(git python3)
+build_depends=()
+
+build() {
+    install -Dm755 git-filter-repo "$PKG/usr/bin/git-filter-repo"
+    install -Dm644 COPYING.mit "$PKG/usr/share/licenses/git-filter-repo/COPYING.mit"
+    install -Dm644 Documentation/man1/git-filter-repo.1 "$PKG/usr/share/man/man1/git-filter-repo.1"
+    install -Dm644 Documentation/html/git-filter-repo.html "$PKG/usr/share/doc/git-filter-repo/git-filter-repo.html"
+}

@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=twm
+version=1.0.13.1
+description="Tab Window Manager for the X Window System"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/twm-$version.tar.xz)
+sha256=(a52534755aa8b492c884e52fa988bac84ab4d54641954679b9aaf08e323df2c5)
+depends=(libxmu)
+build_depends=(pkgconf xorg-util-macros bison make)

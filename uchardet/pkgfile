@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=uchardet
+version=0.0.8
+description="Universal charset detection library"
+url="https://www.freedesktop.org/wiki/Software/uchardet"
+source=(https://www.freedesktop.org/software/uchardet/releases/uchardet-$version.tar.xz)
+sha256=(e97a60cfc00a1c147a674b097bb1422abd9fa78a2d9ce3f3fdcc2e78a34ac5f0)
+depends=()
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+}

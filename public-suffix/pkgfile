@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=public-suffix
+version=2026.10.22
+description="Public Suffix List data files"
+url="https://publicsuffix.org/"
+source=(https://github.com/publicsuffix/list/archive/8437e5262f13305f94087abe699b4fe2be1d1de8.tar.gz https://raw.githubusercontent.com/rockdaboot/libpsl/0.21.2/src/psl-make-dafsa)
+sha256=(4b475ba68bc51e2e9c45ebd861749dfd14fe27357f68b7cf3b031ab4100396bf 252e22a3ad8e48542a71ae5625b3c2ca7e9b90ce5edbab68ecf4d0ccec82c604)
+depends=(python3)
+build_depends=(python3)
+
+build() {
+    python3 psl-make-dafsa --output-format=binary public_suffix_list.dat public_suffix_list.dafsa
+    install -d "$PKG/usr/share/publicsuffix"
+    install -m644 public_suffix_list.dat public_suffix_list.dafsa "$PKG/usr/share/publicsuffix/"
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/public-suffix/LICENSE"
+}

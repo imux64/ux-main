@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libsoup3
+version=3.8.1
+description="HTTP library implementation in C"
+url="https://wiki.gnome.org/Projects/libsoup"
+source=(https://download.gnome.org/sources/libsoup/3.8/libsoup-$version.tar.xz)
+sha256=(5013dcef9136f6f861e6529fca578af50c1f52a39219027fb5aff652d1371a04)
+depends=(glib-networking)
+build_depends=(meson ninja pkgconf gettext nghttp2 sqlite libpsl brotli)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dgssapi=disabled -Dntlm=disabled -Dsysprof=disabled -Dtls_check=false -Dintrospection=disabled -Dvapi=disabled -Dtests=false
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    install -Dm644 COPYING "$PKG/usr/share/licenses/libsoup3/COPYING"
+}

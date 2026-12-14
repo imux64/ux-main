@@ -1,0 +1,10 @@
+# Native IMUX Pakger recipe.
+name=libmtp
+version=1.1.23
+description="Library for Microsoft's Media Transfer Protocol"
+url="https://libmtp.sourceforge.net"
+source=(https://downloads.sourceforge.net/sourceforge/libmtp/libmtp-$version.tar.gz)
+sha256=(74a2b6e8cb4a0304e95b995496ea3ac644c29371649b892b856e22f12a0bdeed)
+depends=(libgcrypt libusb eudev)
+build_depends=(pkgconf make)
+configure_args=(--disable-static --with-udev=/usr/lib/udev --with-udev-group=plugdev)

@@ -1,0 +1,18 @@
+# Native IMUX Pakger recipe.
+name=libkeybinder3
+version=0.3.2
+description="Library for registering global keyboard shortcuts with GTK 3"
+url="https://github.com/engla/keybinder"
+source=(https://github.com/engla/keybinder/archive/keybinder-3.0-v$version.tar.gz)
+sha256=(2eec50be6dfafa672d719e719f639df10403f270b2473e60deb2fb8455d13c51)
+depends=(gtk3 libx11)
+build_depends=(automake libtool pkgconf)
+
+build() {
+    touch ChangeLog
+    autoreconf -fi
+    ./configure --prefix=/usr --disable-introspection --disable-gtk-doc
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    install -Dm644 COPYING "$PKG/usr/share/licenses/libkeybinder3/COPYING"
+}

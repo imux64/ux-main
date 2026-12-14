@@ -1,0 +1,17 @@
+# Native IMUX Pakger recipe.
+name=font-dec-misc
+version=1.0.4
+description="DEC cursor and session PCF fonts"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/font/font-dec-misc-$version.tar.gz)
+sha256=(a2273c3a06df0b6a61b56a82a06cd86a5721ac26251dab2e3f4173a4ce954729)
+depends=(font-util)
+build_depends=(pkgconf bdftopcf font-util make)
+
+build() {
+    ./configure --prefix=/usr --with-fontrootdir=/usr/share/fonts/X11
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+    rm -f "$PKG/usr/share/fonts/X11/misc/fonts.dir" "$PKG/usr/share/fonts/X11/misc/fonts.alias"
+    install -Dm644 COPYING "$PKG/usr/share/licenses/font-dec-misc/COPYING"
+}

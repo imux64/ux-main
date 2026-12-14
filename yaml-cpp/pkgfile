@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=yaml-cpp
+version=0.8.0
+description="YAML parser and emitter for C++"
+url="https://github.com/jbeder/yaml-cpp"
+source=(https://github.com/jbeder/yaml-cpp/archive/refs/tags/$version.tar.gz)
+sha256=(fbe74bbdcee21d656715688706da3c8becfd946d92cd44705cc6098bb23b3a16)
+depends=()
+build_depends=(cmake make)
+
+build() {
+    cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DBUILD_SHARED_LIBS=ON -DYAML_BUILD_SHARED_LIBS=ON -DYAML_CPP_BUILD_TOOLS=OFF -DYAML_CPP_BUILD_TESTS=OFF -DCMAKE_INSTALL_DATADIR=lib
+    cmake --build build --parallel "${MAKEJOBS:-1}"
+    DESTDIR="$PKG" cmake --install build
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/yaml-cpp/LICENSE"
+}

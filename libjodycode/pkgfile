@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=libjodycode
+version=4.1.2
+description="Shared code library for Jody Bruchon's utilities"
+url="https://codeberg.org/jbruchon/libjodycode"
+source=(https://codeberg.org/jbruchon/libjodycode/archive/v$version.tar.gz)
+sha256=(a7085da591e0c314eb3442e7b258a6b6944e6978ecb2764ab33f3cb840f47ff4)
+depends=()
+build_depends=(make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE.txt "$PKG/usr/share/licenses/libjodycode/LICENSE.txt"
+}

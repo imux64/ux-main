@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=jsoncpp
+version=1.9.8
+description="JSON implementation in C++"
+url="https://github.com/open-source-parsers/jsoncpp"
+source=(https://github.com/open-source-parsers/jsoncpp/archive/$version.tar.gz)
+sha256=(51828cf3574281d2b79ec2a1c56a9e4c20cc1103711321ea96384cffb8d2d904)
+depends=()
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/jsoncpp/LICENSE"
+}

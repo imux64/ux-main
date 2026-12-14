@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='scdoc'
-version='metadata-only'
-description='CRUX contrib port catalog entry (scdoc). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/scdoc/'
-source=()
-sha256=()
+# Native IMUX Pakger recipe.
+name=scdoc
+version=1.11.4
+description="Tool for generating roff manual pages"
+url="https://git.sr.ht/~sircmpwn/scdoc"
+source=(https://git.sr.ht/~sircmpwn/scdoc/archive/$version.tar.gz)
+sha256=(e1a9c2000f855123a1a50c8f897073e0ee95fc41787431efe3864c2f1c2e7092)
 depends=()
-catalog_only=1
+build_depends=(make)
+
+build() {
+    sed -i "s/\" VERSION \"/ $version/g" src/main.c
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 COPYING "$PKG/usr/share/licenses/scdoc/COPYING"
+}

@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=checkbashisms
+version=2.26.10
+description="Debian script that checks for bash-specific shell features"
+url="https://tracker.debian.org/pkg/devscripts"
+source=(https://deb.debian.org/debian/pool/main/d/devscripts/devscripts_$version.tar.xz)
+sha256=(c5778b09ada6f8a084f97828721ced03d2fc03a07244911c9e072ccdb9b9400e)
+depends=(perl)
+build_depends=()
+
+build() {
+    sed -i "s|###VERSION###|$version|" scripts/checkbashisms.pl
+    install -Dm755 scripts/checkbashisms.pl "$PKG/usr/bin/checkbashisms"
+    install -Dm644 scripts/checkbashisms.1 "$PKG/usr/share/man/man1/checkbashisms.1"
+}

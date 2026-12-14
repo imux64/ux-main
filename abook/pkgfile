@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=abook
+version=0.6.2
+description="Text-based address book for terminal mail clients"
+url="http://abook.sourceforge.net/"
+source=(https://downloads.sourceforge.net/project/abook/abook-$version.tar.gz)
+sha256=(2d6bde2d2d03523f164f930e4fdec6025f3a94abe48a43706f543880a1a21ebe)
+depends=(ncurses readline)
+build_depends=(automake libtool gettext make)
+
+build() {
+    autoreconf -fi
+    ./configure --prefix=/usr --disable-nls
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

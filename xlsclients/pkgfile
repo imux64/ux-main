@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=xlsclients
+version=1.1.6
+description="List client applications running on an X server"
+url="https://www.x.org/"
+source=(https://www.x.org/releases/individual/app/xlsclients-$version.tar.xz)
+sha256=(909810a3fdbd01d84747907f2c0cc32ee732e77afc88cb310abb9d155b2a0807)
+depends=(libxcb)
+build_depends=(pkgconf make)

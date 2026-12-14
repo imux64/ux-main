@@ -1,0 +1,9 @@
+# Native IMUX Pakger recipe.
+name=jpegoptim
+version=1.5.6
+description="Utility to optimize and compress JPEG files"
+url="https://github.com/tjko/jpegoptim"
+source=(https://github.com/tjko/jpegoptim/archive/refs/tags/v$version.tar.gz)
+sha256=(661a808dfffa933d78c6beb47a2937d572b9f03e94cbaaab3d4c0d72f410e9be)
+depends=(libjpeg-turbo)
+build_depends=(pkgconf make)

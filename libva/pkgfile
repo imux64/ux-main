@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=libva
+version=2.24.1
+description="Video Acceleration API"
+url="https://intel.github.io/libva"
+source=(https://github.com/intel/libva/archive/refs/tags/$version.tar.gz)
+sha256=(0b4a3649ee8d683b9cce2ef094df4fb039d276c0cef7e49337c43d3b297b9f42)
+depends=(libxfixes libxext libdrm)
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dwith_glx=no -Dwith_wayland=no
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    install -Dm644 COPYING "$PKG/usr/share/licenses/libva/COPYING"
+}

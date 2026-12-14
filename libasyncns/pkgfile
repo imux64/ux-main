@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=libasyncns
+version=0.8
+description="C library for asynchronous name service queries"
+url="http://0pointer.de/lennart/projects/libasyncns/"
+source=(http://0pointer.de/lennart/projects/libasyncns/libasyncns-$version.tar.gz)
+sha256=(4f1a66e746cbe54ff3c2fbada5843df4fbbbe7481d80be003e8d11161935ab74)
+depends=()
+build_depends=(make)
+
+build() {
+    CFLAGS="${CFLAGS:-} -fPIC" ./configure --prefix=/usr
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

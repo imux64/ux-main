@@ -1,0 +1,16 @@
+# Native IMUX Pakger recipe.
+name=xdo
+version=0.5.7
+description="Small X utility for elementary window actions"
+url="https://github.com/baskerville/xdo"
+source=(https://github.com/baskerville/xdo/archive/$version.tar.gz)
+sha256=(b661229f0457939d3867cca1664c5671ae959b309feb58abe9142229c8c7ffb4)
+depends=(libxcb xcb-util-wm)
+build_depends=(make)
+
+build() {
+    sed -i 's/^\(CFLAGS *+=\)/override \1/' Makefile
+    make CC="${CC:-cc}"
+    make PREFIX=/usr DESTDIR="$PKG" install
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/xdo/LICENSE"
+}

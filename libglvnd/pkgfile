@@ -1,0 +1,17 @@
+# Native IMUX Pakger recipe.
+name=libglvnd
+version=1.7.1
+description="GL Vendor-Neutral Dispatch library"
+url="https://gitlab.freedesktop.org/glvnd/libglvnd"
+source=(https://gitlab.freedesktop.org/glvnd/libglvnd/-/archive/v$version/libglvnd-v$version.tar.gz)
+sha256=(35e2829c5ade9191a27b11eb152c61ea7886fbb7b6ea76e46a88dd9dcc32b34a)
+depends=(libxext libx11 xorgproto)
+build_depends=(meson ninja pkgconf)
+
+build() {
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload
+    meson compile -C build
+    DESTDIR="$PKG" meson install -C build
+    grep -A 25 "Copyright (c) 2013, NVIDIA CORPORATION." README.md > LICENSE
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/libglvnd/LICENSE"
+}

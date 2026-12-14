@@ -1,0 +1,18 @@
+# Native IMUX Pakger recipe.
+name=dhex
+version=0.69
+description="Hex editor and diff tool using ncurses"
+url="http://www.dettus.net/dhex/"
+source=(http://www.dettus.net/dhex/dhex_$version.tar.gz)
+sha256=(52730bcd1cf16bd4dae0de42531be9a4057535ec61ca38c0804eb8246ea6c41b)
+depends=(ncurses)
+build_depends=(make)
+
+build() {
+    make CC="${CC:-cc}" CFLAGS="${CFLAGS:-}" LDFLAGS="${LDFLAGS:-}"
+    install -Dm755 dhex "$PKG/usr/bin/dhex"
+    install -Dm644 dhex.1 "$PKG/usr/share/man/man1/dhex.1"
+    install -Dm644 dhexrc.5 "$PKG/usr/share/man/man5/dhexrc.5"
+    install -Dm644 dhex_markers.5 "$PKG/usr/share/man/man5/dhex_markers.5"
+    install -Dm644 dhex_searchlog.5 "$PKG/usr/share/man/man5/dhex_searchlog.5"
+}

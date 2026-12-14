@@ -1,15 +1,9 @@
-# Native IMUX source recipe for xlogo
+# Native IMUX Pakger recipe.
 name=xlogo
 version=1.0.7
-description="X Window System logo demo"
-url="https://xorg.freedesktop.org/"
+description="X Window System logo application"
+url="https://www.x.org/"
 source=(https://www.x.org/releases/individual/app/xlogo-$version.tar.xz)
 sha256=(8a3f67b20407a53286a7de1a04dbda12d272234d59ef35e68ecfaf7633d83624)
-depends=(libXaw)
-build_depends=(make pkgconf libXaw)
-
-build() {
-    ./configure --prefix=/usr
-    make -j"${MAKEJOBS:-1}"
-    make DESTDIR="$PKG" install
-}
+depends=(libxaw)
+build_depends=(pkgconf make)

@@ -1,9 +1,16 @@
 # Native IMUX Pakger recipe.
 name=qrencode
 version=4.1.1
-description='Library for encoding data in a QR Code symbo'
-url='https://fukuchi.org/works/qrencode/index.html.e'
-source=('https://github.com/fukuchi/libqrencode/archive/refs/tags/v4.1.1.tar.g')
+description="Library for encoding data in a QR Code symbol"
+url="https://fukuchi.org/works/qrencode/index.html.en"
+source=(https://github.com/fukuchi/libqrencode/archive/refs/tags/v$version.tar.gz)
 sha256=(5385bc1b8c2f20f3b91d258bf8ccc8cf62023935df2d2676b5b67049f31a049c)
-depends=(  )
-build_depends=( automake libtool make )
+depends=(libpng)
+build_depends=(automake libtool pkgconf make)
+
+build() {
+    ./autogen.sh
+    ./configure --prefix=/usr --disable-static
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

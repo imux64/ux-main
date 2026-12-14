@@ -1,0 +1,10 @@
+# Native IMUX Pakger recipe.
+name=libidn
+version=1.44
+description="Internationalized string handling library"
+url="https://www.gnu.org/software/libidn/"
+source=(https://ftp.gnu.org/gnu/libidn/libidn-$version.tar.gz)
+sha256=(499608bab3a65650a0ea52888c13a8deebe3f71408e319acd9ec52e02eb13959)
+depends=()
+build_depends=(texinfo make)
+configure_args=(--disable-csharp --disable-java --disable-static)

@@ -1,0 +1,15 @@
+# Native IMUX Pakger recipe.
+name=inxi
+version=3.3.40.1
+description="Full-featured system information script"
+url="https://smxi.org/docs/inxi.htm"
+source=(https://codeberg.org/smxi/inxi/archive/3.3.40-1.tar.gz)
+sha256=(b3f307f06c3b969bd65151d39729b97a767af42fddd3d9bab971135c0e7cd873)
+depends=(dmidecode file pciutils perl procps-ng usbutils xdpyinfo xprop xrandr)
+build_depends=()
+
+build() {
+    install -Dm755 inxi "$PKG/usr/bin/inxi"
+    install -Dm644 inxi.1 "$PKG/usr/share/man/man1/inxi.1"
+    install -Dm644 inxi.changelog "$PKG/usr/share/doc/inxi/inxi.changelog"
+}

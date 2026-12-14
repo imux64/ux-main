@@ -1,10 +1,11 @@
 # Native IMUX Pakger recipe.
 name=raptor
 version=2.0.16
-description='Raptor RDF Syntax Librar'
-url='https://librdf.org/rapto'
-source=('https://librdf.org/dist/source/raptor2-2.0.16.tar.g')
+description="Raptor RDF syntax library"
+url="https://librdf.org/raptor/"
+source=(https://librdf.org/dist/source/raptor2-$version.tar.gz)
 sha256=(089db78d7ac982354bdbf39d973baf09581e6904ac4c92a98c5caadb3de44680)
-depends=(  )
-build_depends=( libxml2 libxslt make )
-configure_args=( '--disable-static' '--with-yajl=n' )
+depends=(curl libxml2 libxslt)
+build_depends=(pkgconf make)
+configure_args=(--disable-static --with-yajl=no)
+
