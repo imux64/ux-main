@@ -1,2 +1,6 @@
 ddgr
 easyeffects
+fltk
+fontforge
+girara
+glm
