@@ -1,0 +1,15 @@
+# Native IMUX source recipe for pyelftools
+name=python3-pyelftools
+version=0.33
+description="Python library for parsing ELF and DWARF"
+url="https://github.com/eliben/pyelftools"
+source=(https://files.pythonhosted.org/packages/source/p/pyelftools/pyelftools-$version.tar.gz)
+sha256=(660d82dcbeb8e83d1702bd97f223f761625da06111c0cc988eac6b8ab0c1b61f)
+depends=(python3)
+build_depends=(python3 python3-setuptools python3-wheel)
+
+build() {
+    python3 setup.py install --root="$PKG" --prefix=/usr \
+        --single-version-externally-managed \
+        --record="$SRC/pyelftools-installed-files.txt"
+}

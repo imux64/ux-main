@@ -1,0 +1,18 @@
+# Native IMUX source recipe for dwm
+name=dwm
+version=6.8
+description="Dynamic tiling window manager for X11"
+url="https://dwm.suckless.org/"
+source=(https://dl.suckless.org/dwm/dwm-$version.tar.gz)
+sha256=(bcf540589ad174d4073f4efa658828411e2f5ba63196cfaf6b71363700f590b7)
+depends=(libX11 libXinerama libXft freetype fontconfig)
+build_depends=(make libX11 libXinerama libXft freetype fontconfig)
+
+build() {
+    make CC="${CC:-gcc}" \
+        CFLAGS="${CFLAGS:-} -I/usr/include/freetype2" \
+        LDFLAGS="${LDFLAGS:-}" PREFIX=/usr
+    make DESTDIR="$PKG" PREFIX=/usr install
+    install -Dm644 README "$PKG/usr/share/doc/dwm/README"
+    install -Dm644 LICENSE "$PKG/usr/share/licenses/dwm/LICENSE"
+}

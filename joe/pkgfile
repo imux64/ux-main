@@ -1,0 +1,15 @@
+# Native IMUX source recipe for Joe's Own Editor
+name=joe
+version=4.8
+description="WordStar-style terminal text editor"
+url="http://joe-editor.sourceforge.net/"
+source=(https://downloads.sourceforge.net/project/joe-editor/JOE%20sources/joe-$version/joe-$version.tar.gz)
+sha256=(6995b28ee20dcdbbcb5a45a4c110642dc96d67748aea27450c74cdb4dd07cc20)
+depends=(ncurses)
+build_depends=(make ncurses)
+
+build() {
+    ./configure --prefix=/usr --sysconfdir=/etc/joe
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}

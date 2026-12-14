@@ -171,6 +171,7 @@ dropbear,native,native-recipes
 dua-cli,metadata-only,12k-index
 dunst,native,native-recipes
 dust,metadata-only,12k-index
+dwm,native,native-recipes
 dysk,metadata-only,12k-index
 e2fsprogs,native,native-recipes
 easyeffects,metadata-only,12k-index
@@ -412,6 +413,7 @@ java-common,metadata-only,12k-index
 java-wrappers,metadata-only,12k-index
 javascript-common,metadata-only,12k-index
 jbig2dec,metadata-only,12k-index
+joe,native,native-recipes
 jq,native,native-recipes
 json-c,native,native-recipes
 kbd,native,native-recipes
@@ -4697,7 +4699,7 @@ python3-pdfrw,metadata-only,12k-index
 python3-pdm-backend,metadata-only,12k-index
 python3-pedalboard,metadata-only,12k-index
 python3-peewee,metadata-only,12k-index
-python3-pexpect,metadata-only,12k-index
+python3-pexpect,native,native-recipes
 python3-pillow,metadata-only,12k-index
 python3-pip,native,native-recipes
 python3-pip-whl,metadata-only,12k-index
@@ -4724,9 +4726,9 @@ python3-prompt-toolkit,metadata-only,12k-index
 python3-pronouncing,metadata-only,12k-index
 python3-propcache,metadata-only,12k-index
 python3-protobuf,metadata-only,12k-index
-python3-psutil,metadata-only,12k-index
+python3-psutil,native,native-recipes
 python3-psutils,metadata-only,12k-index
-python3-ptyprocess,metadata-only,12k-index
+python3-ptyprocess,native,native-recipes
 python3-publicsuffix2,metadata-only,12k-index
 python3-publicsuffixlist,metadata-only,12k-index
 python3-pure-eval,metadata-only,12k-index
@@ -4754,6 +4756,7 @@ python3-pydot,metadata-only,12k-index
 python3-pydub,metadata-only,12k-index
 python3-pydyf,metadata-only,12k-index
 python3-pyee,metadata-only,12k-index
+python3-pyelftools,native,native-recipes
 python3-pygetwindow,metadata-only,12k-index
 python3-pygit2,metadata-only,12k-index
 python3-pygments,metadata-only,12k-index

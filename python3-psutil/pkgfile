@@ -1,9 +1,16 @@
-# Catalog source: CRUX contrib PortDB
-name='python3-psutil'
-version='metadata-only'
-description='CRUX contrib port catalog entry (python3-psutil). Catalog metadata only; native Pakger recipe not imported.'
-url='https://crux.nu/ports/crux-3.8/contrib/python3-psutil/'
-source=()
-sha256=()
-depends=()
-catalog_only=1
+# Native IMUX source recipe for psutil
+name=python3-psutil
+version=5.9.8
+description="Process and system utilization utilities for Python"
+url="https://github.com/giampaolo/psutil"
+source=(https://files.pythonhosted.org/packages/source/p/psutil/psutil-$version.tar.gz)
+sha256=(6be126e3225486dff286a8fb9a06246a5253f4c7c53b475ea5f5ac934e64194c)
+depends=(python3)
+build_depends=(python3 python3-setuptools python3-wheel)
+
+build() {
+    python3 setup.py install --root="$PKG" --prefix=/usr \
+        --single-version-externally-managed \
+        --record="$SRC/psutil-installed-files.txt"
+    rm -rf "$PKG/usr/lib/python3.14/site-packages/psutil/tests"
+}
