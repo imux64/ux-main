@@ -1,0 +1,15 @@
+# Native IMUX source recipe for libXScrnSaver
+name=libXScrnSaver
+version=1.2.5
+description="X11 Screen Saver extension library"
+url="https://cgit.freedesktop.org/xorg/lib/libXScrnSaver/"
+source=(https://www.x.org/releases/individual/lib/libXScrnSaver-$version.tar.xz)
+sha256=(5057365f847253e0e275871441e10ff7846c8322a5d88e1e187d326de1cd8d00)
+depends=(libX11 libXext)
+build_depends=(make pkgconf xorgproto libX11 libXext)
+
+build() {
+    ./configure --prefix=/usr --disable-static --enable-malloc0returnsnull
+    make -j"${MAKEJOBS:-1}"
+    make DESTDIR="$PKG" install
+}
