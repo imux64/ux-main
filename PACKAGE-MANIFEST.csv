@@ -25,6 +25,7 @@ apache2-utils,metadata-only,12k-index
 apparmor,metadata-only,12k-index
 appstream,metadata-only,12k-index
 apt,metadata-only,12k-index
+arp-scan,native,native-recipes
 aspell,native,native-recipes
 assimp,metadata-only,12k-index
 at-spi2-common,metadata-only,12k-index
@@ -57,6 +58,7 @@ bluez,native,native-recipes
 boost,metadata-only,12k-index
 botan,metadata-only,12k-index
 bpftool,metadata-only,12k-index
+bridge-utils,native,native-recipes
 brillo,metadata-only,12k-index
 brotli,native,native-recipes
 bsdutils,metadata-only,12k-index
@@ -179,6 +181,7 @@ emacs,native,native-recipes
 emacsen-common,metadata-only,12k-index
 espeak,metadata-only,12k-index
 espeak-data,metadata-only,12k-index
+ethtool,native,native-recipes
 eudev,native,native-recipes
 exfatprogs,native,native-recipes
 exo,native,native-recipes
@@ -236,6 +239,7 @@ fonts-urw-base35,metadata-only,12k-index
 foot,metadata-only,12k-index
 foot-terminfo,metadata-only,12k-index
 fortune,metadata-only,12k-index
+fping,native,native-recipes
 freetype,native,native-recipes
 fribidi,native,native-recipes
 fwupd,metadata-only,12k-index
@@ -376,6 +380,7 @@ initramfs-tools-bin,metadata-only,12k-index
 initramfs-tools-core,metadata-only,12k-index
 inkscape,metadata-only,12k-index
 inotify-tools,metadata-only,12k-index
+ipcalc,native,native-recipes
 iperf3,native,native-recipes
 iproute2,native,native-recipes
 iputils,native,native-recipes
@@ -889,6 +894,7 @@ libmikmod,metadata-only,12k-index
 libminizip-dev,metadata-only,12k-index
 libminizip1t64,metadata-only,12k-index
 libmjpegutils-2.1-0t64,metadata-only,12k-index
+libmnl,native,native-recipes
 libmnl0,metadata-only,12k-index
 libmodplug,metadata-only,12k-index
 libmodplug1,metadata-only,12k-index
@@ -1525,9 +1531,11 @@ neatvnc,metadata-only,12k-index
 neofetch,native,native-recipes
 neomutt,metadata-only,12k-index
 neovim-qt,metadata-only,12k-index
+net-tools,native,native-recipes
 netavark,metadata-only,12k-index
 netbase,metadata-only,12k-index
 netcat-openbsd,metadata-only,12k-index
+nethogs,native,native-recipes
 nettle,native,native-recipes
 nettle-dev,metadata-only,12k-index
 network-manager-applet,metadata-only,12k-index
@@ -12215,7 +12223,7 @@ tmux,native,native-recipes
 tofi,metadata-only,12k-index
 toybox,native,native-recipes
 tpm2-tss,metadata-only,12k-index
-traceroute,metadata-only,12k-index
+traceroute,native,native-recipes
 tre-command,metadata-only,12k-index
 tree,native,native-recipes
 tree-sitter-vim,metadata-only,12k-index
@@ -12274,6 +12282,7 @@ websockify,metadata-only,12k-index
 weechat-matrix,metadata-only,12k-index
 wget,native,native-recipes
 which,native,native-recipes
+whois,native,native-recipes
 wire-go,metadata-only,12k-index
 wireguard-tools,metadata-only,12k-index
 wireplumber,metadata-only,12k-index
