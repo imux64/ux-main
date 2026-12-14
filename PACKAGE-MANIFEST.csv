@@ -163,7 +163,7 @@ dpkg-dev,metadata-only,12k-index
 dracut-install,metadata-only,12k-index
 dropbear,native,native-recipes
 dua-cli,metadata-only,12k-index
-dunst,metadata-only,12k-index
+dunst,native,native-recipes
 dust,metadata-only,12k-index
 dysk,metadata-only,12k-index
 e2fsprogs,native,native-recipes
@@ -935,7 +935,7 @@ libnice,metadata-only,12k-index
 libnice10,metadata-only,12k-index
 libnl,native,native-recipes
 libnorm1t64,metadata-only,12k-index
-libnotify,metadata-only,12k-index
+libnotify,native,native-recipes
 libnpth0t64,metadata-only,12k-index
 libnspr4,metadata-only,12k-index
 libnss3,metadata-only,12k-index
@@ -1151,6 +1151,7 @@ libsidplay1v5,metadata-only,12k-index
 libsigc++,metadata-only,12k-index
 libsixel,metadata-only,12k-index
 libslang2,metadata-only,12k-index
+libSM,native,native-recipes
 libsm-dev,metadata-only,12k-index
 libsm6,metadata-only,12k-index
 libsmartcols1,metadata-only,12k-index
@@ -1402,6 +1403,7 @@ libxslt,native,native-recipes
 libxslt1-dev,metadata-only,12k-index
 libxslt1.1,metadata-only,12k-index
 libxss1,metadata-only,12k-index
+libXt,native,native-recipes
 libxt-dev,metadata-only,12k-index
 libxt6t64,metadata-only,12k-index
 libxtables12,metadata-only,12k-index
