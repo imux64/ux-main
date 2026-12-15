@@ -3,8 +3,8 @@ name=git
 version=2.43.0
 description="Distributed version control system (without perl/python/tcl parts)"
 url="https://git-scm.com/"
-source=(https://github.com/git/git)
-# sha256=(...)   # pin this after the first download, pakger prints the hash
+source=(https://www.kernel.org/pub/software/scm/git/git-2.43.0.tar.xz)
+sha256=(5446603e73d911781d259e565750dcd277a42836c8e392cac91cf137aa9b76ec)
 depends=(curl openssl zlib expat)
 
 build() {
