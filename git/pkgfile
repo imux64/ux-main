@@ -8,7 +8,10 @@ sha256=(5446603e73d911781d259e565750dcd277a42836c8e392cac91cf137aa9b76ec)
 depends=(curl openssl zlib expat)
 
 build() {
-  local opts="prefix=/usr NO_PERL=1 NO_PYTHON=1 NO_TCLTK=1 NO_GETTEXT=1"
+      sed -i 's/\<unreachable(/\reflog_unreachable(/g' reflog.c
+    sed -i 's/\<thread_local\>/index_pack_thread_data/g' builtin/index-pack.c
+
+    local opts="prefix=/usr NO_PERL=YesPlease NO_PYTHON=YesPlease NO_TCLTK=YesPlease NO_GETTEXT=YesPlease"
   make $opts
   make $opts DESTDIR="$PKG" install
 }
