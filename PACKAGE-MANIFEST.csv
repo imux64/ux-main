@@ -399,6 +399,7 @@ graphicsmagick,native,native-recipes
 graphviz,native,native-recipes
 grep,native,native-recipes
 groff,native,native-recipes
+grub,native,native-recipes
 gsettings-desktop-schemas,native,native-recipes
 gsimplecal,metadata-only,12k-index
 gsl,native,native-recipes
