@@ -1,0 +1,40 @@
+# GNU GRUB boot loader with legacy BIOS and x86_64 UEFI support.
+name=grub
+version=2.16
+description="GNU GRand Unified Bootloader for BIOS and x86_64 UEFI systems"
+url="https://www.gnu.org/software/grub/"
+source=(https://gitlab.freedesktop.org/api/v4/projects/26558/packages/generic/source-assets/grub-$version/grub-$version.tar.xz)
+sha256=(f0db0104927df0b9a48bc41b735c702936190d17eb2d73d3018fa77474a0cabe)
+depends=(freetype gettext libusb ncurses xz zlib)
+build_depends=(bison flex gettext make pkgconf python3 texinfo)
+build_cwd=source
+
+build() {
+    # GRUB is low-level boot software; avoid host-specific tuning flags.
+    unset CFLAGS CPPFLAGS CXXFLAGS LDFLAGS
+
+    local jobs="${MAKEJOBS:-1}"
+
+    # Legacy BIOS: i386-pc.
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --target=i386 \
+        --with-platform=pc \
+        --disable-efiemu \
+        --disable-werror
+    make -j"$jobs"
+    make DESTDIR="$PKG" install
+
+    # Reconfigure the same source tree for 64-bit UEFI: x86_64-efi.
+    make clean
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --target=x86_64 \
+        --with-platform=efi \
+        --disable-efiemu \
+        --disable-werror
+    make -j"$jobs"
+    make DESTDIR="$PKG" install
+}
